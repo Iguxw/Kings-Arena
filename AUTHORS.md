@@ -1,6 +1,6 @@
 # Autoria do Kings Lêndeas
 
-[Igor Santos Barros](https://orcid.org/0009-0000-9360-2323) e [Pedro Gustavo de Sousa Beckman](https://orcid.org/0009-0008-8407-5531) conceberam e desenvolveram o projeto em conjunto.
+[Igor Santos Barros](https://orcid.org/0009-0000-9360-2323) e [Pedro Beckman](https://orcid.org/0009-0008-8407-5531) conceberam e desenvolveram o projeto em conjunto.
 
 O [arquivo de citação](CITATION.cff) identifica a [edição demonstrativa arquivada no Zenodo](https://doi.org/10.5281/zenodo.25134081). Para reproduzir essa edição, siga o [guia](docs/reproducao.md).
 
