@@ -1,5 +1,7 @@
 # Kings Lêndeas
 
+[![DOI 10.5281/zenodo.25134081](https://zenodo.org/badge/DOI/10.5281/zenodo.25134081.svg)](https://doi.org/10.5281/zenodo.25134081)
+
 **Gestão de campeonatos amadores de League of Legends e transmissão no OBS Studio.**
 
 [Executar o núcleo](#executar-o-núcleo) · [Arquitetura](docs/arquitetura.md) · [Guia de reprodução](docs/reproducao.md) · [Citação](CITATION.cff) · [Licença](LICENSE)
@@ -49,7 +51,11 @@ A aplicação completa utiliza TypeScript, React, Drizzle ORM e Cloudflare D1. E
 
 ## Autoria e citação
 
-Igor Santos Barros e Pedro Gustavo de Sousa Beckman desenvolveram o projeto em conjunto. Para citar o núcleo, consulte [CITATION.cff](CITATION.cff), que identifica a versão do código usada nos testes.
+Igor Santos Barros e Pedro Gustavo de Sousa Beckman desenvolveram o projeto em conjunto. A [edição demonstrativa do Zenodo](https://doi.org/10.5281/zenodo.25134081) usa dados sintéticos em lugar dos catálogos de referência do GitHub. Para reproduzir essa edição, use o ZIP do Zenodo e siga o [guia de reprodução](docs/reproducao.md).
+
+**Citação sugerida** — Barros, I. S., & Beckman, P. G. de S. (2026). *Kings Lêndeas — Núcleo executável para gestão de competições amadoras de esportes eletrônicos* (git-ad349404c72f-demo.1) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25134081
+
+Os metadados de citação estão em [CITATION.cff](CITATION.cff).
 
 ## Licença
 
