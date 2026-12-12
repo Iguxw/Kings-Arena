@@ -8,7 +8,7 @@
 
 Nos intervalos entre partidas, precisávamos trocar imagens e atualizar placares à mão antes de a transmissão voltar. Na terceira edição do nosso torneio beneficente entre amigos, com seis equipes, usamos o Kings Lêndeas para conectar a organização das partidas às cenas da transmissão.
 
-## Como uma partida chega à transmissão
+## Como uma partida chega à transmissão.
 
 ```mermaid
 flowchart TD
