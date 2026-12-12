@@ -39,3 +39,18 @@ A média descreve a amostra fictícia. A quinta posição sem dados fica fora do
 ## Limites da execução local
 
 A suíte verifica funções do núcleo. A interface, o banco em produção e as cenas do OBS exigem a aplicação completa. Para entender como essas partes se conectam, veja a [arquitetura](arquitetura.md).
+
+## Checklist para validar uma transmissão
+
+Os responsáveis pela aplicação completa podem usar este roteiro em um torneio fictício com a prévia do OBS, sem abrir a transmissão ao público. A tabela descreve o comportamento esperado. O resultado de cada verificação precisa ser registrado separadamente.
+
+| Situação | O que conferir no painel e na prévia |
+| --- | --- |
+| Antes da primeira partida | A cena de espera não mostra dados de uma sala antiga. |
+| Sala ativa | Equipes, lados, turno e cronômetro correspondem ao painel. |
+| Pausa e retomada | A contagem mantém o tempo restante e volta a avançar. |
+| Segundo jogo Fearless | A cena exibe o placar e o draft respeita os bloqueios da partida anterior. |
+| Troca de sala | Ao encerrar a primeira sala e abrir outra, a prévia deixa de mostrar os dados antigos. |
+| Sala indisponível | A equipe de transmissão consegue distinguir uma sala encerrada de uma falha ao abrir uma sala válida. Após reconectar, a cena acompanha a sala correta. |
+
+Para documentar divergências, anote o horário, a etapa, o resultado esperado e o observado. Use identificadores fictícios e retire links de acesso, dados de jogadores e credenciais de qualquer captura compartilhada.
