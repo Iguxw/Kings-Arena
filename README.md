@@ -8,7 +8,7 @@
 
 Nos intervalos entre partidas, precisávamos trocar imagens e atualizar placares à mão antes de a transmissão voltar. Na terceira edição do nosso torneio beneficente entre amigos, com seis equipes, usamos o Kings Lêndeas para conectar a organização das partidas às cenas da transmissão.
 
-## Como uma partida chega à transmissão.
+## Como uma partida chega à transmissão
 
 ```mermaid
 flowchart TD
@@ -51,7 +51,7 @@ A aplicação completa utiliza TypeScript, React, Drizzle ORM e Cloudflare D1. E
 
 ## Autoria e citação
 
-Igor Santos Barros e Pedro Gustavo de Sousa Beckman desenvolveram o projeto em conjunto. A [edição demonstrativa do Zenodo](https://doi.org/10.5281/zenodo.25134081) usa dados sintéticos em lugar dos catálogos de referência do GitHub. Para reproduzir essa edição, use o ZIP do Zenodo e siga o [guia de reprodução](docs/reproducao.md).
+Igor Santos Barros e Pedro Beckman desenvolveram o projeto em conjunto. A [edição demonstrativa do Zenodo](https://doi.org/10.5281/zenodo.25134081) usa dados sintéticos em lugar dos catálogos de referência do GitHub. Para reproduzir essa edição, use o ZIP do Zenodo e siga o [guia de reprodução](docs/reproducao.md).
 
 **Citação sugerida** — Barros, I. S., & Beckman, P. G. de S. (2026). *Kings Lêndeas — Núcleo executável para gestão de competições amadoras de esportes eletrônicos* (git-ad349404c72f-demo.1) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25134081
 
