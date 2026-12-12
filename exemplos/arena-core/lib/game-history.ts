@@ -1,0 +1,2 @@
+import type {Arena} from './arena';
+export function recordedGames(s:Arena){const seen=new Set<string>();return (s.rooms||[]).flatMap((room,ri)=>room.games.flatMap((game,i)=>{const key=game.id?`id:${game.id}`:game.number&&game.finishedAt?`${room.stageId}:${room.matchId}:${game.number}:${game.finishedAt}`:`room:${room.id||ri}:${i}`;if(seen.has(key))return [];seen.add(key);return [{...game,stageId:room.stageId,matchId:room.matchId,roomId:room.id}]}))}

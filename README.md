@@ -22,6 +22,25 @@ Em uma série fictícia em melhor de três, a organização agenda a partida ent
 
 Veja a [amostra executável de chaveamento](exemplos/chaveamento/README.md) para acompanhar quatro equipes fictícias das semifinais à final. A pasta inclui o código, a demonstração e os testes de avanço e validação de resultados.
 
+## Código e documentação do projeto
+
+O repositório inclui agora um recorte executável do código real utilizado no Kings Arena, separado do exemplo introdutório de chaveamento.
+
+| Recurso | Conteúdo |
+| --- | --- |
+| [Núcleo da arena](exemplos/arena-core/README.md) | Regras de competição, draft, cronômetros, cálculos estatísticos e destaques ao vivo |
+| [Testes automatizados](exemplos/arena-core/tests/) | Casos de regressão com dados fictícios |
+| [Arquitetura](docs/arquitetura.md) | Componentes, fluxos de dados, decisões e limitações |
+| [Exemplo introdutório](exemplos/chaveamento/README.md) | Chaveamento simples de quatro equipes |
+
+```sh
+cd exemplos/arena-core
+npm test
+npm run demo
+```
+
+O núcleo exige Node.js 24+ e roda localmente, sem instalação de dependências, credenciais ou acesso ao site em produção. O restante da aplicação e os dados reais não fazem parte deste repositório público.
+
 ## Tecnologias
 
 **TypeScript** e **React** na aplicação web, **Drizzle** e **Cloudflare D1** na persistência dos dados e **OBS Studio** na transmissão, com cenas exibidas como fontes de navegador.
@@ -29,3 +48,4 @@ Veja a [amostra executável de chaveamento](exemplos/chaveamento/README.md) para
 ---
 
 Este repositório apresenta o Kings Lêndeas como projeto de portfólio. Os exemplos usam equipes fictícias. Projeto independente da Riot Games.
+

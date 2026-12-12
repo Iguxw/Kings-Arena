@@ -1,0 +1,17 @@
+# Dependências e saídas locais
+node_modules/
+dist/
+.next/
+coverage/
+.wrangler/
+.observer-state/
+*.sqlite*
+*.db
+# Segredos e arquivos de conexão
+.env
+.env.*
+!.env.example
+.dev.vars*
+Kings-conexao*.json
+*.pem
+*.key
