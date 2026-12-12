@@ -1,10 +1,22 @@
 # Como reproduzir a demonstração do Kings Lêndeas
 
-O exemplo usa equipes fictícias. Todas as operações abaixo são locais. Você precisa do Git, Node.js 24 ou superior e npm. A validação de referência usou Node.js 24.24.0.
+A validação de referência usou Node.js 24.24.0 e npm. A demonstração e os testes rodam localmente, sem instalar dependências. Escolha uma das duas opções.
 
-## Versão de referência
+## Edição publicada no Zenodo
 
-Para testar exatamente o código identificado no [arquivo de citação](../CITATION.cff), escolha uma pasta vazia e execute os comandos a seguir.
+Para reproduzir a edição identificada em [CITATION.cff](../CITATION.cff), baixe `Kings_Arena_Core_25134081_demo1.zip` no [Zenodo](https://doi.org/10.5281/zenodo.25134081). A versão `git-ad349404c72f-demo.1` substitui os catálogos da versão-base por dados sintéticos e mantém identificadores usados pelos testes. Os nomes mostrados no draft diferem entre as edições.
+
+Extraia o ZIP e abra o terminal na pasta que contém `package.json`.
+
+```sh
+node --version
+npm test
+npm run demo
+```
+
+## Versão-base do GitHub
+
+Para conferir o código anterior à substituição dos catálogos, use Git em uma pasta vazia.
 
 ```sh
 git clone https://github.com/Iguxw/kings-lendeas-draft.git
@@ -15,8 +27,6 @@ node --version
 npm test
 npm run demo
 ```
-
-Se você já extraiu o ZIP do núcleo, abra o terminal na pasta com `package.json` e execute apenas os três últimos comandos. Não há dependências para instalar.
 
 ## Como conferir o resultado
 
