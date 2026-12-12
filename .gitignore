@@ -2,6 +2,7 @@
 node_modules/
 dist/
 .next/
+.vinext/
 coverage/
 .wrangler/
 .observer-state/
@@ -27,6 +28,7 @@ Kings-conexao*.json
 *.tar
 *.tar.gz
 *.sql
+!kings-arena/drizzle/*.sql
 *.dump
 *.log
 *.sqlite*
@@ -35,9 +37,6 @@ Kings-conexao*.json
 *.p8
 *.ovpn
 .npmrc
-kings-arena/
-kings-overlay/
-connector/
 privado/
 private/
 backups/

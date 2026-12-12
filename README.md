@@ -4,7 +4,7 @@
 
 **Gestão de campeonatos amadores de League of Legends e transmissão no OBS Studio.**
 
-[Executar o núcleo](#executar-o-núcleo) · [Arquitetura](docs/arquitetura.md) · [Guia de reprodução](docs/reproducao.md) · [Citação](CITATION.cff) · [Licença](LICENSE)
+[Executar o núcleo](#executar-o-núcleo) · [Rodar a aplicação localmente com VPN](docs/uso-local-com-vpn.md) · [Arquitetura](docs/arquitetura.md) · [Guia de reprodução](docs/reproducao.md) · [Citação](CITATION.cff) · [Licença](LICENSE)
 
 Nos intervalos entre partidas, precisávamos trocar imagens e atualizar placares à mão antes de a transmissão voltar. Na terceira edição do nosso torneio beneficente entre amigos, com seis equipes, usamos o Kings Lêndeas para conectar a organização das partidas às cenas da transmissão.
 
@@ -43,11 +43,12 @@ Na [versão de referência](docs/reproducao.md), os 61 testes passaram. Ao execu
 | Recurso | O que você pode explorar |
 | --- | --- |
 | [Núcleo da arena](exemplos/arena-core/README.md) | Classificação, desempates, séries MD1, MD3 e MD5, cronômetros e estatísticas |
+| [Aplicação completa](kings-arena/README.md) | Painel local do organizador, salas para os capitães e saídas para OBS |
 | [Testes automatizados](exemplos/arena-core/tests/) | Regras de draft, avanço de equipes e situações de regressão |
 | [Exemplo de chaveamento](exemplos/chaveamento/README.md) | Duas semifinais e uma final com quatro equipes fictícias |
 | [Arquitetura da plataforma](docs/arquitetura.md) | Relação entre painel, capitães, observador e cenas no OBS |
 
-A aplicação completa utiliza TypeScript, React, Drizzle ORM e Cloudflare D1. Este repositório reúne o núcleo demonstrativo e a documentação. A interface administrativa, a API autenticada, o conector local do observador e os dados reais ficam fora da distribuição pública.
+A aplicação completa utiliza TypeScript, React, Drizzle ORM e Cloudflare D1. O código do Arena e do gateway está em [kings-arena](kings-arena/README.md) e [kings-overlay](kings-overlay/README.md). Para usar as três telas em computadores ligados por uma VPN, siga o [guia de execução local com VPN](docs/uso-local-com-vpn.md). O repositório não contém dados reais de campeonatos, credenciais nem estado local do banco.
 
 ## Autoria e citação
 
