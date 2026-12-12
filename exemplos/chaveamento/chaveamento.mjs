@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Igor Santos Barros and Pedro Gustavo de Sousa Beckman.
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// See LICENSE and NOTICE in the repository root.
 export function criarChaveamento(equipes) {
   if (!Array.isArray(equipes) || equipes.length !== 4) {
     throw new Error("Informe quatro equipes em ordem de classificação.");

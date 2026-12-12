@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Igor Santos Barros and Pedro Gustavo de Sousa Beckman.
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// See LICENSE and NOTICE in the repository root.
 import { demoInitial, command, sequence } from './lib/arena.ts';
 import { captainCommand, lockouts } from './lib/competition.ts';
 import { championSnapshot } from './lib/champion-snapshot.ts';

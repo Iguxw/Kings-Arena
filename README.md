@@ -59,6 +59,12 @@ Os metadados de citação estão em [CITATION.cff](CITATION.cff).
 
 ## Licença
 
+© 2026 Igor Santos Barros e Pedro Gustavo de Sousa Beckman. [Autoria](AUTHORS.md) · [Histórico](CHANGELOG.md)
+
+Ao redistribuir o código desta versão, repasse a licença ou seu endereço e preserve as linhas de [NOTICE](NOTICE). Consulte as [orientações de uso e licenciamento comercial](COMMERCIAL_USE.md).
+
+Para propor mudanças, leia [Como contribuir](CONTRIBUTING.md). Para comunicar problemas em particular, veja [Segurança](SECURITY.md).
+
 O código original publicado neste repositório está disponível sob a [PolyForm Noncommercial License 1.0.0](LICENSE). A licença permite usar, modificar e distribuir o código para as finalidades previstas em seus termos. Para usos comerciais que ultrapassem essas permissões, solicite autorização prévia aos titulares.
 
 Consulte [Escopo da licença e materiais de terceiros](THIRD_PARTY.md) antes de redistribuir o projeto.
