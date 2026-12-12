@@ -49,3 +49,13 @@ O núcleo exige Node.js 24+ e roda localmente, sem instalação de dependências
 
 Este repositório apresenta o Kings Lêndeas como projeto de portfólio. Os exemplos usam equipes fictícias. Projeto independente da Riot Games.
 
+
+## Autoria
+
+Igor Santos Barros e Pedro Gustavo de Sousa Beckman desenvolveram o Kings Lêndeas em conjunto.
+
+## Licença
+
+O código original publicado neste repositório está disponível sob a [PolyForm Noncommercial License 1.0.0](LICENSE). A licença permite usar, modificar e distribuir o código para as finalidades previstas em seus termos. Para usos comerciais que ultrapassem essas permissões, solicite autorização prévia aos titulares.
+
+Consulte [Escopo da licença e materiais de terceiros](THIRD_PARTY.md) antes de redistribuir o projeto.
