@@ -1,46 +1,127 @@
-# Instalação local
+# Instalação local — Windows, LAN e VPN
 
-## Requisitos
+Este guia descreve o procedimento fornecido pelos desenvolvedores para a instalação independente do Kings Arena no Windows. Não é necessário utilizar a conta ou a instalação hospedada dos autores.
 
-Git, Node.js 24, npm e um terminal. OBS Studio é opcional para o núcleo e necessário para testar a transmissão. Use dados fictícios. Nunca publique arquivos de configuração locais.
+## 1. Pré-requisitos
+
+- Node.js 24 com npm: https://nodejs.org/
+- Git: https://git-scm.com/
+- PowerShell ou Prompt de Comando.
+- OBS Studio, caso deseje realizar transmissões: https://obsproject.com/
+- VPN privada, caso os capitães estejam fora da rede local. Todos os participantes precisam ter acesso à mesma rede virtual autorizada.
+
+Confira no terminal:
+
+```powershell
+node --version
+npm --version
+git --version
+```
+
+## 2. Baixe e instale
+
+Abra o terminal em uma pasta de sua escolha:
+
+```powershell
+git clone https://github.com/Iguxw/Kings-Arena.git
+cd Kings-Arena/kings-arena
+npm install
+npm ci
+npm run build
+```
+
+Este é o fluxo indicado pelos desenvolvedores. Em um clone com lockfile válido, npm ci por si só normalmente é suficiente; npm install seguido de npm ci reinstala as dependências. Para reprodução exata da versão publicada, prefira o lockfile versionado e não envie alterações locais de dependências ao repositório. Caso qualquer comando falhe, não avance para a etapa seguinte.
+
+## 3. Prepare o banco local
+
+Somente na primeira instalação, com banco vazio, execute separadamente e nesta ordem:
+
+```powershell
+npx wrangler d1 execute DB --config dist/server/wrangler.json --local --persist-to .wrangler/state --file drizzle/0000_moaning_thunderbolts.sql
+
+npx wrangler d1 execute DB --config dist/server/wrangler.json --local --persist-to .wrangler/state --file drizzle/0001_glorious_thor_girl.sql
+```
+
+Esses comandos criam as tabelas locais; não executam migrações na hospedagem remota. Não use --remote. Não repita em um banco existente nem apague a pasta .wrangler/state para resolver erros: ela pode conter campeonatos e dados. Faça backup privado antes de qualquer atualização.
+
+## 4. Configure a rede e a chave exclusiva da instalação
+
+Ainda na pasta kings-arena, no Windows:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\scripts\setup-local-network.ps1
+```
+
+Execute somente a cópia revisada do script deste repositório. Bypass vale para esse processo PowerShell; não altere permanentemente a política de execução nem desative proteções do computador. Em ambiente gerenciado, respeite as regras da organização.
+
+O script prepara .env.local e .dev.vars e gera uma chave criptográfica aleatória se ainda não existir. Nunca compartilhe esses arquivos. Não substitua a chave de uma instalação existente sem preservar as integrações criptografadas.
+
+Abra o arquivo Kings-Arena\kings-arena\.env.local em um editor (se estiver na pasta kings-arena, basta abrir .env.local):
+
+```powershell
+notepad .env.local
+```
+
+Mantenha VITE_LOCAL_NETWORK_MODE=true e ajuste somente a origem de saída para o endereço IPv4 do computador anfitrião, acessível pelos participantes:
+
+```dotenv
+VITE_LOCAL_NETWORK_MODE=true
+VITE_LOCAL_OUTPUT_ORIGIN=http://IP_LOCAL:5173
+```
+
+Substitua IP_LOCAL pelo endereço real, sem espaços. Exemplo fictício para LAN:
+
+```dotenv
+VITE_LOCAL_OUTPUT_ORIGIN=http://192.168.1.50:5173
+```
+
+Para VPN, use o IPv4 atribuído pela VPN ao anfitrião (não o IP de outro participante, nem o IP da rede Wi-Fi se os participantes só alcançam a rede virtual). O comando ipconfig ajuda a identificar os adaptadores. Salve o arquivo. Não inclua barras adicionais no final da origem.
+
+## 5. Inicie o Kings Arena
+
+```powershell
+npm run dev:lan
+```
+
+Mantenha o terminal aberto e acesse http://localhost:5173 no computador anfitrião. O painel administrativo permanece no anfitrião; não exponha o servidor de desenvolvimento diretamente à internet. Para parar, use Ctrl+C.
+
+Se o terminal indicar outra porta, encerre o servidor conflitante de forma segura ou ajuste a configuração antes de continuar; a origem de saída deve corresponder à porta efetivamente usada.
+
+## 6. Capitães e OBS
+
+Os participantes precisam conseguir alcançar o endereço configurado em VITE_LOCAL_OUTPUT_ORIGIN. Use somente uma LAN confiável ou VPN privada com participantes autorizados e regras de firewall restritas à rede necessária. Não faça redirecionamento de porta pública nem desative o firewall. A VPN não substitui a autorização da aplicação.
+
+No painel, crie uma competição fictícia e gere os convites de capitães e links privados das saídas. Compartilhe cada link somente com seu destinatário. No OBS Studio, adicione uma Fonte de navegador, cole o link privado da saída e configure 1920 × 1080. Confirme que o placar e o draft acompanham o painel.
+
+Os links contêm credenciais: não publique em capturas, issues ou documentos. Se houver mudança de IP, ajuste .env.local, reinicie o servidor e gere novamente os links conforme necessário.
+
+## 7. Próximas utilizações
+
+Após a instalação inicial, abra o terminal em Kings-Arena/kings-arena e execute npm run dev:lan. Não reinstale dependências nem recrie o banco a cada uso. Preserve .wrangler/state, .dev.vars e .env.local; mantenha cópias privadas.
+
+## Solução de problemas
+
+| Sintoma | Verificação |
+| --- | --- |
+| node, npm ou git não reconhecido | Confirme a instalação e reabra o terminal. |
+| Build falha | Confira a versão do Node, lockfile e mensagens de erro. |
+| Tabela já existe | Não recrie o banco; verifique se já foi inicializado. |
+| Painel não carrega | Confira o terminal, a porta 5173 e as migrações. |
+| Capitães não conseguem acessar | Confira IP da VPN/LAN, conectividade, firewall restrito e origem de saída. |
+| OBS vazio | Confira o link privado, etapa, saída, acesso de rede e servidor em execução. |
 
 ## Núcleo demonstrativo
 
-```sh
-git clone https://github.com/Iguxw/Kings-Arena.git
+Para executar apenas os exemplos sem dependências externas, em um clone novo:
+
+```powershell
 cd Kings-Arena/exemplos/arena-core
 npm test
 npm run demo
 ```
 
-## Arena web
+## Validação
 
-Em um clone novo, a partir da raiz do repositório:
+Na pasta kings-arena, execute node --experimental-strip-types --test "tests/*.test.mjs". Na pasta kings-overlay, execute node --test security.test.mjs. Consulte [validação](validacao.md), [homologação](homologacao.md), [Arena](../kings-arena/README.md) e [Overlay](../kings-overlay/README.md).
 
-```sh
-cd kings-arena
-npm run install:ci
-npm run build
-npx wrangler d1 execute DB --config dist/server/wrangler.json --local --persist-to .wrangler/state --file drizzle/0000_moaning_thunderbolts.sql
-npx wrangler d1 execute DB --config dist/server/wrangler.json --local --persist-to .wrangler/state --file drizzle/0001_glorious_thor_girl.sql
-npm run dev
-```
-
-Os comandos npm de desenvolvimento e build geram automaticamente um manifesto local de hospedagem, se ausente, com apenas o binding DB. Um manifesto existente nunca é sobrescrito. Aplique as migrações somente em um banco novo, na ordem indicada. Abra a URL exibida pelo terminal (normalmente localhost:5173). Se o build ou instalação falhar, registre o erro e consulte o README do Arena. Este procedimento deriva da documentação do projeto; não é uma homologação de instalação limpa.
-
-## Rede local e OBS (Windows)
-
-Na pasta kings-arena, em PowerShell, execute:
-
-```powershell
-powershell -ExecutionPolicy Bypass -File .\scripts\setup-local-network.ps1
-npm run dev:lan
-```
-
-Use apenas uma rede confiável. Compartilhe links de capitães e de transmissão somente com os destinatários autorizados. Adicione a fonte de navegador no OBS em 1920 × 1080. Não exponha o servidor de desenvolvimento diretamente à internet.
-
-Para hospedagem própria, consulte [Arena](../kings-arena/README.md), [Overlay](../kings-overlay/README.md) e [LEIA-ME](../LEIA-ME.md). Gere segredos novos em cada instalação. Não reutilize credenciais antigas.
-
-## Testes
-
-Na pasta kings-arena, execute `node --experimental-strip-types --test "tests/*.test.mjs"`. Na pasta kings-overlay, execute `node --test security.test.mjs`. Consulte [validação](validacao.md).
+O build e as migrações foram aprovados anteriormente no GitHub Actions. O procedimento de Windows e VPN foi fornecido pelos desenvolvedores; a homologação integral em Windows, com clientes remotos e OBS, ainda exige registro de execução real.

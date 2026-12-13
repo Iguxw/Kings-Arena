@@ -6,6 +6,14 @@
 
 Kings Arena, originally developed for the Kings Lêndeas tournament, is an independent software project for community League of Legends tournament management and OBS Studio broadcast production. It integrates tournament stages, standings, series, captain draft rooms, broadcast overlays and local spectator data integration.
 
+## Why Kings Arena exists
+
+Kings Arena grew out of our experience organizing the community tournament Kings Lêndeas. In the first edition, managing teams, players and drafts without an integrated tool was difficult. In the second, we used free online platforms but still had to switch between several tools. For the third edition, we decided to build our own platform. Kings Arena is developed by Igor Santos Barros and Pedro Gustavo de Sousa Beckman.
+
+The objective is to integrate team registration, participant draws, tournament brackets, captain draft rooms and OBS broadcast overlays into a single workflow. We have not yet formally measured the reduction in operational effort.
+
+[Project history and scope (Portuguese)](docs/historia.md)
+
 ## Repository
 
 | Component | Purpose |
@@ -23,12 +31,16 @@ npm test
 npm run demo
 ```
 
-Full application installation requires dependencies and local database setup. Production credentials, real databases and generated builds are not distributed. The [validation plan](docs/validacao.md) distinguishes automated checks from pending end-to-end evaluation.
+Full Windows application installation requires dependencies, a build, local database migrations and network configuration. Follow the [step-by-step Windows, LAN and private VPN guide (Portuguese)](docs/instalacao.md). The organizer uses localhost:5173; authorized participants use the configured host address. Do not expose the development server to the public internet. Production credentials, real databases and generated builds are not distributed. The [validation plan](docs/validacao.md) distinguishes automated checks from pending end-to-end evaluation.
+
+## Validation status
+
+A previous release-candidate baseline recorded 355 passing automated tests in [GitHub Actions](https://github.com/Iguxw/Kings-Arena/actions/runs/49057240268), with no failures. A later run validated the local D1 migrations. Independent installation, VPN access and practical OBS testing remain subject to final validation.
 
 ## Research and citation
 
 The [Zenodo DOI](https://doi.org/10.5281/zenodo.25134081) identifies the historical synthetic-data demonstration, not the current application source. See [CITATION.cff](CITATION.cff) for citation details.
 
-Developed by Igor Santos Barros and Pedro Gustavo de Sousa Beckman. Original published code is licensed under [PolyForm Noncommercial 1.0.0](LICENSE); preserve [NOTICE](NOTICE) and consult [third-party terms](THIRD_PARTY.md). Commercial uses beyond the license require permission.
+Developed by Igor Santos Barros and Pedro Gustavo de Sousa Beckman. Original published code is licensed under [PolyForm Noncommercial 1.0.0](LICENSE); preserve [NOTICE](NOTICE) and consult [third-party terms](THIRD_PARTY.md). The authors retain their intellectual property rights in the original work. Source availability does not transfer ownership. Noncommercial use, adaptation and redistribution are permitted within the license terms; uses beyond those terms require prior permission. This is source-available software, not an OSI-approved open-source license. Third-party materials retain their separate terms. The historical DOI will remain valid when the full release receives its own DOI.
 
 Kings Lêndeas is not endorsed or sponsored by Riot Games.
