@@ -1,5 +1,7 @@
 # Kings Lêndeas
 
+![Kings Lêndeas — tournament management and broadcast](docs/imagens/banner.svg)
+
 [Português](README.md) · [Installation (PT-BR)](docs/instalacao.md) · [Architecture](docs/arquitetura.md)
 
 Kings Lêndeas is an independent software project for community League of Legends tournament management and OBS Studio broadcast production. It integrates tournament stages, standings, series, captain draft rooms, broadcast overlays and local spectator data integration.

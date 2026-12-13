@@ -1,5 +1,7 @@
 # Kings Lêndeas
 
+![Kings Lêndeas — gestão de torneios e transmissão](docs/imagens/banner.svg)
+
 **Plataforma de gestão de campeonatos comunitários de League of Legends e produção de transmissões no OBS Studio.**
 
 [![DOI da edição demonstrativa](https://zenodo.org/badge/DOI/10.5281/zenodo.25134081.svg)](https://doi.org/10.5281/zenodo.25134081)
@@ -43,6 +45,10 @@ npm run demo
 ```
 
 Para instalar a aplicação web, siga o [guia de instalação](docs/instalacao.md). O código dos módulos está disponível; credenciais, bancos de produção, configurações privadas de hospedagem e artefatos compilados não acompanham a versão atual.
+
+## Interface e demonstrações
+
+Consulte o [roteiro de capturas](docs/galeria.md) para reproduzir as principais telas em um ambiente fictício. Capturas reais ainda serão incluídas após o ensaio local.
 
 ## Validação e pesquisa
 
