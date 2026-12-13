@@ -10,6 +10,28 @@ Organize campeonatos comunitários de **League of Legends** e leve cada etapa ao
 
 [Instalação](docs/instalacao.md) · [Ensaio de uma série](docs/galeria.md) · [Notas da beta](https://github.com/Iguxw/Kings-Arena/releases/tag/v2.0.0-beta.1) · [English](README-en.md)
 
+## Kings Arena em ação
+
+### Painel do campeonato
+
+Acompanhe a série pela agenda, confira o caminho até a final no chaveamento e consulte as estatísticas dos campeões.
+
+[![O painel alterna entre visão geral, agenda, chaveamento e estatísticas dos campeões.](docs/imagens/01-painel.gif)](docs/imagens/01-painel.gif)
+
+### Filtros do draft
+
+Veja como a lista de campeões muda ao alternar entre Topo, Selva, Meio, Atirador e Suporte.
+
+[![A sala de pick e ban filtra a grade de campeões por posição antes da confirmação do banimento.](docs/imagens/02-draft.gif)](docs/imagens/02-draft.gif)
+
+### Overlays para OBS Studio
+
+Confira a tela de espera, o chaveamento e a chamada da próxima partida. Na sequência, o overlay de estatísticas alterna automaticamente entre os dois elencos.
+
+[![As prévias de transmissão mostram o próximo confronto e os elencos de NTK e GGG.](docs/imagens/03-transmissao.gif)](docs/imagens/03-transmissao.gif)
+
+_Capturas do Kings Lêndeas editadas para demonstração. Selecione um GIF para vê-lo em tamanho original._
+
 ## Da inscrição à transmissão
 
 | Etapa | Como funciona |
