@@ -11,3 +11,5 @@ Kings Arena é o nome do software; Kings Lêndeas permanece como a origem histó
 7. Atualize o CITATION.cff para a nova edição somente com o DOI efetivamente atribuído.
 
 A licença dos autores permanece PolyForm Noncommercial 1.0.0. Não confunda publicação de código-fonte com garantia de confidencialidade ou autorização para redistribuir materiais de terceiros.
+
+Antes de publicar, preencha a evidência real em [homologação](homologacao.md). A geração automática de arquivos não autoriza distribuição.

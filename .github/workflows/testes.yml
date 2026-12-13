@@ -57,5 +57,10 @@ jobs:
       - run: npm run install:ci
       - run: node --experimental-strip-types --test "tests/*.test.mjs"
       - run: npm run build
+      - name: Testar migrações em banco D1 local vazio
+        run: |
+          npx --no-install wrangler d1 execute DB --config dist/server/wrangler.json --local --persist-to .wrangler/ci-validation --file drizzle/0000_moaning_thunderbolts.sql
+          npx --no-install wrangler d1 execute DB --config dist/server/wrangler.json --local --persist-to .wrangler/ci-validation --file drizzle/0001_glorious_thor_girl.sql
+          npx --no-install wrangler d1 execute DB --config dist/server/wrangler.json --local --persist-to .wrangler/ci-validation --command "SELECT name FROM sqlite_master WHERE type='table' AND name IN ('arena_state','integration_secrets');"
       - run: npm audit --omit=dev --audit-level=high
         if: always()

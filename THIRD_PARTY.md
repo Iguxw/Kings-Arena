@@ -17,10 +17,14 @@ O Kings Lêndeas é um projeto independente. League of Legends e as marcas assoc
 | --- | --- | --- |
 | Catálogos de campeões e orientações de composição | Riot Data Dragon | Confirmar permissões de redistribuição ou substituir por dados sintéticos |
 | Dados de posições e fixture de cliente | CommunityDragon | Conferir termos e atribuição |
-| Fixture lolalytics-shen-nocturne-30.json | Lolalytics (identificação pelo nome e estrutura) | Confirmar origem e autorização ou substituir por fixture sintética |
+| Teste historical-matchups.test.mjs | Resposta sintética construída localmente, sem amostra copiada | Preservar identificação como sintética |
 | riot-root.cer | Certificado público Riot, conforme README do conector | Conferir procedência e condições |
 | scripts/vite/sites-vite-plugin.ts | OpenAI, licença MIT incluída | Preservar licença adjacente |
 | vendor/shadcn-tailwind-4.13.0.css | shadcn, licença MIT incluída | Preservar licença adjacente |
 | Dependências npm | Licenças individuais | Revisar inventário do lockfile antes de redistribuir dependências |
 
 Este inventário não comprova autorização para redistribuição. Não inclua materiais sem autorização confirmada no pacote científico integral.
+
+## Revisão de redistribuição
+
+A política [Legal Jibber Jabber](https://www.riotgames.com/pt-br/juridico) e as [políticas de desenvolvedores](https://developer.riotgames.com/policies/general) da Riot não equivalem a uma licença irrestrita de redistribuição de dados. O [CommunityDragon](https://explore.communitydragon.org/lol/) identifica os materiais como pertencentes à Riot. A [API LoLalytics](https://a3.lolalytics.com/) informa restrição de uso de seus dados. A fixture copiada foi removida da versão corrente e substituída por dados sintéticos nos testes. Isso não remove cópias do histórico nem autoriza a integração em produção. Outros catálogos, textos, fontes e serviços ainda exigem análise específica. Não publicar pacote integral antes de autorização ou substituição validada.
