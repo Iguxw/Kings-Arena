@@ -1,6 +1,6 @@
 # Histórico do Kings Arena
 
-## 1.0.0 — preparação de lançamento (ainda sem tag ou DOI novo)
+## 1.0.0 — 13/12/2026
 
 - Gestão de campeonatos, equipes, jogadores, sorteios, fases, séries e chaveamentos.
 - Salas de capitães e draft Normal, Fearless e Ironman.
@@ -18,7 +18,7 @@
 
 - Publicação do código-fonte do Arena e Overlay, com exclusão de arquivos locais sensíveis e builds.
 - Atualização da apresentação em português e inglês, instalação e plano de validação.
-- A edição demonstrativa do Zenodo permanece inalterada; a próxima release integral ainda não foi publicada.
+- Release v1.0.0 publicada no GitHub; DOI reservado para o novo depósito Zenodo: 10.5281/zenodo.25142532 (publicação não confirmada).
 
 ## Após a edição demonstrativa
 

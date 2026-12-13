@@ -4,7 +4,7 @@ A validação de referência usou Node.js 24.24.0 e npm. A demonstração e os t
 
 ## Edição publicada no Zenodo
 
-Para reproduzir a edição identificada em [CITATION.cff](../CITATION.cff), baixe `Kings_Arena_Core_25134081_demo1.zip` no [Zenodo](https://doi.org/10.5281/zenodo.25134081). A versão `git-ad349404c72f-demo.1` substitui os catálogos da versão-base por dados sintéticos e mantém identificadores usados pelos testes. Os nomes mostrados no draft diferem entre as edições.
+Para reproduzir a edição demonstrativa histórica, caso o registro ainda esteja disponível, baixe `Kings_Arena_Core_25134081_demo1.zip` no [Zenodo](https://doi.org/10.5281/zenodo.25134081). A versão `git-ad349404c72f-demo.1` substitui os catálogos da versão-base por dados sintéticos e mantém identificadores usados pelos testes. Os nomes mostrados no draft diferem entre as edições.
 
 Extraia o ZIP e abra o terminal na pasta que contém `package.json`.
 

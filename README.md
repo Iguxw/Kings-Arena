@@ -4,7 +4,7 @@
 
 **Plataforma de gestão de campeonatos comunitários de League of Legends e produção de transmissões no OBS Studio.**
 
-[![DOI da edição demonstrativa](https://zenodo.org/badge/DOI/10.5281/zenodo.25134081.svg)](https://doi.org/10.5281/zenodo.25134081)
+**DOI reservado para o depósito v1.0.0:** `10.5281/zenodo.25142532` (registro público ainda não confirmado).
 [![Testes](https://github.com/Iguxw/Kings-Arena/actions/workflows/testes.yml/badge.svg)](https://github.com/Iguxw/Kings-Arena/actions/workflows/testes.yml)
 [![Licença](https://img.shields.io/badge/licen%C3%A7a-PolyForm%20Noncommercial-blue)](LICENSE)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6)
@@ -12,7 +12,7 @@
 
 [English](README-en.md) · [Instalação](docs/instalacao.md) · [Arquitetura](docs/arquitetura.md) · [Reprodução científica](docs/reproducao.md) · [Citação](CITATION.cff)
 
-> **Manage. Compete. Broadcast.** · Código disponível para uso não comercial · Versão 1.0.0 em preparação para lançamento
+> **Manage. Compete. Broadcast.** · Código disponível para uso não comercial · [Versão 1.0.0 publicada no GitHub](https://github.com/Iguxw/Kings-Arena/releases/tag/v1.0.0)
 
 ## Por que o Kings Arena existe?
 
@@ -98,7 +98,7 @@ Consulte o [roteiro de capturas](docs/galeria.md) para reproduzir as principais 
 
 A edição demonstrativa arquivada no Zenodo possui 61 testes do núcleo, além de cinco testes separados de chaveamento na base GitHub. Na base candidata anterior, o GitHub Actions registrou 355 testes aprovados (276 Arena, 13 Overlay e 66 núcleo/chaveamento), sem falhas. [Evidência da execução](https://github.com/Iguxw/Kings-Arena/actions/runs/49057240268). A validação posterior de migrações D1 também foi aprovada. [Evidência](https://github.com/Iguxw/Kings-Arena/actions/runs/49057783512). Os desenvolvedores confirmaram a conclusão da preparação operacional; a documentação de homologação distingue essa confirmação das evidências de execução detalhadas. Consulte o [guia de reprodução](docs/reproducao.md). Os resultados verificam regras funcionais em casos testados, não certificam segurança, latência, usabilidade ou funcionamento integral em produção. Consulte também o [plano de validação](docs/validacao.md).
 
-O DOI abaixo identifica **a edição demonstrativa histórica**, não o código atual dos aplicativos. Uma nova edição científica deverá receber metadados e DOI próprios antes de ser citada como versão integral.
+O DOI reservado para a versão 1.0.0 é [10.5281/zenodo.25142532](https://doi.org/10.5281/zenodo.25142532). A publicação do depósito e seu escopo ainda precisam ser confirmados; o DOI anterior identifica somente a demonstração histórica.
 
 ## Autoria, licença e citação
 
@@ -106,7 +106,7 @@ O DOI abaixo identifica **a edição demonstrativa histórica**, não o código 
 
 [Condições de uso e licenciamento](COMMERCIAL_USE.md) · [Histórico e identificação dos autores](AUTHORS.md)
 
-A versão demonstrativa mantém seu DOI histórico. A futura versão integral receberá sua própria identificação no Zenodo; não será atribuído um DOI antes da publicação efetiva.
+A referência ativa do software será atualizada em CITATION.cff após confirmação pública do novo depósito. A citação abaixo é exclusivamente histórica; a disponibilidade do registro anterior não foi confirmada.
 
 **Igor Santos Barros** · [ORCID](https://orcid.org/0009-0000-9360-2323)  
 **Pedro Gustavo de Sousa Beckman** · [ORCID](https://orcid.org/0009-0008-8407-5531)
