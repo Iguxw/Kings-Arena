@@ -98,9 +98,9 @@ Consulte o [roteiro de capturas](docs/galeria.md) para reproduzir as principais 
 
 ## Validação e pesquisa
 
-A edição demonstrativa arquivada no Zenodo possui 61 testes do núcleo, além de cinco testes separados de chaveamento na base GitHub. Na base candidata anterior, o GitHub Actions registrou 355 testes aprovados (276 Arena, 13 Overlay e 66 núcleo/chaveamento), sem falhas. [Evidência da execução](https://github.com/Iguxw/Kings-Arena/actions/runs/49057240268). A validação posterior de migrações D1 também foi aprovada. [Evidência](https://github.com/Iguxw/Kings-Arena/actions/runs/49057783512). Os desenvolvedores confirmaram a conclusão da preparação operacional; a documentação de homologação distingue essa confirmação das evidências de execução detalhadas. Consulte o [guia de reprodução](docs/reproducao.md). Os resultados verificam regras funcionais em casos testados, não certificam segurança, latência, usabilidade ou funcionamento integral em produção. Consulte também o [plano de validação](docs/validacao.md).
+A edição demonstrativa anterior possuía 61 testes do núcleo, além de cinco testes separados de chaveamento na base GitHub. Na base candidata anterior, o GitHub Actions registrou 355 testes aprovados (276 Arena, 13 Overlay e 66 núcleo/chaveamento), sem falhas. [Evidência da execução](https://github.com/Iguxw/Kings-Arena/actions/runs/49057240268). A validação posterior de migrações D1 também foi aprovada. [Evidência](https://github.com/Iguxw/Kings-Arena/actions/runs/49057783512). Os desenvolvedores confirmaram a conclusão da preparação operacional; a documentação de homologação distingue essa confirmação das evidências de execução detalhadas. Consulte o [guia de reprodução](docs/reproducao.md). Os resultados verificam regras funcionais em casos testados, não certificam segurança, latência, usabilidade ou funcionamento integral em produção. Consulte também o [plano de validação](docs/validacao.md).
 
-A versão 1.0.0 foi publicada no Zenodo em 13/12/2026: [10.5281/zenodo.25142532](https://doi.org/10.5281/zenodo.25142532). Para citar todas as versões, utilize o [DOI conceitual](https://doi.org/10.5281/zenodo.25142531). O DOI anterior identifica somente a demonstração histórica.
+A versão 1.0.0 foi publicada no Zenodo em 13/12/2026: [10.5281/zenodo.25142532](https://doi.org/10.5281/zenodo.25142532). Para citar todas as versões, utilize o [DOI conceitual](https://doi.org/10.5281/zenodo.25142531).
 
 ## Autoria, licença e citação
 
@@ -110,12 +110,10 @@ A versão 1.0.0 foi publicada no Zenodo em 13/12/2026: [10.5281/zenodo.25142532]
 
 **Citação da versão 1.0.0:** Barros, I. S., & Beckman, P. G. de S. (2026). *Kings Arena: Plataforma Integrada de Gestão, Automação e Transmissão de Competições de Esportes Eletrônicos* (1.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25142532.
 
-Consulte [CITATION.cff](CITATION.cff). A citação abaixo é exclusivamente histórica; a disponibilidade do registro anterior não foi confirmada.
+Consulte [CITATION.cff](CITATION.cff).
 
 **Igor Santos Barros** · [ORCID](https://orcid.org/0009-0000-9360-2323)  
 **Pedro Gustavo de Sousa Beckman** · [ORCID](https://orcid.org/0009-0008-8407-5531)
-
-Barros, I. S., & Beckman, P. G. de S. (2026). *Kings Lêndeas — Núcleo executável para gestão de competições amadoras de esportes eletrônicos* (git-ad349404c72f-demo.1) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25134081
 
 © 2026 Igor Santos Barros e Pedro Gustavo de Sousa Beckman. O código original publicado é licenciado sob [PolyForm Noncommercial 1.0.0](LICENSE). Preserve os avisos de [NOTICE](NOTICE). Usos comerciais fora das permissões da licença exigem autorização dos titulares. Consulte [materiais de terceiros](THIRD_PARTY.md), [contribuições](CONTRIBUTING.md), [segurança](SECURITY.md), [autoria](AUTHORS.md) e [histórico](CHANGELOG.md).
 

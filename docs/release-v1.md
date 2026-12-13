@@ -18,7 +18,7 @@ Código original sob PolyForm Noncommercial 1.0.0; preserve NOTICE. Materiais ex
 
 ## Antes de publicar
 
-Confirmar o commit aprovado, a regularização da credencial, a evidência operacional e o escopo autorizado do pacote. Não criar tag estável ou depositar o pacote integral antes de concluir esses controles. O DOI histórico 10.5281/zenodo.25134081 permanece associado à demonstração anterior.
+Confirmar o commit aprovado, a regularização da credencial, a evidência operacional e o escopo autorizado do pacote. Não criar tag estável ou depositar o pacote integral antes de concluir esses controles.
 
 ## Metadados propostos para Zenodo
 
