@@ -2,11 +2,13 @@
 
 ![Kings Arena — tournament management and broadcast](docs/imagens/banner.svg)
 
+[![DOI — v2.0.0-beta.1](https://zenodo.org/badge/DOI/10.5281/zenodo.25143618.svg)](https://doi.org/10.5281/zenodo.25143618)
+
 [Português](README.md) · [Installation (PT-BR)](docs/instalacao.md) · [Architecture](docs/arquitetura.md)
 
 Kings Arena, originally developed for the Kings Lêndeas tournament, is an independent software project for community League of Legends tournament management and OBS Studio broadcast production. It integrates tournament stages, standings, series, captain draft rooms, broadcast overlays and local spectator data integration.
 
-> **Experimental v2 workflow:** run the compiled app and its D1 database on your Windows PC, then share a temporary Cloudflare Quick Tunnel URL.
+> **[v2.0.0-beta.1 — experimental workflow](https://github.com/Iguxw/Kings-Arena/releases/tag/v2.0.0-beta.1):** run the compiled app and its D1 database on your Windows PC, then share a temporary Cloudflare Quick Tunnel URL.
 
 ## Why Kings Arena exists
 
@@ -57,8 +59,12 @@ A previous release-candidate baseline recorded 355 passing automated tests in [G
 
 ## Research and citation
 
-The [Zenodo DOI](https://doi.org/10.5281/zenodo.25134081) identifies the historical synthetic-data demonstration, not the current application source. See [CITATION.cff](CITATION.cff) for citation details.
+The [Zenodo DOI 10.5281/zenodo.25143618](https://doi.org/10.5281/zenodo.25143618) identifies the published release **v2.0.0-beta.1** (13 December 2026). Cite the exact version used; see [CITATION.cff](CITATION.cff). This is an experimental beta, not a certification of operational performance.
 
-Developed by Igor Santos Barros and Pedro Gustavo de Sousa Beckman. Original published code is licensed under [PolyForm Noncommercial 1.0.0](LICENSE); preserve [NOTICE](NOTICE) and consult [third-party terms](THIRD_PARTY.md). The authors retain their intellectual property rights in the original work. Source availability does not transfer ownership. Noncommercial use, adaptation and redistribution are permitted within the license terms; uses beyond those terms require prior permission. This is source-available software, not an OSI-approved open-source license. Third-party materials retain their separate terms. The historical DOI will remain valid when the full release receives its own DOI.
+Barros, I. S., & Beckman, P. G. de S. (2026). *Kings Arena: Plataforma integrada de gestão, automação e transmissão de competições de esportes eletrônicos* (Version v2.0.0-beta.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25143618
+
+Previous deposits: [v1.0.0](https://doi.org/10.5281/zenodo.25142532) and [historical synthetic-data demonstration](https://doi.org/10.5281/zenodo.25134081).
+
+Developed by Igor Santos Barros and Pedro Gustavo de Sousa Beckman. Original published code is licensed under [PolyForm Noncommercial 1.0.0](LICENSE); preserve [NOTICE](NOTICE) and consult [third-party terms](THIRD_PARTY.md). The authors retain their intellectual property rights in the original work. Source availability does not transfer ownership. Noncommercial use, adaptation and redistribution are permitted within the license terms; uses beyond those terms require prior permission. This is source-available software, not an OSI-approved open-source license. Third-party materials retain their separate terms.
 
 Kings Lêndeas is not endorsed or sponsored by Riot Games.

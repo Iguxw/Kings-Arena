@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Cite o Kings Arena v1.0.0 usando os metadados abaixo."
+message: "Cite o Kings Arena v2.0.0-beta.1 usando os metadados abaixo."
 type: software
 title: "Kings Arena: Plataforma Integrada de Gestão, Automação e Transmissão de Competições de Esportes Eletrônicos"
 authors:
@@ -9,11 +9,11 @@ authors:
 - given-names: Pedro Gustavo de Sousa
   family-names: Beckman
   orcid: https://orcid.org/0009-0008-8407-5531
-version: "1.0.0"
+version: "v2.0.0-beta.1"
 date-released: "2026-12-13"
-doi: 10.5281/zenodo.25142532
-url: https://doi.org/10.5281/zenodo.25142532
-repository-code: https://github.com/Iguxw/Kings-Arena/tree/v1.0.0
+doi: 10.5281/zenodo.25143618
+url: https://doi.org/10.5281/zenodo.25143618
+repository-code: https://github.com/Iguxw/Kings-Arena/tree/v2.0.0-beta.1
 license: PolyForm-Noncommercial-1.0.0
 abstract: Plataforma independente de gestão de campeonatos comunitários de esportes eletrônicos, com chaveamento, classificação, draft e integração de transmissão com OBS Studio. A licença refere-se ao código original; materiais de terceiros têm condições próprias.
 keywords:

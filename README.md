@@ -4,7 +4,7 @@
 
 **Plataforma de gestão de campeonatos comunitários de League of Legends e produção de transmissões no OBS Studio.**
 
-[![DOI da edição demonstrativa](https://zenodo.org/badge/DOI/10.5281/zenodo.25134081.svg)](https://doi.org/10.5281/zenodo.25134081)
+[![DOI da versão v2.0.0-beta.1](https://zenodo.org/badge/DOI/10.5281/zenodo.25143618.svg)](https://doi.org/10.5281/zenodo.25143618)
 [![Testes](https://github.com/Iguxw/Kings-Arena/actions/workflows/testes.yml/badge.svg)](https://github.com/Iguxw/Kings-Arena/actions/workflows/testes.yml)
 [![Licença](https://img.shields.io/badge/licen%C3%A7a-PolyForm%20Noncommercial-blue)](LICENSE)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6)
@@ -12,7 +12,7 @@
 
 [English](README-en.md) · [Instalação](docs/instalacao.md) · [Arquitetura](docs/arquitetura.md) · [Reprodução científica](docs/reproducao.md) · [Citação](CITATION.cff)
 
-> **Manage. Compete. Broadcast.** · Código disponível para uso não comercial · v2 experimental: execução local com acesso remoto temporário
+> **Manage. Compete. Broadcast.** · Código disponível para uso não comercial · [v2.0.0-beta.1 — versão experimental](https://github.com/Iguxw/Kings-Arena/releases/tag/v2.0.0-beta.1): execução local com acesso remoto temporário
 
 ## Por que o Kings Arena existe?
 
@@ -114,7 +114,7 @@ Consulte o [roteiro de capturas](docs/galeria.md) para reproduzir as principais 
 
 A edição demonstrativa arquivada no Zenodo possui 61 testes do núcleo, além de cinco testes separados de chaveamento na base GitHub. Na base candidata anterior, o GitHub Actions registrou 355 testes aprovados (276 Arena, 13 Overlay e 66 núcleo/chaveamento), sem falhas. [Evidência da execução](https://github.com/Iguxw/Kings-Arena/actions/runs/49057240268). A validação posterior de migrações D1 também foi aprovada. [Evidência](https://github.com/Iguxw/Kings-Arena/actions/runs/49057783512). Os desenvolvedores confirmaram a conclusão da preparação operacional; a documentação de homologação distingue essa confirmação das evidências de execução detalhadas. Consulte o [guia de reprodução](docs/reproducao.md). Os resultados verificam regras funcionais em casos testados, não certificam segurança, latência, usabilidade ou funcionamento integral em produção. Consulte também o [plano de validação](docs/validacao.md).
 
-O DOI abaixo identifica **a edição demonstrativa histórica**, não o código atual dos aplicativos. Uma nova edição científica deverá receber metadados e DOI próprios antes de ser citada como versão integral.
+O [DOI 10.5281/zenodo.25143618](https://doi.org/10.5281/zenodo.25143618) identifica o depósito da versão **v2.0.0-beta.1**, publicado em 13/12/2026. O registro corresponde à tag [v2.0.0-beta.1](https://github.com/Iguxw/Kings-Arena/releases/tag/v2.0.0-beta.1) e não certifica o funcionamento integral do fluxo experimental de túnel público. Cite a versão efetivamente utilizada.
 
 ## Autoria, licença e citação
 
@@ -122,12 +122,12 @@ O DOI abaixo identifica **a edição demonstrativa histórica**, não o código 
 
 [Condições de uso e licenciamento](COMMERCIAL_USE.md) · [Histórico e identificação dos autores](AUTHORS.md)
 
-A versão demonstrativa mantém seu DOI histórico. A futura versão integral receberá sua própria identificação no Zenodo; não será atribuído um DOI antes da publicação efetiva.
+A citação recomendada para a versão mais recente publicada é v2.0.0-beta.1. As versões anteriores conservam suas referências próprias: [v1.0.0](https://doi.org/10.5281/zenodo.25142532) e [edição demonstrativa histórica](https://doi.org/10.5281/zenodo.25134081).
 
 **Igor Santos Barros** · [ORCID](https://orcid.org/0009-0000-9360-2323)  
 **Pedro Gustavo de Sousa Beckman** · [ORCID](https://orcid.org/0009-0008-8407-5531)
 
-Barros, I. S., & Beckman, P. G. de S. (2026). *Kings Lêndeas — Núcleo executável para gestão de competições amadoras de esportes eletrônicos* (git-ad349404c72f-demo.1) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25134081
+Barros, I. S., & Beckman, P. G. de S. (2026). *Kings Arena: Plataforma integrada de gestão, automação e transmissão de competições de esportes eletrônicos* (Versão v2.0.0-beta.1) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25143618
 
 © 2026 Igor Santos Barros e Pedro Gustavo de Sousa Beckman. O código original publicado é licenciado sob [PolyForm Noncommercial 1.0.0](LICENSE). Preserve os avisos de [NOTICE](NOTICE). Usos comerciais fora das permissões da licença exigem autorização dos titulares. Consulte [materiais de terceiros](THIRD_PARTY.md), [contribuições](CONTRIBUTING.md), [segurança](SECURITY.md), [autoria](AUTHORS.md) e [histórico](CHANGELOG.md).
 

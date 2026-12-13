@@ -1,4 +1,4 @@
-# Kings Arena 1.0.0 — notas de lançamento (rascunho)
+# Kings Arena 1.0.0 — notas históricas de lançamento
 
 **Autores:** Igor Santos Barros e Pedro Gustavo de Sousa Beckman.
 
@@ -34,4 +34,4 @@ Não substituir CITATION.cff antes de obter um DOI efetivo.
 
 A [release v1.0.0](https://github.com/Iguxw/Kings-Arena/releases/tag/v1.0.0) e o [registro Zenodo](https://doi.org/10.5281/zenodo.25142532) foram publicados em 13/12/2026. A revisão de redistribuição permanece sem comprovação.
 
-Referência científica da release: [10.5281/zenodo.25142532](https://doi.org/10.5281/zenodo.25142532). Consulte CITATION.cff na branch principal; a tag original permanece imutável.
+Referência científica **desta release histórica**: [10.5281/zenodo.25142532](https://doi.org/10.5281/zenodo.25142532). A tag original permanece imutável. Para a versão experimental mais recente, consulte [v2.0.0-beta.1](https://doi.org/10.5281/zenodo.25143618) e o [arquivo CITATION.cff da branch principal](../CITATION.cff).
