@@ -1,2 +1,0 @@
-import{n as e}from"./riot-E7JaiFGC.js";import{env as t}from"cloudflare:workers";async function n(){if(t.RIOT_API_KEY)return t.RIOT_API_KEY;let n=await t.DB.prepare(`SELECT ciphertext FROM integration_secrets WHERE id = ?`).bind(`riot`).first();return n?e(n.ciphertext,t.INTEGRATION_ENCRYPTION_KEY):null}export{n as t};
-//# sourceMappingURL=riot-key-CC3dsz9W.js.map
