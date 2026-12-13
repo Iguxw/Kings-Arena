@@ -12,9 +12,25 @@
 
 [English](README-en.md) · [Instalação](docs/instalacao.md) · [Arquitetura](docs/arquitetura.md) · [Reprodução científica](docs/reproducao.md) · [Citação](CITATION.cff)
 
+> **Manage. Compete. Broadcast.** · Código disponível para uso não comercial · Versão candidata 1.0.0-rc.1
+
+## Por que o Kings Arena existe?
+
+O Kings Arena nasceu da nossa experiência com o campeonato comunitário Kings Lêndeas. Na primeira edição, organizar equipes, jogadores e drafts sem um sistema integrado deu bastante trabalho. Na segunda, recorremos a plataformas gratuitas, mas ainda precisávamos alternar entre várias ferramentas. Na terceira, decidimos desenvolver uma solução própria que reunisse essas etapas em um só lugar. Assim nasceu o Kings Arena, desenvolvido por Igor Santos Barros e Pedro Gustavo de Sousa Beckman.
+
+| Edição do campeonato | Abordagem | Aprendizado |
+| --- | --- | --- |
+| 1ª | Organização predominantemente manual | Necessidade de controle centralizado |
+| 2ª | Ferramentas gratuitas e serviços separados | Necessidade de integração |
+| 3ª | Desenvolvimento de uma plataforma própria | Unificar gestão, draft, chaveamento e transmissão |
+
+O objetivo é centralizar o fluxo competitivo, do cadastro e sorteio das equipes à transmissão no OBS, reduzindo a necessidade de alternar entre ferramentas. Ainda não medimos formalmente a redução do esforço operacional.
+
+[História, objetivos e escopo](docs/historia.md) · [Autoria e propriedade intelectual](AUTHORS.md)
+
 ## Visão geral
 
-O Kings Arena, originado no campeonato Kings Lêndeas, conecta a organização de torneios, as decisões dos capitães e as cenas de transmissão. Surgiu da necessidade de reduzir intervenções manuais entre partidas de campeonatos comunitários. É um projeto independente, desenvolvido por Igor Santos Barros e Pedro Gustavo de Sousa Beckman.
+O Kings Arena reúne a organização do torneio, as decisões dos capitães e as cenas de transmissão. A plataforma é independente e voltada a campeonatos comunitários.
 
 | Módulo | Recursos |
 | --- | --- |
@@ -33,6 +49,17 @@ flowchart LR
   A --> G[Kings Overlay] --> OBS[OBS Studio]
 ```
 
+## Recursos principais
+
+| Área | Recursos |
+| --- | --- |
+| Organização | Cadastro de equipes e jogadores, sorteio e configuração de participantes, fases e séries |
+| Competição | Grupos, pontos, eliminatórias, chaveamento e classificação |
+| Draft | Salas de capitães, picks e bans, cronômetro e regras Normal, Fearless e Ironman |
+| Transmissão | Placar, draft, chaveamento, espera, próxima partida, estatísticas e composição |
+| Personalização | Identidade visual do campeonato e ajustes de overlays |
+| Integrações | OBS Studio, dados de referência e observador local, sujeitos à disponibilidade e às condições dos provedores |
+
 ## Comece em poucos minutos
 
 Para experimentar o núcleo sem credenciais ou instalação de dependências, utilize Node.js 24:
@@ -44,7 +71,7 @@ npm test
 npm run demo
 ```
 
-Para instalar a aplicação web, siga o [guia de instalação](docs/instalacao.md). O código dos módulos está disponível; credenciais, bancos de produção, configurações privadas de hospedagem e artefatos compilados não acompanham a versão atual.
+Para instalar a aplicação web completa no Windows, siga o **[passo a passo de instalação, LAN e VPN](docs/instalacao.md)**, incluindo Node.js, Git, dependências, build, banco local, configuração do endereço de saída, inicialização e OBS Studio. Nas próximas utilizações, basta iniciar o servidor conforme o guia. O código dos módulos está disponível; credenciais, bancos de produção, configurações privadas de hospedagem e artefatos compilados não acompanham a versão atual.
 
 ## Interface e demonstrações
 
@@ -52,11 +79,17 @@ Consulte o [roteiro de capturas](docs/galeria.md) para reproduzir as principais 
 
 ## Validação e pesquisa
 
-A edição demonstrativa arquivada no Zenodo possui 61 testes do núcleo, além de cinco testes separados de chaveamento na base GitHub. Consulte o [guia de reprodução](docs/reproducao.md). Os resultados verificam regras funcionais em casos testados, não certificam segurança, latência, usabilidade ou funcionamento integral em produção. Consulte também o [plano de validação](docs/validacao.md).
+A edição demonstrativa arquivada no Zenodo possui 61 testes do núcleo, além de cinco testes separados de chaveamento na base GitHub. Na base candidata anterior, o GitHub Actions registrou 355 testes aprovados (276 Arena, 13 Overlay e 66 núcleo/chaveamento), sem falhas. [Evidência da execução](https://github.com/Iguxw/Kings-Arena/actions/runs/49057240268). A validação posterior de migrações D1 também foi aprovada. [Evidência](https://github.com/Iguxw/Kings-Arena/actions/runs/49057783512). A instalação independente via VPN e a homologação real com OBS ainda estão em desenvolvimento. Consulte o [guia de reprodução](docs/reproducao.md). Os resultados verificam regras funcionais em casos testados, não certificam segurança, latência, usabilidade ou funcionamento integral em produção. Consulte também o [plano de validação](docs/validacao.md).
 
 O DOI abaixo identifica **a edição demonstrativa histórica**, não o código atual dos aplicativos. Uma nova edição científica deverá receber metadados e DOI próprios antes de ser citada como versão integral.
 
 ## Autoria, licença e citação
+
+**O projeto é de autoria de Igor Santos Barros e Pedro Gustavo de Sousa Beckman.** Disponibilizar o código não transfere a titularidade intelectual do trabalho original. É permitido utilizar, estudar, adaptar e redistribuir o código original nos limites da licença não comercial, preservando os avisos exigidos. O uso fora dessas permissões exige autorização prévia dos titulares. A licença não é uma licença de código aberto aprovada pela OSI e não concede direitos sobre materiais externos.
+
+[Condições de uso e licenciamento](COMMERCIAL_USE.md) · [Histórico e identificação dos autores](AUTHORS.md)
+
+A versão demonstrativa mantém seu DOI histórico. A futura versão integral receberá sua própria identificação no Zenodo; não será atribuído um DOI antes da publicação efetiva.
 
 **Igor Santos Barros** · [ORCID](https://orcid.org/0009-0000-9360-2323)  
 **Pedro Gustavo de Sousa Beckman** · [ORCID](https://orcid.org/0009-0008-8407-5531)

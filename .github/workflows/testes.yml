@@ -13,10 +13,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '24'
           package-manager-cache: false
@@ -30,10 +30,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '24'
           package-manager-cache: false
@@ -47,15 +47,20 @@ jobs:
       run:
         working-directory: kings-arena
     steps:
-      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '24'
           package-manager-cache: false
       - run: npm run install:ci
       - run: node --experimental-strip-types --test "tests/*.test.mjs"
       - run: npm run build
+      - name: Testar migrações em banco D1 local vazio
+        run: |
+          npx --no-install wrangler d1 execute DB --config dist/server/wrangler.json --local --persist-to .wrangler/ci-validation --file drizzle/0000_moaning_thunderbolts.sql
+          npx --no-install wrangler d1 execute DB --config dist/server/wrangler.json --local --persist-to .wrangler/ci-validation --file drizzle/0001_glorious_thor_girl.sql
+          npx --no-install wrangler d1 execute DB --config dist/server/wrangler.json --local --persist-to .wrangler/ci-validation --command "SELECT name FROM sqlite_master WHERE type='table' AND name IN ('arena_state','integration_secrets');"
       - run: npm audit --omit=dev --audit-level=high
         if: always()
