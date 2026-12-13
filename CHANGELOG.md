@@ -1,5 +1,11 @@
 # Histórico do Kings Arena
 
+## v2.0.0-beta.1 — 13/12/2026
+
+- [Release experimental no GitHub](https://github.com/Iguxw/Kings-Arena/releases/tag/v2.0.0-beta.1) com execução local e acesso remoto temporário por túnel público; modo demonstrativo, use apenas dados fictícios.
+- Depósito científico da versão: [10.5281/zenodo.25143618](https://doi.org/10.5281/zenodo.25143618).
+- Metadados de autoria e citação atualizados no `CITATION.cff`; os DOIs anteriores permanecem vinculados às versões correspondentes.
+
 ## 1.0.0 — 13/12/2026
 
 - Gestão de campeonatos, equipes, jogadores, sorteios, fases, séries e chaveamentos.

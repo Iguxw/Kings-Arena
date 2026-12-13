@@ -1,12 +1,12 @@
-# Como reproduzir a demonstração do Kings Lêndeas
+# Como reproduzir o Kings Arena
 
-A validação de referência usou Node.js 24.24.0 e npm. A demonstração e os testes rodam localmente, sem instalar dependências. Escolha uma das duas opções.
+A validação de referência da edição anterior usou Node.js 24.24.0 e npm. O núcleo demonstrativo roda localmente, sem instalar dependências. Registre a versão utilizada e os resultados de cada nova execução.
 
 ## Registro científico atual
 
-O registro científico atual é o [Kings Arena v1.0.0](https://doi.org/10.5281/zenodo.25142532). Para executar os exemplos da versão atual, utilize o código da tag v1.0.0 e os comandos deste guia. A demonstração anterior utilizava catálogos sintéticos; seus resultados não devem ser confundidos com os da aplicação integral.
+O registro científico atual é o [Kings Arena v2.0.0-beta.1](https://doi.org/10.5281/zenodo.25143618), publicado em 13/12/2026. Baixe o ZIP do Zenodo, ou use a [tag correspondente no GitHub](https://github.com/Iguxw/Kings-Arena/releases/tag/v2.0.0-beta.1), commit `e762022563524051879773097a1f05707e93875f`. Trata-se de uma versão experimental; não atribua a ela evidências de validação de versões anteriores sem executar novamente os testes.
 
-Extraia o ZIP e abra o terminal na pasta que contém `package.json`.
+Extraia o ZIP e abra o terminal na raiz do repositório extraído. Para executar o núcleo, entre em `exemplos/arena-core` (a pasta contém o `package.json`).
 
 ```sh
 node --version
@@ -14,7 +14,22 @@ npm test
 npm run demo
 ```
 
-## Versão-base do GitHub
+Para testar a versão específica a partir do GitHub:
+
+```sh
+git clone https://github.com/Iguxw/Kings-Arena.git
+cd Kings-Arena
+git switch --detach v2.0.0-beta.1
+cd exemplos/arena-core
+npm test
+npm run demo
+```
+
+### Depósitos anteriores
+
+O [Kings Arena v1.0.0](https://doi.org/10.5281/zenodo.25142532) e a [edição demonstrativa histórica](https://doi.org/10.5281/zenodo.25134081) conservam seus respectivos DOIs. A demonstração utilizava catálogos sintéticos; seus resultados não devem ser confundidos com os da aplicação integral.
+
+## Versão-base histórica do GitHub
 
 Para conferir o código anterior à substituição dos catálogos, use Git em uma pasta vazia.
 
@@ -28,7 +43,7 @@ npm test
 npm run demo
 ```
 
-## Como conferir o resultado
+## Como conferir o resultado de referência da edição demonstrativa histórica
 
 | Verificação | Resultado de referência |
 | --- | --- |

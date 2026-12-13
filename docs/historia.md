@@ -27,4 +27,4 @@ A avaliação de redução de esforço, tempo operacional, usabilidade e latênc
 
 ## Continuidade acadêmica
 
-A edição demonstrativa original utilizava dados sintéticos. A versão 1.0.0 foi publicada no [Zenodo](https://doi.org/10.5281/zenodo.25142532). Consulte [validação](validacao.md), [reprodução](reproducao.md), [publicação](publicacao.md) e [autoria](../AUTHORS.md).
+A edição demonstrativa original utilizava dados sintéticos ([DOI histórico](https://doi.org/10.5281/zenodo.25134081)). A versão [v1.0.0](https://doi.org/10.5281/zenodo.25142532) foi publicada no Zenodo em 13/12/2026. O registro científico mais recente é o [Kings Arena v2.0.0-beta.1](https://doi.org/10.5281/zenodo.25143618), uma edição experimental. Consulte [validação](validacao.md), [reprodução](reproducao.md), [publicação](publicacao.md) e [autoria](../AUTHORS.md).
