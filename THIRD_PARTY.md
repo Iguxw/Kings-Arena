@@ -10,3 +10,17 @@ A licença não abrange componentes não publicados, marcas, imagens, dados ou o
 | lib/champion-role-snapshot.ts | Dados de posições do cliente disponíveis via [CommunityDragon 16.22](https://raw.communitydragon.org/16.22/plugins/rcp-fe-lol-champion-statistics/global/default/rcp-fe-lol-champion-statistics.js) |
 
 O Kings Lêndeas é um projeto independente. League of Legends e as marcas associadas pertencem aos seus respectivos titulares.
+
+## Inventário preliminar dos aplicativos
+
+| Material | Origem identificada | Ação antes do depósito integral |
+| --- | --- | --- |
+| Catálogos de campeões e orientações de composição | Riot Data Dragon | Confirmar permissões de redistribuição ou substituir por dados sintéticos |
+| Dados de posições e fixture de cliente | CommunityDragon | Conferir termos e atribuição |
+| Fixture lolalytics-shen-nocturne-30.json | Lolalytics (identificação pelo nome e estrutura) | Confirmar origem e autorização ou substituir por fixture sintética |
+| riot-root.cer | Certificado público Riot, conforme README do conector | Conferir procedência e condições |
+| scripts/vite/sites-vite-plugin.ts | OpenAI, licença MIT incluída | Preservar licença adjacente |
+| vendor/shadcn-tailwind-4.13.0.css | shadcn, licença MIT incluída | Preservar licença adjacente |
+| Dependências npm | Licenças individuais | Revisar inventário do lockfile antes de redistribuir dependências |
+
+Este inventário não comprova autorização para redistribuição. Não inclua materiais sem autorização confirmada no pacote científico integral.

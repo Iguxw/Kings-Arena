@@ -1,11 +1,11 @@
-# Kings Lêndeas
+# Kings Arena
 
-![Kings Lêndeas — gestão de torneios e transmissão](docs/imagens/banner.svg)
+![Kings Arena — gestão de torneios e transmissão](docs/imagens/banner.svg)
 
 **Plataforma de gestão de campeonatos comunitários de League of Legends e produção de transmissões no OBS Studio.**
 
 [![DOI da edição demonstrativa](https://zenodo.org/badge/DOI/10.5281/zenodo.25134081.svg)](https://doi.org/10.5281/zenodo.25134081)
-[![Testes](https://github.com/Iguxw/kings-lendeas-draft/actions/workflows/testes.yml/badge.svg)](https://github.com/Iguxw/kings-lendeas-draft/actions/workflows/testes.yml)
+[![Testes](https://github.com/Iguxw/Kings-Arena/actions/workflows/testes.yml/badge.svg)](https://github.com/Iguxw/Kings-Arena/actions/workflows/testes.yml)
 [![Licença](https://img.shields.io/badge/licen%C3%A7a-PolyForm%20Noncommercial-blue)](LICENSE)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6)
 ![Node.js](https://img.shields.io/badge/Node.js-24-339933)
@@ -14,7 +14,7 @@
 
 ## Visão geral
 
-O Kings Lêndeas conecta a organização de torneios, as decisões dos capitães e as cenas de transmissão. Surgiu da necessidade de reduzir intervenções manuais entre partidas de campeonatos comunitários. É um projeto independente, desenvolvido por Igor Santos Barros e Pedro Gustavo de Sousa Beckman.
+O Kings Arena, originado no campeonato Kings Lêndeas, conecta a organização de torneios, as decisões dos capitães e as cenas de transmissão. Surgiu da necessidade de reduzir intervenções manuais entre partidas de campeonatos comunitários. É um projeto independente, desenvolvido por Igor Santos Barros e Pedro Gustavo de Sousa Beckman.
 
 | Módulo | Recursos |
 | --- | --- |
@@ -38,8 +38,8 @@ flowchart LR
 Para experimentar o núcleo sem credenciais ou instalação de dependências, utilize Node.js 24:
 
 ```sh
-git clone https://github.com/Iguxw/kings-lendeas-draft.git
-cd kings-lendeas-draft/exemplos/arena-core
+git clone https://github.com/Iguxw/Kings-Arena.git
+cd Kings-Arena/exemplos/arena-core
 npm test
 npm run demo
 ```

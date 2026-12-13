@@ -15,6 +15,7 @@ const notice = read('NOTICE').split('\n');
 for (const line of [
   'Copyright (c) 2026 Igor Santos Barros and Pedro Gustavo de Sousa Beckman.',
   'Kings Lêndeas — https://github.com/Iguxw/kings-lendeas-draft',
+  'Kings Arena — https://github.com/Iguxw/Kings-Arena',
   'PolyForm Noncommercial License 1.0.0 — https://polyformproject.org/licenses/noncommercial/1.0.0',
 ]) assert.ok(notice.includes('Required Notice: '+line), 'Confira os créditos em NOTICE.');
 assert.ok(read('LICENSE').startsWith('# PolyForm Noncommercial License 1.0.0\n'));

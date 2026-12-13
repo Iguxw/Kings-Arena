@@ -1,10 +1,10 @@
-# Kings Lêndeas
+# Kings Arena
 
-![Kings Lêndeas — tournament management and broadcast](docs/imagens/banner.svg)
+![Kings Arena — tournament management and broadcast](docs/imagens/banner.svg)
 
 [Português](README.md) · [Installation (PT-BR)](docs/instalacao.md) · [Architecture](docs/arquitetura.md)
 
-Kings Lêndeas is an independent software project for community League of Legends tournament management and OBS Studio broadcast production. It integrates tournament stages, standings, series, captain draft rooms, broadcast overlays and local spectator data integration.
+Kings Arena, originally developed for the Kings Lêndeas tournament, is an independent software project for community League of Legends tournament management and OBS Studio broadcast production. It integrates tournament stages, standings, series, captain draft rooms, broadcast overlays and local spectator data integration.
 
 ## Repository
 
@@ -17,8 +17,8 @@ Kings Lêndeas is an independent software project for community League of Legend
 Run the standalone example using Node.js 24:
 
 ```sh
-git clone https://github.com/Iguxw/kings-lendeas-draft.git
-cd kings-lendeas-draft/exemplos/arena-core
+git clone https://github.com/Iguxw/Kings-Arena.git
+cd Kings-Arena/exemplos/arena-core
 npm test
 npm run demo
 ```

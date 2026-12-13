@@ -12,7 +12,7 @@ authors:
 - given-names: Pedro Gustavo de Sousa
   family-names: Beckman
   orcid: https://orcid.org/0009-0008-8407-5531
-repository-code: https://github.com/Iguxw/kings-lendeas-draft
+repository-code: https://github.com/Iguxw/Kings-Arena
 url: https://doi.org/10.5281/zenodo.25134081
 version: git-ad349404c72f-demo.1
 abstract: O núcleo do Kings Lêndeas implementa regras de classificação, desempate
