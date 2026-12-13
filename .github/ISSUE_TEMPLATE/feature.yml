@@ -1,0 +1,16 @@
+name: Sugerir funcionalidade
+description: Proponha uma melhoria para o Kings Arena.
+title: "[Melhoria]: "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problema ou necessidade
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Solução proposta e benefícios
+    validations:
+      required: true

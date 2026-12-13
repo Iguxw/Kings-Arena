@@ -1,4 +1,4 @@
-# Kings Lêndeas · Arena
+# Kings Arena · Aplicação principal
 
 Plataforma de campeonato de League of Legends: controlador privado e gateway público separado para overlays e salas por convite. Interface em português. Não afiliada à Riot Games.
 

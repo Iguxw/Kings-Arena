@@ -4,8 +4,8 @@ import "./console.css";
 import "./broadcast.css";
 
 export const metadata: Metadata = {
-  title: "Kings Lêndeas · Controle de transmissão",
-  description: "Painel de operação do campeonato Kings Lêndeas.",
+  title: "Kings Arena · Gestão e transmissão",
+  description: "Plataforma de gestão de torneios e transmissão de esports.",
   icons: {
     icon: "/favicon.svg",
     shortcut: "/favicon.svg",
