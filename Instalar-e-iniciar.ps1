@@ -1,10 +1,10 @@
 param(
-  [string]$InstallDirectory = (Join-Path $HOME 'Kings-Lendeas')
+  [string]$InstallDirectory = (Join-Path $HOME 'Kings-Arena')
 )
 
 $ErrorActionPreference = 'Stop'
-$repositoryUrl = 'https://github.com/Iguxw/kings-lendeas-draft.git'
-$repositoryBranch = 'release/local-vpn-guide'
+$repositoryUrl = 'https://github.com/Iguxw/Kings-Arena.git'
+$repositoryBranch = 'main'
 
 function Invoke-CheckedCommand([string]$Command, [string[]]$Arguments) {
   & $Command @Arguments
@@ -58,12 +58,12 @@ if (-not (Test-Path -LiteralPath (Join-Path $arenaPath 'package.json'))) {
 }
 
 if (-not (Get-Command node -ErrorAction SilentlyContinue) -or -not (Get-Command npm -ErrorAction SilentlyContinue)) {
-  throw 'Node.js não encontrado. Instale Node.js 22.13 ou superior, feche e reabra o PowerShell e execute o script novamente.'
+  throw 'Node.js não encontrado. Instale Node.js 24 ou superior, feche e reabra o PowerShell e execute o script novamente.'
 }
 
 $nodeVersionText = (& node --version).Trim().TrimStart('v')
 $nodeVersion = [version]$nodeVersionText
-if ($nodeVersion -lt [version]'22.13.0') {
+if ($nodeVersion -lt [version]'24.0.0') {
   throw "O projeto exige Node.js 22.13 ou superior; encontrado: v$nodeVersionText"
 }
 
