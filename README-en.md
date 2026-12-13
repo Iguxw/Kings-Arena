@@ -24,11 +24,24 @@ Switch between Top, Jungle, Mid, ADC and Support to see how the champion pool ch
 
 [![The draft room filters the champion grid by role before a ban is confirmed.](docs/imagens/02-draft.gif)](docs/imagens/02-draft.gif)
 
-### OBS Studio overlays
+### OBS Studio broadcasts · 8 scenes
 
-Preview the standby screen, playoff bracket and upcoming matchup. The team statistics overlay then rotates between both lineups.
+Follow all eight tabs in the broadcast controller. The gold highlight indicates the current scene in the GIF.
 
-[![Broadcast previews show the next series and alternate between the NTK and GGG rosters.](docs/imagens/03-transmissao.gif)](docs/imagens/03-transmissao.gif)
+[![Scoreboard, picks and bans, bracket, standby, next match, statistics, composition analysis and live match.](docs/imagens/03-transmissao.gif)](docs/imagens/03-transmissao.gif)
+
+| Scene | What viewers see |
+| --- | --- |
+| **01 · Scoreboard** | Team logos, tournament records and series scores on either side of the HUD. |
+| **02 · Picks and bans** | Draft timer, picks and bans for both teams. |
+| **03 · Bracket** | Results and each team's path to the final. |
+| **04 · Standby** | Tournament branding before the broadcast starts. |
+| **05 · Next match** | Teams and format of the upcoming series. |
+| **06 · Statistics** | Rosters by role, rank and win rate. Automatic rotation switches teams every 15 seconds. |
+| **07 · Composition analysis** | Lane matchups and the average across matchups with available data. |
+| **08 · Live match** | Farming, level, assist and survival highlights from the spectator connector. |
+
+The GIF shows the analysis before all ten picks are locked in and explains live highlights with the observer disconnected. Captions and navigation were added for this demo. The live source stays transparent between highlights.
 
 _Edited captures from Kings Lêndeas. The interface is in Portuguese. Select a GIF to view it at full size._
 
