@@ -24,11 +24,24 @@ Veja como a lista de campeões muda ao alternar entre Topo, Selva, Meio, Atirado
 
 [![A sala de pick e ban filtra a grade de campeões por posição antes da confirmação do banimento.](docs/imagens/02-draft.gif)](docs/imagens/02-draft.gif)
 
-### Overlays para OBS Studio
+### Transmissão no OBS Studio · 8 cenas
 
-Confira a tela de espera, o chaveamento e a chamada da próxima partida. Na sequência, o overlay de estatísticas alterna automaticamente entre os dois elencos.
+Acompanhe as oito abas do controlador. A faixa dourada identifica a cena exibida no GIF.
 
-[![As prévias de transmissão mostram o próximo confronto e os elencos de NTK e GGG.](docs/imagens/03-transmissao.gif)](docs/imagens/03-transmissao.gif)
+[![Placar, pick e ban, chaveamento, espera, próxima partida, estatísticas, análise de composições e partida ao vivo.](docs/imagens/03-transmissao.gif)](docs/imagens/03-transmissao.gif)
+
+| Cena | O que o público acompanha |
+| --- | --- |
+| **01 · Placar** | Escudos, campanha e placar da série nas laterais do HUD. |
+| **02 · Pick e ban** | Cronômetro, escolhas e banimentos das duas equipes. |
+| **03 · Chaveamento** | Resultados e caminho das equipes até a final. |
+| **04 · Espera** | Identidade do campeonato antes da transmissão. |
+| **05 · Próxima partida** | Equipes e formato da próxima série. |
+| **06 · Estatísticas** | Elencos por posição, elo e taxa de vitória. No modo automático, o time muda a cada 15 segundos. |
+| **07 · Análise de composições** | Confrontos por rota e média dos confrontos com dados disponíveis. |
+| **08 · Partida ao vivo** | Destaques de farm, nível, assistências e sobrevivência enviados pelo conector do observador. |
+
+O GIF mostra a análise antes das dez escolhas e explica os destaques enquanto o observador está desconectado. As legendas e a barra de navegação foram adicionadas à demonstração. A saída ao vivo fica transparente quando não há destaque.
 
 _Capturas do Kings Lêndeas editadas para demonstração. Selecione um GIF para vê-lo em tamanho original._
 
