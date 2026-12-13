@@ -11,3 +11,9 @@ Kings Arena é o nome do software; Kings Lêndeas permanece como a origem histó
 7. Atualize o CITATION.cff para a nova edição somente com o DOI efetivamente atribuído.
 
 A licença dos autores permanece PolyForm Noncommercial 1.0.0. Não confunda publicação de código-fonte com garantia de confidencialidade ou autorização para redistribuir materiais de terceiros.
+
+Antes de publicar, preencha a evidência real em [homologação](homologacao.md). A geração automática de arquivos não autoriza distribuição.
+
+## Transição dos metadados do Zenodo
+
+Mantenha o DOI 10.5281/zenodo.25134081 associado à edição demonstrativa até a publicação efetiva da versão integral. Após obter o DOI de versão, atualize o badge e o texto de citação nos dois READMEs, CITATION.cff (título, versão, data, DOI, resumo e escopo), AUTHORS.md e guias pertinentes. Registre o DOI anterior como edição histórica, preserve seus arquivos e não altere retroativamente a citação da demonstração. Use o DOI de versão para identificar o código específico e o DOI conceitual somente quando adequado. Não use DOI fictício nem declare a publicação antes de confirmá-la.

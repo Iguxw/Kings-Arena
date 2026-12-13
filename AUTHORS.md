@@ -1,7 +1,14 @@
-# Autoria do Kings Arena
+# Autores
 
-[Igor Santos Barros](https://orcid.org/0009-0000-9360-2323) e [Pedro Beckman](https://orcid.org/0009-0008-8407-5531) conceberam e desenvolveram o projeto em conjunto.
+O Kings Arena é um projeto de autoria e desenvolvimento conjunto de Igor Santos Barros e Pedro Gustavo de Sousa Beckman.
 
-O [arquivo de citação](CITATION.cff) identifica a [edição demonstrativa arquivada no Zenodo](https://doi.org/10.5281/zenodo.25134081). Para reproduzir essa edição, siga o [guia](docs/reproducao.md).
+| Autor | Identificação |
+| --- | --- |
+| Igor Santos Barros | [ORCID](https://orcid.org/0009-0000-9360-2323) |
+| Pedro Gustavo de Sousa Beckman | [ORCID](https://orcid.org/0009-0008-8407-5531) |
 
-Para redistribuir o código original desta versão, consulte [LICENSE](LICENSE) e preserve as linhas de [NOTICE](NOTICE). Materiais externos têm [condições próprias](THIRD_PARTY.md).
+© 2026 Igor Santos Barros e Pedro Gustavo de Sousa Beckman.
+
+O código original é disponibilizado sob a [PolyForm Noncommercial 1.0.0](LICENSE). A publicação não transfere a titularidade do trabalho original. Ao redistribuir o código, preserve os avisos de [NOTICE](NOTICE). Materiais externos têm [condições próprias](THIRD_PARTY.md).
+
+A [edição demonstrativa no Zenodo](https://doi.org/10.5281/zenodo.25134081) pode ser citada conforme [CITATION.cff](CITATION.cff). A versão integral receberá identificação própria após sua publicação.
