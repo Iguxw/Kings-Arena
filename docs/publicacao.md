@@ -20,6 +20,6 @@ Mantenha o DOI 10.5281/zenodo.25134081 associado à edição demonstrativa até 
 
 ## Estado do novo depósito — 13/12/2026
 
-A release GitHub v1.0.0 foi publicada. O novo registro independente no Zenodo tem DOI reservado [10.5281/zenodo.25142532](https://doi.org/10.5281/zenodo.25142532), informado pelo autor. A resolução pública e o escopo do depósito ainda não foram verificados. A confirmação pública precede a atualização definitiva de CITATION.cff e do badge. O identificador anterior permanece apenas como referência histórica; não se presume que o registro anterior esteja disponível.
+A release GitHub v1.0.0 e o novo registro independente no Zenodo foram publicados em 13/12/2026. DOI de versão: [10.5281/zenodo.25142532](https://doi.org/10.5281/zenodo.25142532); DOI conceitual: [10.5281/zenodo.25142531](https://doi.org/10.5281/zenodo.25142531). O identificador anterior permanece como referência histórica.
 
-Atualização: por solicitação do autor, o DOI informado passou a constar no badge e no CITATION.cff. Isso não comprova resolução pública nem liberação dos materiais externos.
+A publicação está documentada na página do registro apresentada pelo autor. A publicação não comprova, por si só, autorização de redistribuição de materiais externos.
