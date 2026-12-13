@@ -19,8 +19,8 @@ npm run demo
 Para conferir o código anterior à substituição dos catálogos, use Git em uma pasta vazia.
 
 ```sh
-git clone https://github.com/Iguxw/kings-lendeas-draft.git
-cd kings-lendeas-draft
+git clone https://github.com/Iguxw/Kings-Arena.git
+cd Kings-Arena
 git switch --detach ad349404c72feb1b2a6ea3c075ebe2c77b5f4bca
 cd exemplos/arena-core
 node --version

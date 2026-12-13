@@ -1,4 +1,4 @@
-# Autoria do Kings Lêndeas
+# Autoria do Kings Arena
 
 [Igor Santos Barros](https://orcid.org/0009-0000-9360-2323) e [Pedro Beckman](https://orcid.org/0009-0008-8407-5531) conceberam e desenvolveram o projeto em conjunto.
 

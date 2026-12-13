@@ -23,6 +23,7 @@ jobs:
       - run: node .github/verificar-publicacao.mjs
       - run: node --test exemplos/arena-core/tests/*.test.mjs exemplos/chaveamento/chaveamento.test.mjs
       - run: node exemplos/arena-core/demo.mjs
+      - run: node .github/preparar-pacote.mjs
   overlay:
     name: Kings Overlay - segurança
     runs-on: ubuntu-latest

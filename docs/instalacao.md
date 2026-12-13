@@ -7,8 +7,8 @@ Git, Node.js 24, npm e um terminal. OBS Studio é opcional para o núcleo e nece
 ## Núcleo demonstrativo
 
 ```sh
-git clone https://github.com/Iguxw/kings-lendeas-draft.git
-cd kings-lendeas-draft/exemplos/arena-core
+git clone https://github.com/Iguxw/Kings-Arena.git
+cd Kings-Arena/exemplos/arena-core
 npm test
 npm run demo
 ```

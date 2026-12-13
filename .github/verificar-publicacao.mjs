@@ -3,7 +3,7 @@ import {readFileSync} from 'node:fs';
 import assert from 'node:assert/strict';
 
 const files = execFileSync('git', ['ls-files','-z'], {encoding:'utf8'}).split('\0').filter(Boolean);
-const allowed = /^(?:\.gitignore|NOTICE|LICENSE|CITATION\.cff|[\w-]+\.md|docs\/(?:[\w.-]+\.md|imagens\/banner\.svg)|\.github\/(?:verificar-publicacao\.mjs|workflows\/testes\.yml)|exemplos\/(?:arena-core\/(?:README\.md|package\.json|demo\.mjs|lib\/[\w-]+\.ts|tests\/[\w-]+\.test\.mjs)|chaveamento\/(?:README\.md|[\w.-]+\.mjs)))$/;
+const allowed = /^(?:\.gitignore|NOTICE|LICENSE|CITATION\.cff|[\w-]+\.md|docs\/(?:[\w.-]+\.md|imagens\/banner\.svg)|\.github\/(?:verificar-publicacao\.mjs|workflows\/testes\.yml|preparar-pacote\.mjs)|exemplos\/(?:arena-core\/(?:README\.md|package\.json|demo\.mjs|lib\/[\w-]+\.ts|tests\/[\w-]+\.test\.mjs)|chaveamento\/(?:README\.md|[\w.-]+\.mjs)))$/;
 // Public application source is permitted, but local secrets and generated output are not.
 const appSource = /^(?:kings-arena|kings-overlay)\//;
 const privateOrGenerated = /(?:^|\/)(?:\.env(?:\.[^/]+)?|\.dev\.vars[^/]*|\.npmrc|\.openai|\.next|\.vinext|dist|out|node_modules|coverage|\.wrangler|\.sites-runtime|\.observer-state|\.agents|\.codex|outputs|backups|private|privado)(?:\/|$)|\.(?:pem|key|p12|pfx|p8|ovpn|sqlite[\w-]*|db|dump|log|tsbuildinfo|zip|7z|rar)$/i;
@@ -15,6 +15,7 @@ const notice = read('NOTICE').split('\n');
 for (const line of [
   'Copyright (c) 2026 Igor Santos Barros and Pedro Gustavo de Sousa Beckman.',
   'Kings Lêndeas — https://github.com/Iguxw/kings-lendeas-draft',
+  'Kings Arena — https://github.com/Iguxw/Kings-Arena',
   'PolyForm Noncommercial License 1.0.0 — https://polyformproject.org/licenses/noncommercial/1.0.0',
 ]) assert.ok(notice.includes('Required Notice: '+line), 'Confira os créditos em NOTICE.');
 assert.ok(read('LICENSE').startsWith('# PolyForm Noncommercial License 1.0.0\n'));

@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-<title id="title">Kings Lêndeas</title><desc id="desc">Gestão de torneios e transmissão esports</desc>
+<title id="title">Kings Arena</title><desc id="desc">Gestão de torneios e transmissão esports</desc>
 <defs><linearGradient id="bg"><stop stop-color="#101827"/><stop offset="1" stop-color="#202d43"/></linearGradient></defs>
 <rect width="1200" height="300" rx="20" fill="url(#bg)"/>
 <path d="M0 258H1200M0 270H1200" stroke="#c5a568" stroke-opacity=".35"/>
 <path d="M66 92l24 21 25-39 25 39 24-21-12 61H78zM82 163h66" stroke="#d8b779" stroke-width="5" stroke-linejoin="round" fill="none"/>
 <text x="205" y="88" fill="#d8b779" font-family="sans-serif" font-size="20" letter-spacing="5">ESPORTS SOFTWARE</text>
-<text x="200" y="155" fill="#ffffff" font-family="sans-serif" font-size="62" font-weight="700">KINGS LÊNDEAS</text>
+<text x="200" y="155" fill="#ffffff" font-family="sans-serif" font-size="62" font-weight="700">KINGS ARENA</text>
 <text x="205" y="197" fill="#c1cbdc" font-family="sans-serif" font-size="24">Tournament management · Draft · Broadcast</text>
 <text x="205" y="234" fill="#d8b779" font-family="sans-serif" font-size="16" letter-spacing="2">ARENA  /  OVERLAY  /  OBS STUDIO</text>
 </svg>

@@ -24,3 +24,9 @@ Os testes do núcleo não substituem ensaio de ponta a ponta. Registre commit, v
 ## Integração contínua
 
 O workflow inclui jobs separados para o núcleo público, segurança do Overlay e instalação/testes/build/auditoria de dependências de produção do Arena. A aprovação desses jobs não comprova funcionamento ponta a ponta nem ausência de vulnerabilidades. Consulte a aba Actions para os resultados efetivos.
+
+## Evidência registrada — base anterior à mudança de marca
+
+Commit: `b240ac1f5fee63709426bea57efc1baf596e7b5a`. [Execução GitHub Actions 49055715489](https://github.com/Iguxw/Kings-Arena/actions/runs/49055715489): núcleo, Overlay, instalação, testes do Arena e build aprovados. A auditoria de dependências de produção registrou zero vulnerabilidades naquele momento. Isso não representa auditoria de código ou do ambiente de produção.
+
+A revisão dos caminhos versionados nessa base não encontrou arquivos de ambiente, chaves privadas, bancos ou builds pelos padrões pesquisados. A inspeção não cobre todo o conteúdo nem o histórico. A rotação da chave anteriormente exposta ainda requer confirmação dos administradores da instalação.

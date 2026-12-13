@@ -1,4 +1,4 @@
-# Uso do Kings Lêndeas
+# Uso do Kings Arena
 
 ## Estudo, adaptação e distribuição
 
