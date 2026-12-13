@@ -1,0 +1,23 @@
+name: Relatar erro
+description: Informe um problema reproduzível com dados fictícios.
+title: "[Bug]: "
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: Passos para reproduzir
+      description: Não inclua credenciais, convites, dados pessoais ou URLs privadas.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Resultado esperado e observado
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Versão ou commit, sistema operacional e Node.js
+    validations:
+      required: true
