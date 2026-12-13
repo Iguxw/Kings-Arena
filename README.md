@@ -4,7 +4,9 @@
 
 **Plataforma de gestão de campeonatos comunitários de League of Legends e produção de transmissões no OBS Studio.**
 
-**DOI reservado para o depósito v1.0.0:** `10.5281/zenodo.25142532` (registro público ainda não confirmado).
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25142532.svg)](https://doi.org/10.5281/zenodo.25142532)
+
+DOI informado pelos autores; resolução pública ainda não verificada.
 [![Testes](https://github.com/Iguxw/Kings-Arena/actions/workflows/testes.yml/badge.svg)](https://github.com/Iguxw/Kings-Arena/actions/workflows/testes.yml)
 [![Licença](https://img.shields.io/badge/licen%C3%A7a-PolyForm%20Noncommercial-blue)](LICENSE)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6)
@@ -106,7 +108,9 @@ O DOI reservado para a versão 1.0.0 é [10.5281/zenodo.25142532](https://doi.or
 
 [Condições de uso e licenciamento](COMMERCIAL_USE.md) · [Histórico e identificação dos autores](AUTHORS.md)
 
-A referência ativa do software será atualizada em CITATION.cff após confirmação pública do novo depósito. A citação abaixo é exclusivamente histórica; a disponibilidade do registro anterior não foi confirmada.
+**Citação da versão 1.0.0:** Barros, I. S., & Beckman, P. G. de S. (2026). *Kings Arena: Plataforma Integrada de Gestão, Automação e Transmissão de Competições de Esportes Eletrônicos* (1.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25142532.
+
+Consulte [CITATION.cff](CITATION.cff). A citação abaixo é exclusivamente histórica; a disponibilidade do registro anterior não foi confirmada.
 
 **Igor Santos Barros** · [ORCID](https://orcid.org/0009-0000-9360-2323)  
 **Pedro Gustavo de Sousa Beckman** · [ORCID](https://orcid.org/0009-0008-8407-5531)

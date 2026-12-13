@@ -39,7 +39,9 @@ A previous release-candidate baseline recorded 355 passing automated tests in [G
 
 ## Research and citation
 
-The reserved DOI for the v1.0.0 deposit is [10.5281/zenodo.25142532](https://doi.org/10.5281/zenodo.25142532); public registration and deposit scope are not yet verified. The historical DOI identifies only the earlier demonstration.
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25142532.svg)](https://doi.org/10.5281/zenodo.25142532)
+
+The authors identify the v1.0.0 deposit with DOI [10.5281/zenodo.25142532](https://doi.org/10.5281/zenodo.25142532); public registration and deposit scope are not yet independently verified. See [CITATION.cff](CITATION.cff). The historical DOI identifies only the earlier demonstration.
 
 Developed by Igor Santos Barros and Pedro Gustavo de Sousa Beckman. Original published code is licensed under [PolyForm Noncommercial 1.0.0](LICENSE); preserve [NOTICE](NOTICE) and consult [third-party terms](THIRD_PARTY.md). The authors retain their intellectual property rights in the original work. Source availability does not transfer ownership. Noncommercial use, adaptation and redistribution are permitted within the license terms; uses beyond those terms require prior permission. This is source-available software, not an OSI-approved open-source license. Third-party materials retain their separate terms. The historical reference is retained for provenance; its availability has not been verified.
 

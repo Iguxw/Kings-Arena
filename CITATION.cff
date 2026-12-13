@@ -1,34 +1,25 @@
-license: PolyForm-Noncommercial-1.0.0
 cff-version: 1.2.0
-message: Cite a edição demonstrativa arquivada pelo DOI abaixo; este DOI não identifica a aplicação integral atual.
+message: "Cite o Kings Arena v1.0.0 usando os metadados abaixo. DOI informado pelo autor; resolução pública ainda não verificada."
 type: software
-title: Kings Lêndeas — Núcleo executável para gestão de competições amadoras de esportes
-  eletrônicos
+title: "Kings Arena: Plataforma Integrada de Gestão, Automação e Transmissão de Competições de Esportes Eletrônicos"
 authors:
 - given-names: Igor Santos
   family-names: Barros
   orcid: https://orcid.org/0009-0000-9360-2323
-  website: https://busca-cv-lattes.cnpq.br/curriculo/1793800637635268
 - given-names: Pedro Gustavo de Sousa
   family-names: Beckman
   orcid: https://orcid.org/0009-0008-8407-5531
-repository-code: https://github.com/Iguxw/Kings-Arena
-url: https://doi.org/10.5281/zenodo.25134081
-version: git-ad349404c72f-demo.1
-abstract: O núcleo do Kings Lêndeas implementa regras de classificação, desempate
-  e progressão entre fases, séries de partidas, seleção e banimento de campeões, controle
-  de tempo e cálculos para a transmissão. A amostra inclui uma demonstração local
-  e 61 testes automatizados com dados fictícios. A interface web, os serviços autenticados,
-  o banco de produção e o conector do observador ficam fora deste depósito. Os testes
-  verificam regras funcionais. A avaliação de usabilidade, eficiência da organização
-  e latência da transmissão exige experimentos próprios. Edição com dados sintéticos,
-  derivada do commit ad349404c72f.
+version: "1.0.0"
+date-released: "2026-12-13"
+doi: 10.5281/zenodo.25142532
+url: https://doi.org/10.5281/zenodo.25142532
+repository-code: https://github.com/Iguxw/Kings-Arena/tree/v1.0.0
+license: PolyForm-Noncommercial-1.0.0
+abstract: Plataforma independente de gestão de campeonatos comunitários de esportes eletrônicos, com chaveamento, classificação, draft e integração de transmissão com OBS Studio. A licença refere-se ao código original; materiais de terceiros têm condições próprias.
 keywords:
 - esports
-- gestão de torneios
-- chaveamento
+- gestão de campeonatos
+- automação de processos
 - draft
+- OBS Studio
 - TypeScript
-- testes de regressão
-doi: 10.5281/zenodo.25134081
-date-released: "2026-12-12"
