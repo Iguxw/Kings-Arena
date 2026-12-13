@@ -45,9 +45,11 @@ Node >=22.13. npm run dev; npm run build; node node_modules/typescript/bin/tsc -
 
 ## Uso local com capitães e OBS na rede local
 
+Para a primeira instalação, siga o [guia completo de Windows, LAN e VPN](../docs/instalacao.md), incluindo build e migrações antes de iniciar o servidor.
+
 Para o painel, capitães em outros aparelhos da mesma rede e OBS no computador anfitrião, abra PowerShell nesta pasta e execute `powershell -ExecutionPolicy Bypass -File .\scripts\setup-local-network.ps1` uma vez. O script grava `.env.local` com o endereço IPv4 desta rede e `.dev.vars` com uma chave local de transmissão. Esses arquivos são ignorados pelo Git e não devem ser compartilhados. Inicie com `npm run dev:lan`; o painel do organizador continua em `http://localhost:5173`, enquanto os links de sala e OBS usam o endereço de rede mostrado pelo script. Na aba Transmissão, copie o link privado de Pick e ban para uma fonte Navegador do OBS em 1920×1080. Compartilhe links de capitão apenas com os capitães e link OBS apenas com quem precisa assistir.
 
-O modo `LOCAL_NETWORK_MODE` permite que as rotas de sala e transmissão aceitem credenciais assinadas diretamente, sem o gateway remoto. Use-o apenas numa rede local confiável: ele não publica o servidor na internet, mas outros dispositivos conectados à mesma rede podem alcançar o computador anfitrião. Para acesso fora da rede local, esta configuração não serve.
+O modo `LOCAL_NETWORK_MODE` permite que as rotas de sala e transmissão aceitem credenciais assinadas diretamente, sem o gateway remoto. Use-o apenas numa rede local confiável: ele não publica o servidor na internet, mas outros dispositivos conectados à mesma rede podem alcançar o computador anfitrião. Para acesso fora da rede física, uma VPN privada autorizada pode fornecer conectividade: configure manualmente VITE_LOCAL_OUTPUT_ORIGIN com o IPv4 do anfitrião na VPN, conforme o guia. Não exponha o servidor de desenvolvimento à internet. A operação remota requer homologação prática.
 
 Documentação oficial: https://developer.riotgames.com/docs/lol
 
