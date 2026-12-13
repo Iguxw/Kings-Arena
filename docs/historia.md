@@ -27,4 +27,4 @@ A avaliação de redução de esforço, tempo operacional, usabilidade e latênc
 
 ## Continuidade acadêmica
 
-A edição demonstrativa original foi arquivada no Zenodo com dados sintéticos. A futura versão integral será identificada separadamente. Consulte [validação](validacao.md), [reprodução](reproducao.md), [publicação](publicacao.md) e [autoria](../AUTHORS.md).
+A edição demonstrativa original utilizava dados sintéticos. A versão 1.0.0 foi publicada no [Zenodo](https://doi.org/10.5281/zenodo.25142532). Consulte [validação](validacao.md), [reprodução](reproducao.md), [publicação](publicacao.md) e [autoria](../AUTHORS.md).

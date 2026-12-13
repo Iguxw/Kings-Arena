@@ -19,7 +19,7 @@ Os testes do núcleo não substituem ensaio de ponta a ponta. Registre commit, v
 - Testar instalação limpa, banco novo, draft, reconexão, troca de sala e fontes OBS.
 - Capturar imagens reais com times fictícios, sem convites, credenciais ou dados pessoais.
 - Confirmar autoria, licença e escopo de redistribuição.
-- Criar tag e release após os testes. Criar nova versão no Zenodo sem alterar a edição demonstrativa anterior.
+- Criar tag e release após os testes. Arquivar a versão correspondente no Zenodo.
 
 ## Integração contínua
 

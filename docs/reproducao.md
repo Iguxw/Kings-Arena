@@ -2,9 +2,9 @@
 
 A validação de referência usou Node.js 24.24.0 e npm. A demonstração e os testes rodam localmente, sem instalar dependências. Escolha uma das duas opções.
 
-## Edição publicada no Zenodo
+## Registro científico atual
 
-Para reproduzir a edição demonstrativa histórica, caso o registro ainda esteja disponível, baixe `Kings_Arena_Core_25134081_demo1.zip` no [Zenodo](https://doi.org/10.5281/zenodo.25134081). A versão `git-ad349404c72f-demo.1` substitui os catálogos da versão-base por dados sintéticos e mantém identificadores usados pelos testes. Os nomes mostrados no draft diferem entre as edições.
+O registro científico atual é o [Kings Arena v1.0.0](https://doi.org/10.5281/zenodo.25142532). Para executar os exemplos da versão atual, utilize o código da tag v1.0.0 e os comandos deste guia. A demonstração anterior utilizava catálogos sintéticos; seus resultados não devem ser confundidos com os da aplicação integral.
 
 Extraia o ZIP e abra o terminal na pasta que contém `package.json`.
 
