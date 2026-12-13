@@ -26,7 +26,6 @@ Kings-conexao*.json
 *.rar
 *.tar
 *.tar.gz
-*.sql
 *.dump
 *.log
 *.sqlite*
@@ -35,11 +34,18 @@ Kings-conexao*.json
 *.p8
 *.ovpn
 .npmrc
-kings-arena/
-kings-overlay/
-connector/
 privado/
 private/
 backups/
 Kings_INPI*
 Kings_Lendeas_Fontes*
+
+# Aplicativos públicos: manter apenas fontes e migrações versionadas
+.openai/
+.vinext/
+.sites-runtime/
+.agents/
+.codex/
+outputs/
+out/
+*.tsbuildinfo

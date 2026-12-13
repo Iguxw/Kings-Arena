@@ -4,7 +4,11 @@ import assert from 'node:assert/strict';
 
 const files = execFileSync('git', ['ls-files','-z'], {encoding:'utf8'}).split('\0').filter(Boolean);
 const allowed = /^(?:\.gitignore|NOTICE|LICENSE|CITATION\.cff|[\w-]+\.md|docs\/[\w.-]+\.md|\.github\/(?:verificar-publicacao\.mjs|workflows\/testes\.yml)|exemplos\/(?:arena-core\/(?:README\.md|package\.json|demo\.mjs|lib\/[\w-]+\.ts|tests\/[\w-]+\.test\.mjs)|chaveamento\/(?:README\.md|[\w.-]+\.mjs)))$/;
-assert.equal(files.filter(file => !allowed.test(file)).length, 0,
+// Public application source is permitted, but local secrets and generated output are not.
+const appSource = /^(?:kings-arena|kings-overlay)\//;
+const privateOrGenerated = /(?:^|\/)(?:\.env(?:\.[^/]+)?|\.dev\.vars[^/]*|\.npmrc|\.openai|\.next|\.vinext|dist|out|node_modules|coverage|\.wrangler|\.sites-runtime|\.observer-state|\.agents|\.codex|outputs|backups|private|privado)(?:\/|$)|\.(?:pem|key|p12|pfx|p8|ovpn|sqlite[\w-]*|db|dump|log|tsbuildinfo|zip|7z|rar)$/i;
+const approvedAppFile = file => appSource.test(file) && !privateOrGenerated.test(file);
+assert.equal(files.filter(file => !allowed.test(file) && !approvedAppFile(file)).length, 0,
   'Há arquivos fora do escopo público. Revise git ls-files localmente antes de prosseguir.');
 const read = path => readFileSync(path, 'utf8').replaceAll('\r\n','\n');
 const notice = read('NOTICE').split('\n');

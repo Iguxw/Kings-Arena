@@ -1,0 +1,19 @@
+import {riotGet,RiotError} from './riot.ts';
+export type ChampionGame={matchId:string;champion:string;championId:number;win:boolean;kills:number;deaths:number;assists:number;cs:number;duration:number;playedAt:number};
+export type ChampionHistory={version:1;queue:420;limit:20;ids:string[];processed:string[];games:ChampionGame[];startedAt:string;updatedAt:string;complete:boolean};
+export function summarizeChampions(games:ChampionGame[]){const champions=new Map<string,{id:string;championId:number;games:number;wins:number;losses:number;kills:number;deaths:number;assists:number}>();for(const g of games){const key=g.champion.toLowerCase(),c=champions.get(key)||{id:g.champion,championId:g.championId,games:0,wins:0,losses:0,kills:0,deaths:0,assists:0};c.games++;g.win?c.wins++:c.losses++;c.kills+=g.kills;c.deaths+=g.deaths;c.assists+=g.assists;champions.set(key,c)}return [...champions.values()].map(c=>({...c,winrate:100*c.wins/c.games,kda:(c.kills+c.assists)/Math.max(1,c.deaths)})).sort((a,b)=>b.winrate-a.winrate||b.games-a.games||b.wins-a.wins||a.id.localeCompare(b.id)).slice(0,3)}
+export function publicChampionHistory(history?:ChampionHistory){if(!history||history.version!==1)return null;const games=history.games,wins=games.filter(g=>g.win).length,kills=games.reduce((n,g)=>n+g.kills,0),deaths=games.reduce((n,g)=>n+g.deaths,0),assists=games.reduce((n,g)=>n+g.assists,0),duration=games.reduce((n,g)=>n+g.duration,0);return {queue:'Solo/Duo',limit:20,complete:history.complete,processed:history.processed.length,available:history.ids.length,totalGames:games.length,wins,losses:games.length-wins,winrate:games.length?100*wins/games.length:null,kda:games.length?(kills+assists)/Math.max(1,deaths):null,csPerMinute:duration?60*games.reduce((n,g)=>n+g.cs,0)/duration:null,updatedAt:history.updatedAt,topChampions:summarizeChampions(games)}}
+export async function fetchChampionHistory(puuid:string,key:string,previous?:ChampionHistory){
+ const now=Date.now();if(previous?.version===1&&previous.complete&&now-Date.parse(previous.updatedAt)<600000)return {history:previous,error:null};
+ let history:ChampionHistory=previous?.version===1&&!previous.complete&&now-Date.parse(previous.startedAt)<1800000?structuredClone(previous):{version:1,queue:420,limit:20,ids:[],processed:[],games:[],startedAt:new Date(now).toISOString(),updatedAt:new Date(now).toISOString(),complete:false};
+ try{
+  if(!history.ids.length&&!history.processed.length){const ids=await riotGet(`https://americas.api.riotgames.com/lol/match/v5/matches/by-puuid/${encodeURIComponent(puuid)}/ids?queue=420&start=0&count=20`,key);if(!Array.isArray(ids)||ids.some(id=>typeof id!=='string'||!/^[A-Z0-9]+_\d+$/.test(id)))throw new RiotError('Histórico de partidas inválido recebido da Riot.');history.ids=[...new Set<string>(ids)].slice(0,20)}
+  for(const id of history.ids.filter(id=>!history.processed.includes(id)).slice(0,5)){
+   const match=await riotGet(`https://americas.api.riotgames.com/lol/match/v5/matches/${encodeURIComponent(id)}`,key),info=match?.info,p=info?.participants?.find((p:any)=>p.puuid===puuid);
+   if(!info||!Array.isArray(info.participants)||!p||typeof p.win!=='boolean')throw new RiotError('Partida incompleta recebida da Riot. Tente sincronizar novamente.');
+   if(info.queueId===420&&info.gameDuration>=300&&!p.gameEndedInEarlySurrender&&/^[A-Za-z0-9]+$/.test(p.championName||''))history.games.push({matchId:id,champion:p.championName,championId:p.championId,win:p.win,kills:p.kills||0,deaths:p.deaths||0,assists:p.assists||0,cs:(p.totalMinionsKilled||0)+(p.neutralMinionsKilled||0),duration:info.gameDuration,playedAt:info.gameCreation||0});
+   history.processed.push(id);
+  }
+  history.complete=history.processed.length===history.ids.length;history.updatedAt=new Date().toISOString();return {history,error:null};
+ }catch(e){return {history,error:e instanceof RiotError?e:new RiotError('Não foi possível consultar o histórico de campeões.')}}
+}
