@@ -1,135 +1,92 @@
+![Kings Arena — chaveamento e transmissão](docs/imagens/banner.svg)
+
+[![Testes](https://github.com/Iguxw/Kings-Arena/actions/workflows/testes.yml/badge.svg)](https://github.com/Iguxw/Kings-Arena/actions/workflows/testes.yml)
+[![DOI v2.0.0-beta.1](https://zenodo.org/badge/DOI/10.5281/zenodo.25143618.svg)](https://doi.org/10.5281/zenodo.25143618)
+[![PolyForm Noncommercial](https://img.shields.io/badge/PolyForm-Noncommercial-36465a)](LICENSE)
+
 # Kings Arena
 
-![Kings Arena — gestão de torneios e transmissão](docs/imagens/banner.svg)
+Organize campeonatos comunitários de **League of Legends** e leve cada etapa ao **OBS Studio**. A organização configura as séries, os capitães fazem o draft pelo navegador e a produção escolhe quais informações exibir na transmissão.
 
-**Plataforma de gestão de campeonatos comunitários de League of Legends e produção de transmissões no OBS Studio.**
+[Instalação](docs/instalacao.md) · [Ensaio de uma série](docs/galeria.md) · [Notas da beta](https://github.com/Iguxw/Kings-Arena/releases/tag/v2.0.0-beta.1) · [English](README-en.md)
 
-[![DOI da versão v2.0.0-beta.1](https://zenodo.org/badge/DOI/10.5281/zenodo.25143618.svg)](https://doi.org/10.5281/zenodo.25143618)
-[![Testes](https://github.com/Iguxw/Kings-Arena/actions/workflows/testes.yml/badge.svg)](https://github.com/Iguxw/Kings-Arena/actions/workflows/testes.yml)
-[![Licença](https://img.shields.io/badge/licen%C3%A7a-PolyForm%20Noncommercial-blue)](LICENSE)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6)
-![Node.js](https://img.shields.io/badge/Node.js-24-339933)
+## Da inscrição à transmissão
 
-[English](README-en.md) · [Instalação](docs/instalacao.md) · [Arquitetura](docs/arquitetura.md) · [Reprodução científica](docs/reproducao.md) · [Citação](CITATION.cff)
-
-> **Manage. Compete. Broadcast.** · Código disponível para uso não comercial · [v2.0.0-beta.1 — versão experimental](https://github.com/Iguxw/Kings-Arena/releases/tag/v2.0.0-beta.1): execução local com acesso remoto temporário
-
-## Por que o Kings Arena existe?
-
-O Kings Arena nasceu da nossa experiência com o campeonato comunitário Kings Lêndeas. Na primeira edição, organizar equipes, jogadores e drafts sem um sistema integrado deu bastante trabalho. Na segunda, recorremos a plataformas gratuitas, mas ainda precisávamos alternar entre várias ferramentas. Na terceira, decidimos desenvolver uma solução própria que reunisse essas etapas em um só lugar. Assim nasceu o Kings Arena, desenvolvido por Igor Santos Barros e Pedro Gustavo de Sousa Beckman.
-
-| Edição do campeonato | Abordagem | Aprendizado |
-| --- | --- | --- |
-| 1ª | Organização predominantemente manual | Necessidade de controle centralizado |
-| 2ª | Ferramentas gratuitas e serviços separados | Necessidade de integração |
-| 3ª | Desenvolvimento de uma plataforma própria | Unificar gestão, draft, chaveamento e transmissão |
-
-O objetivo é centralizar o fluxo competitivo, do cadastro e sorteio das equipes à transmissão no OBS, reduzindo a necessidade de alternar entre ferramentas. Ainda não medimos formalmente a redução do esforço operacional.
-
-[História, objetivos e escopo](docs/historia.md) · [Autoria e propriedade intelectual](AUTHORS.md)
-
-## Visão geral
-
-O Kings Arena reúne a organização do torneio, as decisões dos capitães e as cenas de transmissão. A plataforma é independente e voltada a campeonatos comunitários.
-
-| Módulo | Recursos |
+| Etapa | Como funciona |
 | --- | --- |
-| [Kings Arena](kings-arena/README.md) | Campeonatos, equipes, fases, séries MD1/MD3/MD5, classificação e salas de draft Normal, Fearless e Ironman |
-| [Kings Overlay](kings-overlay/README.md) | Gateway de transmissão, placar, draft, chaveamento e cenas OBS |
-| [Conector local](kings-arena/connector/) | Integração com dados do observador do jogo |
-| [Núcleo demonstrativo](exemplos/arena-core/) | Exemplos executáveis e testes de regras sem dependências externas |
-| [Chaveamento](exemplos/chaveamento/) | Exemplo independente com equipes fictícias |
+| **01 · Organização** | Cadastre equipes e jogadores, sorteie participantes e combine fases de pontos, grupos ou eliminatórias. Defina séries MD1, MD3 ou MD5 por etapa. |
+| **02 · Draft** | Compartilhe a sala com os capitães. Eles escolhem os lados e confirmam picks e bans com cronômetro, seguindo as regras de Normal, Fearless ou Ironman. |
+| **03 · Transmissão** | Aplique a identidade do campeonato e adicione cada overlay como uma fonte de navegador no OBS. Alterne entre espera, draft, placar, estatísticas e análise de composições. |
+| **04 · Resultado** | Registre o vencedor, confira a classificação e acompanhe o próximo confronto no chaveamento. |
 
-```mermaid
-flowchart LR
-  O[Organização] --> A[Kings Arena]
-  C[Capitães] --> A
-  A <--> D[(Banco D1)]
-  L[Observador LoL] --> N[Conector local] --> A
-  A --> G[Kings Overlay] --> OBS[OBS Studio]
+**Exemplo de uma MD3 Fearless.** Se a série empatar em 1–1, os campeões escolhidos nos dois jogos anteriores ficam indisponíveis para ambas as equipes no terceiro. Os bans anteriores, por si só, não bloqueiam um campeão no jogo seguinte.
+
+## Escolha como experimentar
+
+| Objetivo | Caminho | Requisito |
+| --- | --- | --- |
+| Explorar as regras sem abrir o painel | [Exemplos executáveis](exemplos/arena-core/) | Node.js 24 |
+| Usar o painel no próprio computador | [Instalação manual](LEIA-ME.md) | Node.js 24 com npm |
+| Conectar capitães e OBS em rede privada | [Windows, LAN ou VPN](docs/instalacao.md) | Node.js 24 e Git for Windows |
+| Demonstrar pela internet sem VPN | [Quick Tunnel da Cloudflare](TESTE-TUNEL-PUBLICO.md) · beta | Windows, Node.js 22.13 ou superior e `cloudflared` |
+
+> [!WARNING]
+> **O túnel público é exclusivo para demonstrações.** O script ativa `PUBLIC_DEMO_MODE` em uma configuração local persistente. Quem tiver o endereço poderá alterar ou apagar dados como organizador. Use uma cópia separada, com dados fictícios e sem credenciais reais. O endereço HTTPS é temporário. A aplicação e o banco D1 continuam no computador anfitrião.
+
+### Iniciar no Windows com LAN ou VPN
+
+Abra o PowerShell e execute os comandos abaixo. Se já clonou o repositório, execute apenas a última linha na pasta raiz.
+
+```powershell
+git clone https://github.com/Iguxw/Kings-Arena.git
+cd Kings-Arena
+.\Instalar-e-iniciar.ps1
 ```
 
-## Recursos principais
+Informe o IPv4 do anfitrião acessível aos participantes. Mantenha o terminal aberto e acesse o painel em `http://localhost:5173`. Envie aos capitães os links das salas e reserve as URLs de transmissão para o OBS. Consulte o [guia de rede e solução de problemas](docs/instalacao.md) se outro dispositivo não conseguir se conectar.
 
-| Área | Recursos |
-| --- | --- |
-| Organização | Cadastro de equipes e jogadores, sorteio e configuração de participantes, fases e séries |
-| Competição | Grupos, pontos, eliminatórias, chaveamento e classificação |
-| Draft | Salas de capitães, picks e bans, cronômetro e regras Normal, Fearless e Ironman |
-| Transmissão | Placar, draft, chaveamento, espera, próxima partida, estatísticas e composição |
-| Personalização | Identidade visual do campeonato e ajustes de overlays |
-| Integrações | OBS Studio, dados de referência e observador local, sujeitos à disponibilidade e às condições dos provedores |
+<details>
+<summary>Executar somente os testes e a demonstração das regras</summary>
 
-## Comece em poucos minutos
-
-Para experimentar o núcleo sem credenciais ou instalação de dependências, utilize Node.js 24:
+Na raiz do repositório, com Node.js 24, execute os comandos abaixo. O exemplo usa dados fictícios e dispensa credenciais e instalação de dependências.
 
 ```sh
-git clone https://github.com/Iguxw/Kings-Arena.git
-cd Kings-Arena/exemplos/arena-core
+cd exemplos/arena-core
 npm test
 npm run demo
 ```
 
-### Instalação automatizada no Windows
+[Ver também o exemplo de chaveamento](exemplos/chaveamento/)
 
-Instale Node.js 24 ou superior e Git for Windows. Abra o PowerShell, clone o repositório e entre na pasta criada:
+</details>
 
-```powershell
-git clone https://github.com/Iguxw/Kings-Arena.git
-cd Kings-Arena
-```
+## Estrutura do projeto
 
-Ainda nessa pasta, execute o script da raiz:
+- [Kings Arena](kings-arena/README.md) reúne o painel, as salas de draft, as APIs e a persistência em D1.
+- [Kings Overlay](kings-overlay/README.md) é o serviço separado de transmissão para instalações que utilizam um gateway.
+- [Conector local](kings-arena/connector/) lê dados da partida no computador do observador. A disponibilidade depende do cliente do jogo e das integrações configuradas.
 
-```powershell
-powershell -ExecutionPolicy Bypass -File .\Instalar-e-iniciar.ps1
-```
+[Arquitetura](docs/arquitetura.md) · [Contribuições](CONTRIBUTING.md) · [Segurança](SECURITY.md) · [Histórico de versões](CHANGELOG.md)
 
-O script instala as dependências, compila a aplicação, prepara as tabelas que faltam no banco local, configura a rede e pede o IPv4 que os participantes usarão. Informe o IP da VPN se eles estiverem conectados por VPN. Depois, o script inicia o servidor; mantenha essa janela aberta durante o campeonato. O painel do organizador fica em `http://localhost:5173`, e o endereço para capitães/OBS usa o IP informado.
+## Origem e pesquisa
 
-O script não instala Node.js nem Git. Se o script indicar que Node.js ou Git não foram encontrados, instale-os, feche e reabra o PowerShell e execute novamente. Para o procedimento manual, opções de OBS e solução de problemas, consulte o **[guia de instalação, LAN e VPN](docs/instalacao.md)**. Credenciais, banco local, links privados e artefatos compilados não acompanham o repositório.
+Igor Santos Barros e Pedro Gustavo de Sousa Beckman desenvolveram o Kings Arena a partir da experiência com o campeonato [Kings Lêndeas](docs/historia.md). Na terceira edição, reuniram em uma plataforma as tarefas de gestão e transmissão que antes exigiam alternar entre ferramentas.
 
-### v2 experimental: acesso remoto por Quick Tunnel
+A [execução histórica de 355 testes](https://github.com/Iguxw/Kings-Arena/actions/runs/49057240268) e a [verificação de migrações D1](https://github.com/Iguxw/Kings-Arena/actions/runs/49057783512) documentam versões anteriores. O desempenho em torneios, a latência e o esforço operacional exigem medições próprias.
 
-O modo v2 experimental mantém a aplicação e o banco D1 localmente no computador do organizador e cria um endereço HTTPS temporário da Cloudflare para capitães e OBS. Não exige VPN, domínio próprio nem publicar o código como site estático. O computador e o processo precisam ficar ligados durante o campeonato; ao encerrar, o endereço para de funcionar e pode mudar na próxima execução. [Como funcionam os Quick Tunnels](https://developers.cloudflare.com/tunnel/get-started/quick-tunnels/).
+[Reprodução científica](docs/reproducao.md) · [Plano de validação](docs/validacao.md) · [Homologação](docs/homologacao.md) · [Metadados de citação](CITATION.cff)
 
-Instale Node.js 24 ou superior, Git for Windows e `cloudflared` (pela [página oficial de downloads](https://developers.cloudflare.com/tunnel/downloads/)). Em um PowerShell, clone o repositório e entre na raiz:
+### Como citar
 
-```powershell
-git clone https://github.com/Iguxw/Kings-Arena.git
-cd Kings-Arena
-powershell -ExecutionPolicy Bypass -File .\Iniciar-tunel-publico.ps1
-```
-
-O script prepara as dependências, gera o link temporário, configura o app para criar links de salas e OBS com esse endereço, prepara o banco local e inicia a versão compilada. Compartilhe o endereço e os links gerados apenas com quem vai participar. Encerre com `Ctrl+C`.
-
-**Atenção:** neste modo de demonstração, todos os visitantes são tratados como organizadores e podem criar, alterar ou apagar dados do campeonato. O link não autentica as pessoas. Use apenas dados fictícios e não use essa configuração para um campeonato com informações que precisem permanecer privadas. Para o modo LAN/VPN sem esse bypass de demonstração, use o procedimento acima e o [guia local](docs/instalacao.md). O passo a passo completo do teste está em [TESTE-TUNEL-PUBLICO.md](TESTE-TUNEL-PUBLICO.md).
-
-## Interface e demonstrações
-
-Consulte o [roteiro de capturas](docs/galeria.md) para reproduzir as principais telas em um ambiente fictício. Capturas reais podem ser incluídas após revisão de privacidade e direitos.
-
-## Validação e pesquisa
-
-A edição demonstrativa arquivada no Zenodo possui 61 testes do núcleo, além de cinco testes separados de chaveamento na base GitHub. Na base candidata anterior, o GitHub Actions registrou 355 testes aprovados (276 Arena, 13 Overlay e 66 núcleo/chaveamento), sem falhas. [Evidência da execução](https://github.com/Iguxw/Kings-Arena/actions/runs/49057240268). A validação posterior de migrações D1 também foi aprovada. [Evidência](https://github.com/Iguxw/Kings-Arena/actions/runs/49057783512). Os desenvolvedores confirmaram a conclusão da preparação operacional; a documentação de homologação distingue essa confirmação das evidências de execução detalhadas. Consulte o [guia de reprodução](docs/reproducao.md). Os resultados verificam regras funcionais em casos testados, não certificam segurança, latência, usabilidade ou funcionamento integral em produção. Consulte também o [plano de validação](docs/validacao.md).
-
-O [DOI 10.5281/zenodo.25143618](https://doi.org/10.5281/zenodo.25143618) identifica o depósito da versão **v2.0.0-beta.1**, publicado em 13/12/2026. O registro corresponde à tag [v2.0.0-beta.1](https://github.com/Iguxw/Kings-Arena/releases/tag/v2.0.0-beta.1) e não certifica o funcionamento integral do fluxo experimental de túnel público. Cite a versão efetivamente utilizada.
-
-## Autoria, licença e citação
-
-**O projeto é de autoria de Igor Santos Barros e Pedro Gustavo de Sousa Beckman.** Disponibilizar o código não transfere a titularidade intelectual do trabalho original. É permitido utilizar, estudar, adaptar e redistribuir o código original nos limites da licença não comercial, preservando os avisos exigidos. O uso fora dessas permissões exige autorização prévia dos titulares. A licença não é uma licença de código aberto aprovada pela OSI e não concede direitos sobre materiais externos.
-
-[Condições de uso e licenciamento](COMMERCIAL_USE.md) · [Histórico e identificação dos autores](AUTHORS.md)
-
-A citação recomendada para a versão mais recente publicada é v2.0.0-beta.1. As versões anteriores conservam suas referências próprias: [v1.0.0](https://doi.org/10.5281/zenodo.25142532) e [edição demonstrativa histórica](https://doi.org/10.5281/zenodo.25134081).
-
-**Igor Santos Barros** · [ORCID](https://orcid.org/0009-0000-9360-2323)  
-**Pedro Gustavo de Sousa Beckman** · [ORCID](https://orcid.org/0009-0008-8407-5531)
+Cite a versão utilizada no estudo. A referência abaixo corresponde à [v2.0.0-beta.1](https://github.com/Iguxw/Kings-Arena/releases/tag/v2.0.0-beta.1). Também estão disponíveis os depósitos da [v1.0.0](https://doi.org/10.5281/zenodo.25142532) e da [demonstração histórica](https://doi.org/10.5281/zenodo.25134081).
 
 Barros, I. S., & Beckman, P. G. de S. (2026). *Kings Arena: Plataforma integrada de gestão, automação e transmissão de competições de esportes eletrônicos* (Versão v2.0.0-beta.1) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25143618
 
-© 2026 Igor Santos Barros e Pedro Gustavo de Sousa Beckman. O código original publicado é licenciado sob [PolyForm Noncommercial 1.0.0](LICENSE). Preserve os avisos de [NOTICE](NOTICE). Usos comerciais fora das permissões da licença exigem autorização dos titulares. Consulte [materiais de terceiros](THIRD_PARTY.md), [contribuições](CONTRIBUTING.md), [segurança](SECURITY.md), [autoria](AUTHORS.md) e [histórico](CHANGELOG.md).
+## Autoria e licença
+
+[Igor Santos Barros](https://orcid.org/0009-0000-9360-2323) · [Pedro Gustavo de Sousa Beckman](https://orcid.org/0009-0008-8407-5531) · [Créditos](AUTHORS.md)
+
+© 2026 Igor Santos Barros e Pedro Gustavo de Sousa Beckman. A [PolyForm Noncommercial 1.0.0](LICENSE) permite utilizar, estudar, adaptar e redistribuir o código original dentro de seus termos. Os autores mantêm a titularidade. A licença não tem aprovação da OSI como licença de código aberto. Preserve os avisos de [NOTICE](NOTICE), consulte as [condições de uso comercial](COMMERCIAL_USE.md) e respeite os [direitos de terceiros](THIRD_PARTY.md).
 
 > Kings Lêndeas was created under Riot Games' "Legal Jibber Jabber" policy using assets owned by Riot Games. Riot Games does not endorse or sponsor this project.
 
