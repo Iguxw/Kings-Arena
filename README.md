@@ -16,7 +16,7 @@
 
 ## Por que o Kings Arena existe?
 
-O projeto nasceu de uma necessidade real vivida por Igor Santos Barros na organização do campeonato comunitário **Kings Lêndeas**. Na primeira edição, a competição foi organizada sem uma ferramenta tecnológica integrada, o que dificultou o controle das equipes, dos jogadores e dos drafts. Na segunda, foram utilizadas plataformas gratuitas e ferramentas disponíveis na web, mas a fragmentação do processo continuou exigindo intervenções manuais. Na terceira, Igor iniciou a concepção de uma solução própria, desenvolvida em conjunto com Pedro Gustavo de Sousa Beckman: o Kings Arena.
+O Kings Arena nasceu da nossa experiência com o campeonato comunitário Kings Lêndeas. Na primeira edição, organizar equipes, jogadores e drafts sem um sistema integrado deu bastante trabalho. Na segunda, recorremos a plataformas gratuitas, mas ainda precisávamos alternar entre várias ferramentas. Na terceira, decidimos desenvolver uma solução própria que reunisse essas etapas em um só lugar. Assim nasceu o Kings Arena, desenvolvido por Igor Santos Barros e Pedro Gustavo de Sousa Beckman.
 
 | Edição do campeonato | Abordagem | Aprendizado |
 | --- | --- | --- |
@@ -24,13 +24,13 @@ O projeto nasceu de uma necessidade real vivida por Igor Santos Barros na organi
 | 2ª | Ferramentas gratuitas e serviços separados | Necessidade de integração |
 | 3ª | Desenvolvimento de uma plataforma própria | Unificar gestão, draft, chaveamento e transmissão |
 
-O objetivo é centralizar o fluxo competitivo, do cadastro e sorteio das equipes à transmissão no OBS, reduzindo a necessidade de alternar entre ferramentas. Trata-se de uma motivação de projeto, não de um ganho de desempenho já medido.
+O objetivo é centralizar o fluxo competitivo, do cadastro e sorteio das equipes à transmissão no OBS, reduzindo a necessidade de alternar entre ferramentas. Ainda não medimos formalmente a redução do esforço operacional.
 
 [História, objetivos e escopo](docs/historia.md) · [Autoria e propriedade intelectual](AUTHORS.md)
 
 ## Visão geral
 
-O Kings Arena, originado no campeonato Kings Lêndeas, conecta a organização de torneios, as decisões dos capitães e as cenas de transmissão. Surgiu da necessidade de reduzir intervenções manuais entre partidas de campeonatos comunitários. É um projeto independente, desenvolvido por Igor Santos Barros e Pedro Gustavo de Sousa Beckman.
+O Kings Arena reúne a organização do torneio, as decisões dos capitães e as cenas de transmissão. A plataforma é independente e voltada a campeonatos comunitários.
 
 | Módulo | Recursos |
 | --- | --- |

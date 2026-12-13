@@ -8,9 +8,9 @@ Kings Arena, originally developed for the Kings Lêndeas tournament, is an indep
 
 ## Why Kings Arena exists
 
-The project originated in Igor Santos Barros's experience organizing the community tournament **Kings Lêndeas**. Its first edition lacked an integrated technological tool, making team, player and draft management difficult. The second edition used free online platforms, but fragmented workflows remained a challenge. For the third edition, Igor conceived a dedicated solution, developed jointly with Pedro Gustavo de Sousa Beckman.
+Kings Arena grew out of our experience organizing the community tournament Kings Lêndeas. In the first edition, managing teams, players and drafts without an integrated tool was difficult. In the second, we used free online platforms but still had to switch between several tools. For the third edition, we decided to build our own platform. Kings Arena is developed by Igor Santos Barros and Pedro Gustavo de Sousa Beckman.
 
-The objective is to integrate team registration, participant draws, tournament brackets, captain draft rooms and OBS broadcast overlays into a single workflow. This is a design objective, not a measured efficiency claim.
+The objective is to integrate team registration, participant draws, tournament brackets, captain draft rooms and OBS broadcast overlays into a single workflow. We have not yet formally measured the reduction in operational effort.
 
 [Project history and scope (Portuguese)](docs/historia.md)
 

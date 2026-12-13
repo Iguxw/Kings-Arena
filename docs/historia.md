@@ -2,9 +2,9 @@
 
 ## Origem
 
-O Kings Arena surgiu da experiência de Igor Santos Barros na organização do campeonato comunitário Kings Lêndeas. Na primeira edição, a ausência de uma solução tecnológica integrada dificultou a gestão de equipes, jogadores e drafts. Na segunda, o uso de plataformas gratuitas disponíveis na web ajudou a organizar etapas, mas não eliminou a fragmentação das ferramentas. Na terceira edição, a necessidade motivou a concepção de um sistema próprio, desenvolvido em colaboração com Pedro Gustavo de Sousa Beckman.
+O Kings Arena surgiu da experiência dos desenvolvedores Igor Santos Barros e Pedro Gustavo de Sousa Beckman com o campeonato comunitário Kings Lêndeas. Na primeira edição, a organização sem uma ferramenta integrada dificultou a gestão das equipes, dos jogadores e dos drafts. Na segunda, utilizamos plataformas gratuitas disponíveis na web, mas ainda era necessário alternar entre ferramentas. Na terceira, decidimos reunir essas atividades em um sistema próprio: o Kings Arena.
 
-A narrativa acima é um relato dos autores sobre a motivação do projeto; não constitui um estudo comparativo controlado entre edições.
+Esse histórico descreve a experiência dos autores, sem pretender medir comparativamente o desempenho das três edições.
 
 ## Problema e objetivo geral
 
