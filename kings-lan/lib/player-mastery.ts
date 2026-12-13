@@ -1,0 +1,14 @@
+import {riotGet,RiotError} from './riot.ts';
+export type MasteryChampion={id:string;name:string;championId:number;level:number;points:number;lastPlayTime:number};
+export type PlayerMastery={updatedAt:string;champions:MasteryChampion[]};
+let catalog:{time:number;data:Map<number,{id:string;name:string}>}|undefined;
+async function championCatalog(){if(catalog&&Date.now()-catalog.time<3600000)return catalog.data;const versions=await fetch('https://ddragon.leagueoflegends.com/api/versions.json',{signal:AbortSignal.timeout(10000)});if(!versions.ok)throw new RiotError('Catálogo de campeões indisponível. Tente novamente.');const v=await versions.json() as string[];if(!Array.isArray(v)||typeof v[0]!=='string'||!/^\d+\.\d+\.\d+$/.test(v[0]))throw new RiotError('Versão do catálogo inválida.');const response=await fetch(`https://ddragon.leagueoflegends.com/cdn/${v[0]}/data/pt_BR/champion.json`,{signal:AbortSignal.timeout(10000)});if(!response.ok)throw new RiotError('Catálogo de campeões indisponível. Tente novamente.');const json=await response.json() as any;const data=new Map<number,{id:string;name:string}>(Object.values(json.data||{}).filter((c:any)=>/^[A-Za-z0-9]+$/.test(c.id)&&Number.isFinite(Number(c.key))).map((c:any)=>[Number(c.key),{id:c.id,name:c.name||c.id}]));if(!data.size)throw new RiotError('Catálogo de campeões vazio.');catalog={time:Date.now(),data};return data;}
+export async function fetchPlayerMastery(puuid:string,key:string,previous?:PlayerMastery):Promise<PlayerMastery>{
+ if(previous?.updatedAt&&Array.isArray(previous.champions)&&Date.now()-Date.parse(previous.updatedAt)<600000)return previous;
+ const rows=await riotGet(`https://br1.api.riotgames.com/lol/champion-mastery/v4/champion-masteries/by-puuid/${encodeURIComponent(puuid)}/top?count=3`,key);
+ if(!Array.isArray(rows)||rows.some(r=>!Number.isInteger(r.championId)||!Number.isInteger(r.championLevel)||r.championLevel<0||!Number.isFinite(r.championPoints)||r.championPoints<0))throw new RiotError('Dados de maestria incompletos recebidos da Riot.');
+ if(!rows.length)return {updatedAt:new Date().toISOString(),champions:[]};
+ const names=await championCatalog();const champions=rows.map(r=>{const champion=names.get(r.championId);if(!champion)throw new RiotError('Campeão não encontrado no catálogo. Tente atualizar a sincronização.');return {...champion,championId:r.championId,level:r.championLevel,points:r.championPoints,lastPlayTime:Number.isFinite(r.lastPlayTime)?r.lastPlayTime:0}}).sort((a,b)=>b.points-a.points||b.level-a.level||a.championId-b.championId).slice(0,3);
+ return {updatedAt:new Date().toISOString(),champions};
+}
+export function publicPlayerMastery(mastery?:PlayerMastery):PlayerMastery|null{if(!mastery||!Array.isArray(mastery.champions))return null;return {updatedAt:mastery.updatedAt,champions:mastery.champions.slice(0,3).map(c=>({id:c.id,name:c.name,championId:c.championId,level:c.level,points:c.points,lastPlayTime:c.lastPlayTime}))}}

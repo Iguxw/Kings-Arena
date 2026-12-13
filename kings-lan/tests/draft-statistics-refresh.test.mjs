@@ -1,0 +1,13 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {DatabaseSync} from 'node:sqlite';
+import {demoInitial,sequence} from '../lib/arena.ts';
+import {buildCompositionGraphs} from '../lib/composition-statistics.ts';
+import {scopedBroadcast} from '../lib/broadcast-scope.ts';
+import {refreshOpggGraphs,readOpggGraphs,opggChampionName} from '../lib/opgg-aggregates.ts';
+import {opggChampionIds,opggChampions} from '../lib/opgg-champions.ts';
+const a=['Ornn','LeeSin','Ahri','Jinx','Lulu'],b=['Aatrox','Vi','Syndra','Ashe','Leona'];
+function fixture(){const s=demoInitial(),m=s.matches[0];s.championshipPatch='26.22';let x=0,y=0;m.draft=sequence.map(([kind,side],i)=>kind==='ban'?'Ban'+i:side==='a'?a[x++]:b[y++]);return {s,m}}
+function database(){const sqlite=new DatabaseSync(':memory:');return {sqlite,prepare(sql){let args=[];return {bind(...a){args=a;return this},async run(){return {meta:{changes:sqlite.prepare(sql).run(...args).changes}}},async first(){return sqlite.prepare(sql).get(...args)||null},async all(){return {results:sqlite.prepare(sql).all(...args)}}}}}}
+test('statistics can use the current dataset patch without rewriting the championship or draft',()=>{const {s,m}=fixture(),before=JSON.stringify(s),view=scopedBroadcast(s,{stage:'main',scene:'composition'},undefined,{patch:'16.23.1',games:[],status:'ready',updatedAt:null});assert.equal(view.compositionGraphs.patch,'16.23');assert.equal(view.championshipPatch,'26.22');assert.equal(JSON.stringify(s),before);assert.equal(buildCompositionGraphs(s,m).patch,'16.22')});
+test('partial draft warms available lane pairs before all ten picks, with the same cache later reused',async()=>{const {s,m}=fixture(),g=buildCompositionGraphs(s,m);g.complete=false;g.matchups[0].red=null;const db=database();let calls=0;const upstream=async(url,options)=>{calls++;const p=JSON.parse(options.body).params.arguments,id=Object.keys(opggChampions).find(k=>opggChampionName(k)===p.my_champion),other=Object.keys(opggChampions).find(k=>opggChampionName(k)===p.opponent_champion);return Response.json({id:1,result:{content:[{type:'text',text:JSON.stringify({position:p.position,data:{summary:{id:opggChampionIds[id],positions:[{name:p.position}]},trends:{win:[{version:'16.22',created_at:'2026-11-15T00:00:00Z'}]},counters:[{champion_id:opggChampionIds[other],champion_name:other,play:100,win:52}]}})}]}})};await refreshOpggGraphs(db,g,upstream);const view=await readOpggGraphs(db,g);assert.equal(calls,4);assert.equal(view.aggregates.available,4);assert.equal(view.aggregates.total,4);await refreshOpggGraphs(db,g,upstream);assert.equal(calls,4);db.sqlite.close()});

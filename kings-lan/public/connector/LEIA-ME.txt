@@ -1,0 +1,5 @@
+KINGS LÊNDEAS · CONECTOR VPN
+Use somente o arquivo Kings-conexao.json gerado pelo seu painel confiável na VPN.
+Na pasta extraída: node Kings-Conector.mjs --auto
+Ou: node Kings-Conector.mjs --config caminho-do-json
+Mantenha o cliente LoL no observador. Não compartilhe o JSON.
