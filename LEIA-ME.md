@@ -1,4 +1,4 @@
-# Kings Lêndeas — código-fonte
+# Kings Arena — código-fonte
 
 Cópia para conhecer o projeto, rodar localmente e desenvolver em uma instalação própria.
 

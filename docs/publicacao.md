@@ -1,0 +1,13 @@
+# Preparação de uma versão do Kings Arena
+
+Kings Arena é o nome do software; Kings Lêndeas permanece como a origem histórica e o título da edição já arquivada no Zenodo.
+
+1. Confirme as verificações do GitHub Actions no commit escolhido e faça um ensaio de ponta a ponta com dados fictícios.
+2. Confirme a revogação ou rotação da credencial anteriormente exposta; revise o histórico e os materiais de terceiros.
+3. Em um clone limpo do commit aprovado, na raiz, execute `node .github/preparar-pacote.mjs`.
+4. O script cria uma pasta candidata em dist/ com arquivos versionados, SOURCE-COMMIT.txt e MANIFEST.sha256, sem incluir o histórico Git ou arquivos locais não versionados.
+5. Revise o candidato: exclua ou substitua materiais sem autorização confirmada, documente diferenças e recalcule os checksums se houver mudanças. Não publique o candidato automaticamente.
+6. Depois das aprovações, crie uma tag e release v1.0.0 no GitHub, com notas e link para a evidência de testes. Arquive uma nova versão no Zenodo e preserve o DOI histórico.
+7. Atualize o CITATION.cff para a nova edição somente com o DOI efetivamente atribuído.
+
+A licença dos autores permanece PolyForm Noncommercial 1.0.0. Não confunda publicação de código-fonte com garantia de confidencialidade ou autorização para redistribuir materiais de terceiros.
