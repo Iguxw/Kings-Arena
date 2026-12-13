@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Igor Santos Barros and Pedro Gustavo de Sousa Beckman.
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// See LICENSE and NOTICE in the repository root.
 import type {Stage} from './competition';
 import {groupMatches,groupStandings} from './championships.ts';
 export function pointsSettings(value:any,count:number){const winPoints=value.winPoints??1,lossPoints=value.lossPoints??0,qualifierCount=value.qualifierCount??(count>=4?4:2);if(!Number.isInteger(winPoints)||winPoints<1||winPoints>10||!Number.isInteger(lossPoints)||lossPoints<0||lossPoints>=winPoints)throw Error('Vitória deve valer de 1 a 10 pontos; derrota deve valer menos que vitória.');if(![2,4,8,16].includes(qualifierCount)||qualifierCount>count)throw Error('Escolha 2, 4, 8 ou 16 classificados, sem exceder os participantes.');return {winPoints,lossPoints,qualifierCount};}

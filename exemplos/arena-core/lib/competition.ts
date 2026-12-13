@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Igor Santos Barros and Pedro Gustavo de Sousa Beckman.
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// See LICENSE and NOTICE in the repository root.
 import {canonicalChampionId} from './champion-catalog.ts';
 import {setDraftPreview} from './draft-preview.ts';
 import {lanes} from './champion-roles.ts';

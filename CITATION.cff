@@ -1,0 +1,34 @@
+license: PolyForm-Noncommercial-1.0.0
+cff-version: 1.2.0
+message: Cite a edição demonstrativa pelo DOI.
+type: software
+title: Kings Lêndeas — Núcleo executável para gestão de competições amadoras de esportes
+  eletrônicos
+authors:
+- given-names: Igor Santos
+  family-names: Barros
+  orcid: https://orcid.org/0009-0000-9360-2323
+  website: https://busca-cv-lattes.cnpq.br/curriculo/1793800637635268
+- given-names: Pedro Gustavo de Sousa
+  family-names: Beckman
+  orcid: https://orcid.org/0009-0008-8407-5531
+repository-code: https://github.com/Iguxw/kings-lendeas-draft
+url: https://doi.org/10.5281/zenodo.25134081
+version: git-ad349404c72f-demo.1
+abstract: O núcleo do Kings Lêndeas implementa regras de classificação, desempate
+  e progressão entre fases, séries de partidas, seleção e banimento de campeões, controle
+  de tempo e cálculos para a transmissão. A amostra inclui uma demonstração local
+  e 61 testes automatizados com dados fictícios. A interface web, os serviços autenticados,
+  o banco de produção e o conector do observador ficam fora deste depósito. Os testes
+  verificam regras funcionais. A avaliação de usabilidade, eficiência da organização
+  e latência da transmissão exige experimentos próprios. Edição com dados sintéticos,
+  derivada do commit ad349404c72f.
+keywords:
+- esports
+- gestão de torneios
+- chaveamento
+- draft
+- TypeScript
+- testes de regressão
+doi: 10.5281/zenodo.25134081
+date-released: "2026-12-12"
