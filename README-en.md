@@ -10,6 +10,28 @@ Run a community **League of Legends** tournament and bring it to **OBS Studio**.
 
 [Português](README.md) · [Windows setup](docs/instalacao.md) · [Series rehearsal](docs/galeria.md) · [Beta release notes](https://github.com/Iguxw/Kings-Arena/releases/tag/v2.0.0-beta.1)
 
+## Kings Arena in action
+
+### Tournament dashboard
+
+Follow a series from the match schedule to the playoff bracket, then review champion statistics.
+
+[![The dashboard cycles through the tournament overview, schedule, bracket and champion statistics.](docs/imagens/01-painel.gif)](docs/imagens/01-painel.gif)
+
+### Draft filters
+
+Switch between Top, Jungle, Mid, ADC and Support to see how the champion pool changes for each role.
+
+[![The draft room filters the champion grid by role before a ban is confirmed.](docs/imagens/02-draft.gif)](docs/imagens/02-draft.gif)
+
+### OBS Studio overlays
+
+Preview the standby screen, playoff bracket and upcoming matchup. The team statistics overlay then rotates between both lineups.
+
+[![Broadcast previews show the next series and alternate between the NTK and GGG rosters.](docs/imagens/03-transmissao.gif)](docs/imagens/03-transmissao.gif)
+
+_Edited captures from Kings Lêndeas. The interface is in Portuguese. Select a GIF to view it at full size._
+
 ## From registration to broadcast
 
 | Stage | Workflow |
