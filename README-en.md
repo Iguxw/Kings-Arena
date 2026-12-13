@@ -35,12 +35,12 @@ Full Windows application installation requires dependencies, a build, local data
 
 ## Validation status
 
-A previous release-candidate baseline recorded 355 passing automated tests in [GitHub Actions](https://github.com/Iguxw/Kings-Arena/actions/runs/49057240268), with no failures. A later run validated the local D1 migrations. The developers confirmed completion of operational preparation; detailed execution evidence is tracked separately in the validation documentation. Version 1.0.0 is being prepared for release.
+A previous release-candidate baseline recorded 355 passing automated tests in [GitHub Actions](https://github.com/Iguxw/Kings-Arena/actions/runs/49057240268), with no failures. A later run validated the local D1 migrations. The developers confirmed completion of operational preparation; detailed execution evidence is tracked separately in the validation documentation. Version 1.0.0 has been [released on GitHub](https://github.com/Iguxw/Kings-Arena/releases/tag/v1.0.0).
 
 ## Research and citation
 
-The [Zenodo DOI](https://doi.org/10.5281/zenodo.25134081) identifies the historical synthetic-data demonstration, not the current application source. See [CITATION.cff](CITATION.cff) for citation details.
+The reserved DOI for the v1.0.0 deposit is [10.5281/zenodo.25142532](https://doi.org/10.5281/zenodo.25142532); public registration and deposit scope are not yet verified. The historical DOI identifies only the earlier demonstration.
 
-Developed by Igor Santos Barros and Pedro Gustavo de Sousa Beckman. Original published code is licensed under [PolyForm Noncommercial 1.0.0](LICENSE); preserve [NOTICE](NOTICE) and consult [third-party terms](THIRD_PARTY.md). The authors retain their intellectual property rights in the original work. Source availability does not transfer ownership. Noncommercial use, adaptation and redistribution are permitted within the license terms; uses beyond those terms require prior permission. This is source-available software, not an OSI-approved open-source license. Third-party materials retain their separate terms. The historical DOI will remain valid when the full release receives its own DOI.
+Developed by Igor Santos Barros and Pedro Gustavo de Sousa Beckman. Original published code is licensed under [PolyForm Noncommercial 1.0.0](LICENSE); preserve [NOTICE](NOTICE) and consult [third-party terms](THIRD_PARTY.md). The authors retain their intellectual property rights in the original work. Source availability does not transfer ownership. Noncommercial use, adaptation and redistribution are permitted within the license terms; uses beyond those terms require prior permission. This is source-available software, not an OSI-approved open-source license. Third-party materials retain their separate terms. The historical reference is retained for provenance; its availability has not been verified.
 
 Kings Lêndeas is not endorsed or sponsored by Riot Games.

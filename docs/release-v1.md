@@ -29,3 +29,7 @@ Tipo: Software. Versão: 1.0.0. Autores: Igor Santos Barros (0009-0000-9360-2323
 Descrição: O Kings Arena é uma plataforma independente desenvolvida para apoiar a organização de campeonatos comunitários de League of Legends. Integra o cadastro de participantes, configuração de fases, regras de seleção e banimento, acompanhamento de resultados e produção de cenas de transmissão. O projeto nasceu da experiência dos autores com três edições do campeonato Kings Lêndeas e busca reduzir a fragmentação das ferramentas utilizadas pela organização. O depósito deverá descrever precisamente os arquivos efetivamente incluídos e as limitações da reprodução. Não foram demonstrados ganhos quantitativos de produtividade.
 
 Não substituir CITATION.cff antes de obter um DOI efetivo.
+
+## Estado da release
+
+A [release v1.0.0](https://github.com/Iguxw/Kings-Arena/releases/tag/v1.0.0) foi publicada em 13/12/2026. DOI reservado para o novo depósito: 10.5281/zenodo.25142532. Publicação científica e revisão de redistribuição ainda não confirmadas.

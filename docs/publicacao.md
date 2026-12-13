@@ -17,3 +17,7 @@ Antes de publicar, preencha a evidência real em [homologação](homologacao.md)
 ## Transição dos metadados do Zenodo
 
 Mantenha o DOI 10.5281/zenodo.25134081 associado à edição demonstrativa até a publicação efetiva da versão integral. Após obter o DOI de versão, atualize o badge e o texto de citação nos dois READMEs, CITATION.cff (título, versão, data, DOI, resumo e escopo), AUTHORS.md e guias pertinentes. Registre o DOI anterior como edição histórica, preserve seus arquivos e não altere retroativamente a citação da demonstração. Use o DOI de versão para identificar o código específico e o DOI conceitual somente quando adequado. Não use DOI fictício nem declare a publicação antes de confirmá-la.
+
+## Estado do novo depósito — 13/12/2026
+
+A release GitHub v1.0.0 foi publicada. O novo registro independente no Zenodo tem DOI reservado [10.5281/zenodo.25142532](https://doi.org/10.5281/zenodo.25142532), informado pelo autor. A resolução pública e o escopo do depósito ainda não foram verificados. A confirmação pública precede a atualização definitiva de CITATION.cff e do badge. O identificador anterior permanece apenas como referência histórica; não se presume que o registro anterior esteja disponível.
