@@ -18,7 +18,7 @@
 
 - Publicação do código-fonte do Arena e Overlay, com exclusão de arquivos locais sensíveis e builds.
 - Atualização da apresentação em português e inglês, instalação e plano de validação.
-- Release v1.0.0 publicada no GitHub; DOI reservado para o novo depósito Zenodo: 10.5281/zenodo.25142532 (publicação não confirmada).
+- Release v1.0.0 publicada no GitHub e no Zenodo em 13/12/2026: 10.5281/zenodo.25142532.
 
 ## Após a edição demonstrativa
 

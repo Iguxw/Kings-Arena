@@ -32,6 +32,6 @@ Não substituir CITATION.cff antes de obter um DOI efetivo.
 
 ## Estado da release
 
-A [release v1.0.0](https://github.com/Iguxw/Kings-Arena/releases/tag/v1.0.0) foi publicada em 13/12/2026. DOI reservado para o novo depósito: 10.5281/zenodo.25142532. Publicação científica e revisão de redistribuição ainda não confirmadas.
+A [release v1.0.0](https://github.com/Iguxw/Kings-Arena/releases/tag/v1.0.0) e o [registro Zenodo](https://doi.org/10.5281/zenodo.25142532) foram publicados em 13/12/2026. A revisão de redistribuição permanece sem comprovação.
 
-Referência científica informada pelos autores para a release: [10.5281/zenodo.25142532](https://doi.org/10.5281/zenodo.25142532). Consulte CITATION.cff na branch principal; a tag original permanece imutável.
+Referência científica da release: [10.5281/zenodo.25142532](https://doi.org/10.5281/zenodo.25142532). Consulte CITATION.cff na branch principal; a tag original permanece imutável.

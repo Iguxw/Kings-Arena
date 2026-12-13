@@ -6,7 +6,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25142532.svg)](https://doi.org/10.5281/zenodo.25142532)
 
-DOI informado pelos autores; resolução pública ainda não verificada.
+
 [![Testes](https://github.com/Iguxw/Kings-Arena/actions/workflows/testes.yml/badge.svg)](https://github.com/Iguxw/Kings-Arena/actions/workflows/testes.yml)
 [![Licença](https://img.shields.io/badge/licen%C3%A7a-PolyForm%20Noncommercial-blue)](LICENSE)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6)
@@ -100,7 +100,7 @@ Consulte o [roteiro de capturas](docs/galeria.md) para reproduzir as principais 
 
 A edição demonstrativa arquivada no Zenodo possui 61 testes do núcleo, além de cinco testes separados de chaveamento na base GitHub. Na base candidata anterior, o GitHub Actions registrou 355 testes aprovados (276 Arena, 13 Overlay e 66 núcleo/chaveamento), sem falhas. [Evidência da execução](https://github.com/Iguxw/Kings-Arena/actions/runs/49057240268). A validação posterior de migrações D1 também foi aprovada. [Evidência](https://github.com/Iguxw/Kings-Arena/actions/runs/49057783512). Os desenvolvedores confirmaram a conclusão da preparação operacional; a documentação de homologação distingue essa confirmação das evidências de execução detalhadas. Consulte o [guia de reprodução](docs/reproducao.md). Os resultados verificam regras funcionais em casos testados, não certificam segurança, latência, usabilidade ou funcionamento integral em produção. Consulte também o [plano de validação](docs/validacao.md).
 
-O DOI reservado para a versão 1.0.0 é [10.5281/zenodo.25142532](https://doi.org/10.5281/zenodo.25142532). A publicação do depósito e seu escopo ainda precisam ser confirmados; o DOI anterior identifica somente a demonstração histórica.
+A versão 1.0.0 foi publicada no Zenodo em 13/12/2026: [10.5281/zenodo.25142532](https://doi.org/10.5281/zenodo.25142532). Para citar todas as versões, utilize o [DOI conceitual](https://doi.org/10.5281/zenodo.25142531). O DOI anterior identifica somente a demonstração histórica.
 
 ## Autoria, licença e citação
 
