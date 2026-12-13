@@ -1,6 +1,6 @@
 {
   "name": "kings-arena",
-  "version": "1.0.0-rc.1",
+  "version": "1.0.0",
   "private": true,
   "engines": {
     "node": ">=22.13.0"
@@ -37,7 +37,7 @@
     "react-dom": "19.3.1",
     "react-hook-form": "^7.85.0",
     "react-resizable-panels": "^4.12.2",
-    "recharts": "^3.8.0",
+    "recharts": "^3.11.3",
     "sonner": "^2.0.8",
     "tailwind-merge": "3.6.0",
     "vaul": "^1.1.2",
@@ -50,10 +50,10 @@
     "@types/node": "22.19.19",
     "@types/react": "19.2.14",
     "@types/react-dom": "19.2.3",
-    "@vitejs/plugin-react": "6.0.2",
+    "@vitejs/plugin-react": "6.3.1",
     "@vitejs/plugin-rsc": "0.5.39",
     "drizzle-kit": "0.31.11",
-    "eslint": "9.39.4",
+    "eslint": "10.16.0",
     "eslint-config-next": "16.4.5",
     "json-rpc-2.0": "1.7.1",
     "raw-body": "3.0.2",

@@ -12,7 +12,7 @@
 
 [English](README-en.md) · [Instalação](docs/instalacao.md) · [Arquitetura](docs/arquitetura.md) · [Reprodução científica](docs/reproducao.md) · [Citação](CITATION.cff)
 
-> **Manage. Compete. Broadcast.** · Código disponível para uso não comercial · Versão candidata 1.0.0-rc.1
+> **Manage. Compete. Broadcast.** · Código disponível para uso não comercial · Versão 1.0.0 em preparação para lançamento
 
 ## Por que o Kings Arena existe?
 
@@ -92,11 +92,11 @@ O script não instala Node.js nem Git. Se o script indicar que Node.js ou Git n�
 
 ## Interface e demonstrações
 
-Consulte o [roteiro de capturas](docs/galeria.md) para reproduzir as principais telas em um ambiente fictício. Capturas reais ainda serão incluídas após o ensaio local.
+Consulte o [roteiro de capturas](docs/galeria.md) para reproduzir as principais telas em um ambiente fictício. Capturas reais podem ser incluídas após revisão de privacidade e direitos.
 
 ## Validação e pesquisa
 
-A edição demonstrativa arquivada no Zenodo possui 61 testes do núcleo, além de cinco testes separados de chaveamento na base GitHub. Na base candidata anterior, o GitHub Actions registrou 355 testes aprovados (276 Arena, 13 Overlay e 66 núcleo/chaveamento), sem falhas. [Evidência da execução](https://github.com/Iguxw/Kings-Arena/actions/runs/49057240268). A validação posterior de migrações D1 também foi aprovada. [Evidência](https://github.com/Iguxw/Kings-Arena/actions/runs/49057783512). A instalação independente via VPN e a homologação real com OBS ainda estão em desenvolvimento. Consulte o [guia de reprodução](docs/reproducao.md). Os resultados verificam regras funcionais em casos testados, não certificam segurança, latência, usabilidade ou funcionamento integral em produção. Consulte também o [plano de validação](docs/validacao.md).
+A edição demonstrativa arquivada no Zenodo possui 61 testes do núcleo, além de cinco testes separados de chaveamento na base GitHub. Na base candidata anterior, o GitHub Actions registrou 355 testes aprovados (276 Arena, 13 Overlay e 66 núcleo/chaveamento), sem falhas. [Evidência da execução](https://github.com/Iguxw/Kings-Arena/actions/runs/49057240268). A validação posterior de migrações D1 também foi aprovada. [Evidência](https://github.com/Iguxw/Kings-Arena/actions/runs/49057783512). Os desenvolvedores confirmaram a conclusão da preparação operacional; a documentação de homologação distingue essa confirmação das evidências de execução detalhadas. Consulte o [guia de reprodução](docs/reproducao.md). Os resultados verificam regras funcionais em casos testados, não certificam segurança, latência, usabilidade ou funcionamento integral em produção. Consulte também o [plano de validação](docs/validacao.md).
 
 O DOI abaixo identifica **a edição demonstrativa histórica**, não o código atual dos aplicativos. Uma nova edição científica deverá receber metadados e DOI próprios antes de ser citada como versão integral.
 

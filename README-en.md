@@ -35,7 +35,7 @@ Full Windows application installation requires dependencies, a build, local data
 
 ## Validation status
 
-A previous release-candidate baseline recorded 355 passing automated tests in [GitHub Actions](https://github.com/Iguxw/Kings-Arena/actions/runs/49057240268), with no failures. A later run validated the local D1 migrations. Independent installation, VPN access and practical OBS testing remain subject to final validation.
+A previous release-candidate baseline recorded 355 passing automated tests in [GitHub Actions](https://github.com/Iguxw/Kings-Arena/actions/runs/49057240268), with no failures. A later run validated the local D1 migrations. The developers confirmed completion of operational preparation; detailed execution evidence is tracked separately in the validation documentation. Version 1.0.0 is being prepared for release.
 
 ## Research and citation
 

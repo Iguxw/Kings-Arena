@@ -28,3 +28,13 @@ Este inventário não comprova autorização para redistribuição. Não inclua 
 ## Revisão de redistribuição
 
 A política [Legal Jibber Jabber](https://www.riotgames.com/pt-br/juridico) e as [políticas de desenvolvedores](https://developer.riotgames.com/policies/general) da Riot não equivalem a uma licença irrestrita de redistribuição de dados. O [CommunityDragon](https://explore.communitydragon.org/lol/) identifica os materiais como pertencentes à Riot. A [API LoLalytics](https://a3.lolalytics.com/) informa restrição de uso de seus dados. A fixture copiada foi removida da versão corrente e substituída por dados sintéticos nos testes. Isso não remove cópias do histórico nem autoriza a integração em produção. Outros catálogos, textos, fontes e serviços ainda exigem análise específica. Não publicar pacote integral antes de autorização ou substituição validada.
+
+## Revisão das políticas — 13/12/2026
+
+- Riot: [API Terms and Conditions](https://support-developer.riotgames.com/hc/en-us/articles/22698917218323-API-Terms-and-Conditions), [General Policies](https://support-developer.riotgames.com/hc/en-us/articles/22698591841939-General-Policies) e [League of Legends](https://developer.riotgames.com/docs/lol). Os termos permitem distribuição de aplicações que exibem informações do jogo sob condições específicas, sem transferir os direitos sobre os materiais ou autorizar sublicenciamento indiscriminado. Cada instalação deve utilizar credenciais próprias e respeitar as condições aplicáveis.
+- CommunityDragon: [aviso de titularidade](https://raw.communitydragon.org/). A atribuição à Riot não comprova licença independente de redistribuição.
+- OP.GG: [termos](https://op.gg/lol/policies/agreement) e [orientação de dados](https://help.op.gg/hc/en-us/articles/31091405109401-Can-I-use-OP-GG-data). Não presumir autorização de redistribuição ou uso automatizado de dados por terceiros.
+- LoLalytics: [aviso da API](https://a3.lolalytics.com/). Não redistribuir dados obtidos do serviço sem autorização. A fixture sintética substituiu a captura original; isso não autoriza consultas ao serviço.
+- Certificado Riot: manter fora de um depósito científico enquanto sua procedência e redistribuição não forem confirmadas. Não enfraquecer validação TLS para contornar a ausência do certificado.
+
+A revisão documental está concluída para estas fontes, mas a liberação jurídica de todos os materiais e integrações não foi demonstrada. O pacote integral permanece candidato. O código funcional não foi modificado para ocultar ou contornar essas restrições.
