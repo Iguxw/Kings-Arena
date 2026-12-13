@@ -1,4 +1,10 @@
-# Histórico do núcleo público
+# Histórico do Kings Lêndeas
+
+## Em desenvolvimento — aplicação e documentação pública
+
+- Publicação do código-fonte do Arena e Overlay, com exclusão de arquivos locais sensíveis e builds.
+- Atualização da apresentação em português e inglês, instalação e plano de validação.
+- A edição demonstrativa do Zenodo permanece inalterada; a próxima release integral ainda não foi publicada.
 
 ## Após a edição demonstrativa
 
