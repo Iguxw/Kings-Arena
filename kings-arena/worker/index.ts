@@ -5,6 +5,18 @@ import type { ConnectorBinding } from "../lib/connector-contract.mjs";
 
 const worker = {
   async fetch(request: Request, env: Cloudflare.Env, ctx: ExecutionContext<{ CONNECTORS?: ConnectorBinding }>) {
+    // Local-only standalone demo mode. Keep this opt-in in the ignored .dev.vars
+    // file; every visitor to a public tunnel is treated as the same organizer.
+    if ((env as any).PUBLIC_DEMO_MODE === "true") {
+      const headers = new Headers(request.headers);
+      if (!headers.has("oai-authenticated-user-id")) {
+        headers.set("oai-authenticated-user-id", "local_public_demo");
+        headers.set("oai-authenticated-user-email", "local-demo@example.invalid");
+        headers.set("oai-authenticated-user-full-name", "Organizador da demonstração");
+      }
+      request = new Request(request, { headers });
+    }
+
     let binding = ctx.props?.CONNECTORS;
     // Local preview emulates the same request-scoped capability. This branch and
     // the auxiliary service binding are absent from production builds.

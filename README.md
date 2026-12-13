@@ -4,9 +4,7 @@
 
 **Plataforma de gestão de campeonatos comunitários de League of Legends e produção de transmissões no OBS Studio.**
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25142532.svg)](https://doi.org/10.5281/zenodo.25142532)
-
-
+[![DOI da edição demonstrativa](https://zenodo.org/badge/DOI/10.5281/zenodo.25134081.svg)](https://doi.org/10.5281/zenodo.25134081)
 [![Testes](https://github.com/Iguxw/Kings-Arena/actions/workflows/testes.yml/badge.svg)](https://github.com/Iguxw/Kings-Arena/actions/workflows/testes.yml)
 [![Licença](https://img.shields.io/badge/licen%C3%A7a-PolyForm%20Noncommercial-blue)](LICENSE)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6)
@@ -14,7 +12,7 @@
 
 [English](README-en.md) · [Instalação](docs/instalacao.md) · [Arquitetura](docs/arquitetura.md) · [Reprodução científica](docs/reproducao.md) · [Citação](CITATION.cff)
 
-> **Manage. Compete. Broadcast.** · Código disponível para uso não comercial · [Versão 1.0.0 publicada no GitHub](https://github.com/Iguxw/Kings-Arena/releases/tag/v1.0.0)
+> **Manage. Compete. Broadcast.** · Código disponível para uso não comercial · v2 experimental: execução local com acesso remoto temporário
 
 ## Por que o Kings Arena existe?
 
@@ -92,15 +90,31 @@ O script instala as dependências, compila a aplicação, prepara as tabelas que
 
 O script não instala Node.js nem Git. Se o script indicar que Node.js ou Git não foram encontrados, instale-os, feche e reabra o PowerShell e execute novamente. Para o procedimento manual, opções de OBS e solução de problemas, consulte o **[guia de instalação, LAN e VPN](docs/instalacao.md)**. Credenciais, banco local, links privados e artefatos compilados não acompanham o repositório.
 
+### v2 experimental: acesso remoto por Quick Tunnel
+
+O modo v2 experimental mantém a aplicação e o banco D1 localmente no computador do organizador e cria um endereço HTTPS temporário da Cloudflare para capitães e OBS. Não exige VPN, domínio próprio nem publicar o código como site estático. O computador e o processo precisam ficar ligados durante o campeonato; ao encerrar, o endereço para de funcionar e pode mudar na próxima execução. [Como funcionam os Quick Tunnels](https://developers.cloudflare.com/tunnel/get-started/quick-tunnels/).
+
+Instale Node.js 24 ou superior, Git for Windows e `cloudflared` (pela [página oficial de downloads](https://developers.cloudflare.com/tunnel/downloads/)). Em um PowerShell, clone o repositório e entre na raiz:
+
+```powershell
+git clone https://github.com/Iguxw/Kings-Arena.git
+cd Kings-Arena
+powershell -ExecutionPolicy Bypass -File .\Iniciar-tunel-publico.ps1
+```
+
+O script prepara as dependências, gera o link temporário, configura o app para criar links de salas e OBS com esse endereço, prepara o banco local e inicia a versão compilada. Compartilhe o endereço e os links gerados apenas com quem vai participar. Encerre com `Ctrl+C`.
+
+**Atenção:** neste modo de demonstração, todos os visitantes são tratados como organizadores e podem criar, alterar ou apagar dados do campeonato. O link não autentica as pessoas. Use apenas dados fictícios e não use essa configuração para um campeonato com informações que precisem permanecer privadas. Para o modo LAN/VPN sem esse bypass de demonstração, use o procedimento acima e o [guia local](docs/instalacao.md). O passo a passo completo do teste está em [TESTE-TUNEL-PUBLICO.md](TESTE-TUNEL-PUBLICO.md).
+
 ## Interface e demonstrações
 
 Consulte o [roteiro de capturas](docs/galeria.md) para reproduzir as principais telas em um ambiente fictício. Capturas reais podem ser incluídas após revisão de privacidade e direitos.
 
 ## Validação e pesquisa
 
-A edição demonstrativa anterior possuía 61 testes do núcleo, além de cinco testes separados de chaveamento na base GitHub. Na base candidata anterior, o GitHub Actions registrou 355 testes aprovados (276 Arena, 13 Overlay e 66 núcleo/chaveamento), sem falhas. [Evidência da execução](https://github.com/Iguxw/Kings-Arena/actions/runs/49057240268). A validação posterior de migrações D1 também foi aprovada. [Evidência](https://github.com/Iguxw/Kings-Arena/actions/runs/49057783512). Os desenvolvedores confirmaram a conclusão da preparação operacional; a documentação de homologação distingue essa confirmação das evidências de execução detalhadas. Consulte o [guia de reprodução](docs/reproducao.md). Os resultados verificam regras funcionais em casos testados, não certificam segurança, latência, usabilidade ou funcionamento integral em produção. Consulte também o [plano de validação](docs/validacao.md).
+A edição demonstrativa arquivada no Zenodo possui 61 testes do núcleo, além de cinco testes separados de chaveamento na base GitHub. Na base candidata anterior, o GitHub Actions registrou 355 testes aprovados (276 Arena, 13 Overlay e 66 núcleo/chaveamento), sem falhas. [Evidência da execução](https://github.com/Iguxw/Kings-Arena/actions/runs/49057240268). A validação posterior de migrações D1 também foi aprovada. [Evidência](https://github.com/Iguxw/Kings-Arena/actions/runs/49057783512). Os desenvolvedores confirmaram a conclusão da preparação operacional; a documentação de homologação distingue essa confirmação das evidências de execução detalhadas. Consulte o [guia de reprodução](docs/reproducao.md). Os resultados verificam regras funcionais em casos testados, não certificam segurança, latência, usabilidade ou funcionamento integral em produção. Consulte também o [plano de validação](docs/validacao.md).
 
-A versão 1.0.0 foi publicada no Zenodo em 13/12/2026: [10.5281/zenodo.25142532](https://doi.org/10.5281/zenodo.25142532). Para citar todas as versões, utilize o [DOI conceitual](https://doi.org/10.5281/zenodo.25142531).
+O DOI abaixo identifica **a edição demonstrativa histórica**, não o código atual dos aplicativos. Uma nova edição científica deverá receber metadados e DOI próprios antes de ser citada como versão integral.
 
 ## Autoria, licença e citação
 
@@ -108,12 +122,12 @@ A versão 1.0.0 foi publicada no Zenodo em 13/12/2026: [10.5281/zenodo.25142532]
 
 [Condições de uso e licenciamento](COMMERCIAL_USE.md) · [Histórico e identificação dos autores](AUTHORS.md)
 
-**Citação da versão 1.0.0:** Barros, I. S., & Beckman, P. G. de S. (2026). *Kings Arena: Plataforma Integrada de Gestão, Automação e Transmissão de Competições de Esportes Eletrônicos* (1.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25142532.
-
-Consulte [CITATION.cff](CITATION.cff).
+A versão demonstrativa mantém seu DOI histórico. A futura versão integral receberá sua própria identificação no Zenodo; não será atribuído um DOI antes da publicação efetiva.
 
 **Igor Santos Barros** · [ORCID](https://orcid.org/0009-0000-9360-2323)  
 **Pedro Gustavo de Sousa Beckman** · [ORCID](https://orcid.org/0009-0008-8407-5531)
+
+Barros, I. S., & Beckman, P. G. de S. (2026). *Kings Lêndeas — Núcleo executável para gestão de competições amadoras de esportes eletrônicos* (git-ad349404c72f-demo.1) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25134081
 
 © 2026 Igor Santos Barros e Pedro Gustavo de Sousa Beckman. O código original publicado é licenciado sob [PolyForm Noncommercial 1.0.0](LICENSE). Preserve os avisos de [NOTICE](NOTICE). Usos comerciais fora das permissões da licença exigem autorização dos titulares. Consulte [materiais de terceiros](THIRD_PARTY.md), [contribuições](CONTRIBUTING.md), [segurança](SECURITY.md), [autoria](AUTHORS.md) e [histórico](CHANGELOG.md).
 

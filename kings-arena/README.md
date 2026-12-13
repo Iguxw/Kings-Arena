@@ -51,6 +51,12 @@ Para o painel, capitães em outros aparelhos da mesma rede e OBS no computador a
 
 O modo `LOCAL_NETWORK_MODE` permite que as rotas de sala e transmissão aceitem credenciais assinadas diretamente, sem o gateway remoto. Use-o apenas numa rede local confiável: ele não publica o servidor na internet, mas outros dispositivos conectados à mesma rede podem alcançar o computador anfitrião. Para acesso fora da rede física, uma VPN privada autorizada pode fornecer conectividade: configure manualmente VITE_LOCAL_OUTPUT_ORIGIN com o IPv4 do anfitrião na VPN, conforme o guia. Não exponha o servidor de desenvolvimento à internet. A operação remota requer homologação prática.
 
+## v2 experimental: Quick Tunnel no app compilado
+
+O script `Iniciar-tunel-publico.ps1`, na raiz do repositório, oferece um teste remoto sem VPN nem gateway separado. Ele gera um endereço temporário da Cloudflare, grava essa origem em `VITE_LOCAL_OUTPUT_ORIGIN`, compila a aplicação e executa o Worker local com o banco D1 persistido em `.wrangler/state`. Os links de salas e OBS passam a usar a origem HTTPS do túnel. Reexecute o script para gerar um novo endereço; mantenha o processo e o computador ativos durante o teste. Veja [o guia completo](../TESTE-TUNEL-PUBLICO.md).
+
+Esse fluxo define `PUBLIC_DEMO_MODE=true` em `.dev.vars` e injeta uma identidade local de demonstração nas requisições. **Todos os visitantes do link são tratados como o mesmo organizador e podem alterar ou apagar o campeonato.** Não é autenticação por link; use somente dados fictícios. A variável fica em arquivo local ignorado pelo Git. O aviso acima sobre não expor o Vite continua válido: o script serve a compilação pelo Wrangler local.
+
 Documentação oficial: https://developer.riotgames.com/docs/lol
 
 ## Fase de pontos

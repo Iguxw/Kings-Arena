@@ -22,7 +22,13 @@ npm run dev
 
 Execute as duas migrações uma vez em um banco novo. Abra o endereço que o terminal indicar, normalmente `http://localhost:5173`. O fluxo de login local é simulado e funciona em loopback. Cadastre times e partidas de teste no painel para explorar os recursos.
 
-Para usar também as salas dos capitães e as telas OBS em aparelhos da mesma rede local, configure uma vez o modo local em `kings-arena`: abra PowerShell nessa pasta, rode `powershell -ExecutionPolicy Bypass -File .\scripts\setup-local-network.ps1` e depois inicie com `npm run dev:lan`. O painel fica em `http://localhost:5173`; o script mostra o endereço da rede para compartilhar com os capitães e usar no OBS. Os links são locais e deixam de funcionar quando o servidor é encerrado. Para pessoas fora dessa rede, siga a seção de instalação própria abaixo.
+Para usar também as salas dos capitães e as telas OBS em aparelhos da mesma rede local, configure uma vez o modo local em `kings-arena`: abra PowerShell nessa pasta, rode `powershell -ExecutionPolicy Bypass -File .\scripts\setup-local-network.ps1` e depois inicie com `npm run dev:lan`. O painel fica em `http://localhost:5173`; o script mostra o endereço da rede para compartilhar com os capitães e usar no OBS. Os links são locais e deixam de funcionar quando o servidor é encerrado. Para acesso temporário pela internet, consulte o modo v2 experimental abaixo; para operação privada em rede remota, siga o guia de VPN.
+
+## v2 experimental: acesso temporário pela internet
+
+Para testar com capitães fora da sua rede, use o Quick Tunnel da Cloudflare. O modo mantém a aplicação compilada e o banco no computador anfitrião, sem VPN nem domínio próprio. Instale `cloudflared` e execute o script `Iniciar-tunel-publico.ps1` na raiz do repositório. Ele gera um endereço HTTPS temporário, configura os links de sala e OBS, prepara o banco local e inicia o app. O computador precisa ficar ligado e o terminal aberto; ao encerrar o script, o endereço para de funcionar. Consulte [TESTE-TUNEL-PUBLICO.md](TESTE-TUNEL-PUBLICO.md).
+
+**Use somente dados fictícios:** neste modo experimental, todos que acessarem o link recebem permissões de organizador, inclusive para alterar ou apagar o campeonato. O link não é um controle de acesso. Esse fluxo não usa o gateway separado `kings-overlay` nem expõe o servidor de desenvolvimento Vite; ele executa a aplicação compilada localmente.
 
 ## Testar
 
