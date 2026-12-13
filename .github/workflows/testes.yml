@@ -56,3 +56,4 @@ jobs:
       - run: node --experimental-strip-types --test "tests/*.test.mjs"
       - run: npm run build
       - run: npm audit --omit=dev --audit-level=high
+        if: always()

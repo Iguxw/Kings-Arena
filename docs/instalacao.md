@@ -26,7 +26,7 @@ npx wrangler d1 execute DB --config dist/server/wrangler.json --local --persist-
 npm run dev
 ```
 
-Aplique as migrações somente em um banco novo, na ordem indicada. Abra a URL exibida pelo terminal (normalmente localhost:5173). Se o build ou instalação falhar, registre o erro e consulte o README do Arena. Este procedimento deriva da documentação do projeto; não é uma homologação de instalação limpa.
+Os comandos npm de desenvolvimento e build geram automaticamente um manifesto local de hospedagem, se ausente, com apenas o binding DB. Um manifesto existente nunca é sobrescrito. Aplique as migrações somente em um banco novo, na ordem indicada. Abra a URL exibida pelo terminal (normalmente localhost:5173). Se o build ou instalação falhar, registre o erro e consulte o README do Arena. Este procedimento deriva da documentação do projeto; não é uma homologação de instalação limpa.
 
 ## Rede local e OBS (Windows)
 
