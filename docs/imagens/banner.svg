@@ -1,11 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-<title id="title">Kings Arena</title><desc id="desc">Gestão de torneios e transmissão esports</desc>
-<defs><linearGradient id="bg"><stop stop-color="#101827"/><stop offset="1" stop-color="#202d43"/></linearGradient></defs>
-<rect width="1200" height="300" rx="20" fill="url(#bg)"/>
-<path d="M0 258H1200M0 270H1200" stroke="#c5a568" stroke-opacity=".35"/>
-<path d="M66 92l24 21 25-39 25 39 24-21-12 61H78zM82 163h66" stroke="#d8b779" stroke-width="5" stroke-linejoin="round" fill="none"/>
-<text x="205" y="88" fill="#d8b779" font-family="sans-serif" font-size="20" letter-spacing="5">ESPORTS SOFTWARE</text>
-<text x="200" y="155" fill="#ffffff" font-family="sans-serif" font-size="62" font-weight="700">KINGS ARENA</text>
-<text x="205" y="197" fill="#c1cbdc" font-family="sans-serif" font-size="24">Tournament management · Draft · Broadcast</text>
-<text x="205" y="234" fill="#d8b779" font-family="sans-serif" font-size="16" letter-spacing="2">ARENA  /  OVERLAY  /  OBS STUDIO</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="306" viewBox="0 0 1200 306" role="img" aria-labelledby="title desc">
+<title id="title">Kings Arena</title>
+<desc id="desc">League of Legends · Tournament bracket and OBS Studio broadcast</desc>
+<defs>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#26313c" stroke-width="1"/></pattern>
+<pattern id="stripes" width="9" height="9" patternUnits="userSpaceOnUse"><path d="M0 9L9 0" stroke="#efc36b" stroke-width="2"/></pattern>
+</defs>
+<rect width="1200" height="306" fill="#0b1018"/>
+<path d="M558 306L756 0H1200V306Z" fill="url(#grid)"/>
+<path d="M0 0H1200V4H0Z" fill="#efc36b"/>
+<path d="M54 59l19 15 12-24 13 24 19-15-8 37H62zm10 44h43v6H64z" fill="#efc36b"/>
+<g font-family="Arial, Helvetica, sans-serif" font-weight="700">
+<text x="140" y="89" font-size="20" letter-spacing="4" fill="#efc36b">LEAGUE OF LEGENDS</text>
+<text x="48" y="197" font-size="82" letter-spacing="-3" fill="#f7f8fa">KINGS <tspan fill="#efc36b">ARENA</tspan></text>
+<text x="55" y="252" font-size="19" letter-spacing="3" fill="#c1ccd7">DRAFT  /  PLAYOFFS  /  OBS STUDIO</text>
+<g stroke="#718397" stroke-width="2" fill="none"><path d="M832 67H858V122H832M832 186H858V241H832M858 95H884V214H858M884 154H919"/></g>
+<path d="M832 67H858V95H884V154H919" fill="none" stroke="#efc36b" stroke-width="3"/>
+<g transform="translate(690 47)"><rect width="142" height="40" fill="#182331" stroke="#394958"/><path d="M0 0V40" stroke="#efc36b" stroke-width="5"/><path d="M18 12h16v12l-8 5-8-5Z" fill="#efc36b"/><path d="M46 20h49" stroke="#9eafc0" stroke-width="5"/><text x="114" y="27" font-size="20" fill="#fff">2</text></g>
+<g transform="translate(690 102)"><rect width="142" height="40" fill="#182331" stroke="#394958"/><path d="M0 0V40" stroke="#718397" stroke-width="5"/><path d="M18 12h16v12l-8 5-8-5Z" fill="#8093a7"/><path d="M46 20h49" stroke="#9eafc0" stroke-width="5"/><text x="114" y="27" font-size="20" fill="#fff">1</text></g>
+<g transform="translate(690 166)"><rect width="142" height="40" fill="#182331" stroke="#394958"/><path d="M0 0V40" stroke="#718397" stroke-width="5"/><path d="M18 12h16v12l-8 5-8-5Z" fill="#8093a7"/><path d="M46 20h49" stroke="#9eafc0" stroke-width="5"/><text x="114" y="27" font-size="20" fill="#fff">0</text></g>
+<g transform="translate(690 221)"><rect width="142" height="40" fill="#182331" stroke="#394958"/><path d="M0 0V40" stroke="#efc36b" stroke-width="5"/><path d="M18 12h16v12l-8 5-8-5Z" fill="#efc36b"/><path d="M46 20h49" stroke="#9eafc0" stroke-width="5"/><text x="114" y="27" font-size="20" fill="#fff">2</text></g>
+<path d="M920 99H1148V191L1130 209H920Z" fill="#101924" stroke="#efc36b" stroke-width="2"/>
+<path d="M920 99H1148V108H920Z" fill="#efc36b"/>
+<text x="1034" y="139" text-anchor="middle" letter-spacing="5" font-size="16" fill="#efc36b">FINAL</text>
+<text x="1034" y="188" text-anchor="middle" font-size="43" fill="#fff">2  –  1</text>
+<path d="M1064 281H1200V296H1064Z" fill="url(#stripes)"/>
+</g></svg>

@@ -1,6 +1,11 @@
 # Instalação local — Windows, LAN e VPN
 
-Este guia descreve o procedimento fornecido pelos desenvolvedores para a instalação independente do Kings Arena no Windows. Não é necessário utilizar a conta ou a instalação hospedada dos autores.
+[Visão geral](../README.md) · [Ensaio de uma MD3](galeria.md) · [Segurança](../SECURITY.md)
+
+Escolha **um** dos caminhos abaixo para preparar uma instalação independente. Use uma cópia separada de qualquer demonstração pública que tenha ativado `PUBLIC_DEMO_MODE`.
+
+- **Instalação automática** — confira os pré-requisitos da seção 1 e execute `.\Instalar-e-iniciar.ps1` na raiz do repositório pelo PowerShell. Informe o IPv4 da rede local ou da VPN. Depois que o servidor iniciar, siga para a seção 6.
+- **Instalação manual** — siga as seções 1 a 6 em ordem. Para voltar a uma instalação existente, consulte a seção 7.
 
 ## 1. Pré-requisitos
 
@@ -25,12 +30,11 @@ Abra o terminal em uma pasta de sua escolha:
 ```powershell
 git clone https://github.com/Iguxw/Kings-Arena.git
 cd Kings-Arena/kings-arena
-npm install
 npm ci
 npm run build
 ```
 
-Este é o fluxo indicado pelos desenvolvedores. Em um clone com lockfile válido, npm ci por si só normalmente é suficiente; npm install seguido de npm ci reinstala as dependências. Para reprodução exata da versão publicada, prefira o lockfile versionado e não envie alterações locais de dependências ao repositório. Caso qualquer comando falhe, não avance para a etapa seguinte.
+O comando `npm ci` usa as versões registradas no lockfile. Se alguma etapa falhar, resolva o erro antes de preparar o banco.
 
 ## 3. Prepare o banco local
 
