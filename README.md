@@ -71,7 +71,24 @@ npm test
 npm run demo
 ```
 
-Para instalar a aplicação web completa no Windows, siga o **[passo a passo de instalação, LAN e VPN](docs/instalacao.md)**, incluindo Node.js, Git, dependências, build, banco local, configuração do endereço de saída, inicialização e OBS Studio. Nas próximas utilizações, basta iniciar o servidor conforme o guia. O código dos módulos está disponível; credenciais, bancos de produção, configurações privadas de hospedagem e artefatos compilados não acompanham a versão atual.
+### Instalação automatizada no Windows
+
+Instale Node.js 24 ou superior e Git for Windows. Abra o PowerShell, clone o repositório e entre na pasta criada:
+
+```powershell
+git clone https://github.com/Iguxw/Kings-Arena.git
+cd Kings-Arena
+```
+
+Ainda nessa pasta, execute o script da raiz:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\Instalar-e-iniciar.ps1
+```
+
+O script instala as dependências, compila a aplicação, prepara as tabelas que faltam no banco local, configura a rede e pede o IPv4 que os participantes usarão. Informe o IP da VPN se eles estiverem conectados por VPN. Depois, o script inicia o servidor; mantenha essa janela aberta durante o campeonato. O painel do organizador fica em `http://localhost:5173`, e o endereço para capitães/OBS usa o IP informado.
+
+O script não instala Node.js nem Git. Se o script indicar que Node.js ou Git não foram encontrados, instale-os, feche e reabra o PowerShell e execute novamente. Para o procedimento manual, opções de OBS e solução de problemas, consulte o **[guia de instalação, LAN e VPN](docs/instalacao.md)**. Credenciais, banco local, links privados e artefatos compilados não acompanham o repositório.
 
 ## Interface e demonstrações
 
