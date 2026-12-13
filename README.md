@@ -1,33 +1,39 @@
 # Kings Lêndeas
 
-[![DOI 10.5281/zenodo.25134081](https://zenodo.org/badge/DOI/10.5281/zenodo.25134081.svg)](https://doi.org/10.5281/zenodo.25134081)
+**Plataforma de gestão de campeonatos comunitários de League of Legends e produção de transmissões no OBS Studio.**
 
-**Gestão de campeonatos amadores de League of Legends e transmissão no OBS Studio.**
+[![DOI da edição demonstrativa](https://zenodo.org/badge/DOI/10.5281/zenodo.25134081.svg)](https://doi.org/10.5281/zenodo.25134081)
+[![Testes](https://github.com/Iguxw/kings-lendeas-draft/actions/workflows/testes.yml/badge.svg)](https://github.com/Iguxw/kings-lendeas-draft/actions/workflows/testes.yml)
+[![Licença](https://img.shields.io/badge/licen%C3%A7a-PolyForm%20Noncommercial-blue)](LICENSE)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6)
+![Node.js](https://img.shields.io/badge/Node.js-24-339933)
 
-[Executar o núcleo](#executar-o-núcleo) · [Arquitetura](docs/arquitetura.md) · [Guia de reprodução](docs/reproducao.md) · [Citação](CITATION.cff) · [Licença](LICENSE)
+[English](README-en.md) · [Instalação](docs/instalacao.md) · [Arquitetura](docs/arquitetura.md) · [Reprodução científica](docs/reproducao.md) · [Citação](CITATION.cff)
 
-Nos intervalos entre partidas, precisávamos trocar imagens e atualizar placares à mão antes de a transmissão voltar. Na terceira edição do nosso torneio beneficente entre amigos, com seis equipes, usamos o Kings Lêndeas para conectar a organização das partidas às cenas da transmissão.
+## Visão geral
 
-## Como uma partida chega à transmissão
+O Kings Lêndeas conecta a organização de torneios, as decisões dos capitães e as cenas de transmissão. Surgiu da necessidade de reduzir intervenções manuais entre partidas de campeonatos comunitários. É um projeto independente, desenvolvido por Igor Santos Barros e Pedro Gustavo de Sousa Beckman.
+
+| Módulo | Recursos |
+| --- | --- |
+| [Kings Arena](kings-arena/README.md) | Campeonatos, equipes, fases, séries MD1/MD3/MD5, classificação e salas de draft Normal, Fearless e Ironman |
+| [Kings Overlay](kings-overlay/README.md) | Gateway de transmissão, placar, draft, chaveamento e cenas OBS |
+| [Conector local](kings-arena/connector/) | Integração com dados do observador do jogo |
+| [Núcleo demonstrativo](exemplos/arena-core/) | Exemplos executáveis e testes de regras sem dependências externas |
+| [Chaveamento](exemplos/chaveamento/) | Exemplo independente com equipes fictícias |
 
 ```mermaid
-flowchart TD
-    A["Organização agenda a série"] --> B["Capitães escolhem e banem campeões"]
-    B --> C["Organização confirma o resultado"]
-    C --> D{"Série encerrada?"}
-    D -->|Sim| E["Atualizar chaveamento"]
-    D -->|Não| F["Preparar próximo jogo"]
-    F --> B
-    B --> G["Cena de draft no OBS"]
-    C --> H["Placar no OBS"]
-    E --> I["Chaveamento no OBS"]
+flowchart LR
+  O[Organização] --> A[Kings Arena]
+  C[Capitães] --> A
+  A <--> D[(Banco D1)]
+  L[Observador LoL] --> N[Conector local] --> A
+  A --> G[Kings Overlay] --> OBS[OBS Studio]
 ```
 
-Em uma melhor de três com a regra Fearless, os dez campeões escolhidos no primeiro jogo ficam indisponíveis para os dois times no segundo. A demonstração abaixo reproduz essa passagem com equipes fictícias.
+## Comece em poucos minutos
 
-## Executar o núcleo
-
-Use Node.js 24 ou superior e npm. Depois de clonar o repositório, os exemplos rodam localmente sem credenciais ou instalação de dependências.
+Para experimentar o núcleo sem credenciais ou instalação de dependências, utilize Node.js 24:
 
 ```sh
 git clone https://github.com/Iguxw/kings-lendeas-draft.git
@@ -36,40 +42,22 @@ npm test
 npm run demo
 ```
 
-Na [versão de referência](docs/reproducao.md), os 61 testes passaram. Ao executar a demonstração, procure os dez bloqueios e o estado de sala `waiting`.
+Para instalar a aplicação web, siga o [guia de instalação](docs/instalacao.md). O código dos módulos está disponível; credenciais, bancos de produção, configurações privadas de hospedagem e artefatos compilados não acompanham a versão atual.
 
-## O que está disponível
+## Validação e pesquisa
 
-| Recurso | O que você pode explorar |
-| --- | --- |
-| [Núcleo da arena](exemplos/arena-core/README.md) | Classificação, desempates, séries MD1, MD3 e MD5, cronômetros e estatísticas |
-| [Testes automatizados](exemplos/arena-core/tests/) | Regras de draft, avanço de equipes e situações de regressão |
-| [Exemplo de chaveamento](exemplos/chaveamento/README.md) | Duas semifinais e uma final com quatro equipes fictícias |
-| [Arquitetura da plataforma](docs/arquitetura.md) | Relação entre painel, capitães, observador e cenas no OBS |
+A edição demonstrativa arquivada no Zenodo possui 61 testes do núcleo, além de cinco testes separados de chaveamento na base GitHub. Consulte o [guia de reprodução](docs/reproducao.md). Os resultados verificam regras funcionais em casos testados, não certificam segurança, latência, usabilidade ou funcionamento integral em produção. Consulte também o [plano de validação](docs/validacao.md).
 
-A aplicação completa utiliza TypeScript, React, Drizzle ORM e Cloudflare D1. Este repositório reúne o núcleo demonstrativo e a documentação. A interface administrativa, a API autenticada, o conector local do observador e os dados reais ficam fora da distribuição pública.
+O DOI abaixo identifica **a edição demonstrativa histórica**, não o código atual dos aplicativos. Uma nova edição científica deverá receber metadados e DOI próprios antes de ser citada como versão integral.
 
-## Autoria e citação
+## Autoria, licença e citação
 
-Igor Santos Barros e Pedro Beckman desenvolveram o projeto em conjunto. A [edição demonstrativa do Zenodo](https://doi.org/10.5281/zenodo.25134081) usa dados sintéticos em lugar dos catálogos de referência do GitHub. Para reproduzir essa edição, use o ZIP do Zenodo e siga o [guia de reprodução](docs/reproducao.md).
+**Igor Santos Barros** · [ORCID](https://orcid.org/0009-0000-9360-2323)  
+**Pedro Gustavo de Sousa Beckman** · [ORCID](https://orcid.org/0009-0008-8407-5531)
 
-**Citação sugerida** — Barros, I. S., & Beckman, P. G. de S. (2026). *Kings Lêndeas — Núcleo executável para gestão de competições amadoras de esportes eletrônicos* (git-ad349404c72f-demo.1) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25134081
+Barros, I. S., & Beckman, P. G. de S. (2026). *Kings Lêndeas — Núcleo executável para gestão de competições amadoras de esportes eletrônicos* (git-ad349404c72f-demo.1) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25134081
 
-Os metadados de citação estão em [CITATION.cff](CITATION.cff).
-
-## Licença
-
-© 2026 Igor Santos Barros e Pedro Gustavo de Sousa Beckman. [Autoria](AUTHORS.md) · [Histórico](CHANGELOG.md)
-
-Ao redistribuir o código desta versão, repasse a licença ou seu endereço e preserve as linhas de [NOTICE](NOTICE). Consulte as [orientações de uso e licenciamento comercial](COMMERCIAL_USE.md).
-
-Para propor mudanças, leia [Como contribuir](CONTRIBUTING.md). Para comunicar problemas em particular, veja [Segurança](SECURITY.md).
-
-O código original publicado neste repositório está disponível sob a [PolyForm Noncommercial License 1.0.0](LICENSE). A licença permite usar, modificar e distribuir o código para as finalidades previstas em seus termos. Para usos comerciais que ultrapassem essas permissões, solicite autorização prévia aos titulares.
-
-Consulte [Escopo da licença e materiais de terceiros](THIRD_PARTY.md) antes de redistribuir o projeto.
-
-## Aviso sobre materiais da Riot Games
+© 2026 Igor Santos Barros e Pedro Gustavo de Sousa Beckman. O código original publicado é licenciado sob [PolyForm Noncommercial 1.0.0](LICENSE). Preserve os avisos de [NOTICE](NOTICE). Usos comerciais fora das permissões da licença exigem autorização dos titulares. Consulte [materiais de terceiros](THIRD_PARTY.md), [contribuições](CONTRIBUTING.md), [segurança](SECURITY.md), [autoria](AUTHORS.md) e [histórico](CHANGELOG.md).
 
 > Kings Lêndeas was created under Riot Games' "Legal Jibber Jabber" policy using assets owned by Riot Games. Riot Games does not endorse or sponsor this project.
 

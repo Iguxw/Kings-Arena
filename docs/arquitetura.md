@@ -17,7 +17,7 @@ flowchart LR
   P --> OBS[OBS Studio - fontes de navegador]
 ```
 
-O diagrama é conceitual e descreve a aplicação completa, não apenas o recorte de código disponível no repositório. A implementação web utiliza TypeScript, React, Drizzle ORM e Cloudflare D1. Cada overlay possui configuração e finalidade próprias. O gateway separa as visualizações de transmissão do painel administrativo, com acesso restrito por links. A chave Riot permanece no servidor; a configuração da conexão do observador é temporária e não deve ser publicada.
+O diagrama é conceitual e descreve os componentes da aplicação, incluindo serviços que exigem configuração própria de hospedagem. A implementação web utiliza TypeScript, React, Drizzle ORM e Cloudflare D1. Cada overlay possui configuração e finalidade próprias. O gateway separa as visualizações de transmissão do painel administrativo, com acesso restrito por links. A chave Riot permanece no servidor; a configuração da conexão do observador é temporária e não deve ser publicada.
 
 ## Ciclo da competição
 

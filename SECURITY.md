@@ -1,6 +1,6 @@
 # Segurança do Kings Lêndeas
 
-Este repositório distribui o núcleo demonstrativo. Mantenha dados de jogadores, gravações, chaves, bancos, credenciais e fontes privadas fora dele, inclusive de issues, comentários e anexos.
+Este repositório público distribui código do Arena, Overlay e exemplos demonstrativos. Mantenha dados de jogadores, gravações, chaves, bancos, credenciais e fontes privadas fora dele, inclusive de issues, comentários e anexos.
 
 ## Comunicar um problema
 

@@ -2,7 +2,7 @@
 
 A PolyForm Noncommercial License 1.0.0 aplica-se ao código original do Kings Lêndeas publicado por seus autores, inclusive aos testes originais. O software reúne contribuições conjuntas de Igor Santos Barros e Pedro Gustavo de Sousa Beckman.
 
-A licença não abrange a aplicação privada, marcas, imagens, dados ou outros materiais de terceiros. A divulgação do código não concede direitos sobre esses elementos. Consulte os termos das fontes antes de redistribuir o material.
+A licença não abrange componentes não publicados, marcas, imagens, dados ou outros materiais de terceiros. A revisão dos materiais adicionais dos aplicativos é necessária antes de uma redistribuição integral. A divulgação do código não concede direitos sobre esses elementos. Consulte os termos das fontes antes de redistribuir o material.
 
 | Arquivo no núcleo arena-core | Origem identificada no código |
 |---|---|
