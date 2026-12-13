@@ -2,6 +2,10 @@
 
 Base previamente validada: 425fdf1f54dd4f7322c396b785bac7d057c5fed3, 355 testes automatizados aprovados. Essa evidência não se estende automaticamente a novos commits.
 
+## Confirmação dos desenvolvedores
+
+Em 13/12/2026, Igor confirmou na conversa de preparação do lançamento que as pendências poderiam ser encaminhadas. A confirmação é declaratória; não inclui logs individuais de rotação nem evidências detalhadas de cada caso OBS/VPN. A última execução automatizada na base 0e2ed34838c1196b6962fa408d8d0f709786dc51 foi aprovada: https://github.com/Iguxw/Kings-Arena/actions/runs/49061475508. Não se presume autorização de terceiros a partir dessa confirmação.
+
 ## Credencial anteriormente exposta
 
 O segredo INTEGRATION_ENCRYPTION_KEY protege a chave Riot e a raiz de assinatura OBS armazenadas nas tabelas integration_secrets e overlay_access. Não substitua o segredo às cegas. A chave mestra não deve ser colocada em Git, argumentos de terminal, capturas ou logs.
