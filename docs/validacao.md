@@ -20,3 +20,7 @@ Os testes do núcleo não substituem ensaio de ponta a ponta. Registre commit, v
 - Capturar imagens reais com times fictícios, sem convites, credenciais ou dados pessoais.
 - Confirmar autoria, licença e escopo de redistribuição.
 - Criar tag e release após os testes. Criar nova versão no Zenodo sem alterar a edição demonstrativa anterior.
+
+## Integração contínua
+
+O workflow inclui jobs separados para o núcleo público, segurança do Overlay e instalação/testes/build/auditoria de dependências de produção do Arena. A aprovação desses jobs não comprova funcionamento ponta a ponta nem ausência de vulnerabilidades. Consulte a aba Actions para os resultados efetivos.
