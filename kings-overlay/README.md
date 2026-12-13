@@ -1,4 +1,6 @@
 # Gateway de transmissão e salas
+Este Worker é o gateway independente usado na topologia de hospedagem separada. Ele **não é iniciado** pelo fluxo experimental v2 com Quick Tunnel: esse teste encaminha o tráfego ao app Kings Arena compilado localmente, que responde pelas próprias rotas `/api/broadcast` e `/api/room`. Para o teste de uma máquina, siga [TESTE-TUNEL-PUBLICO.md](../TESTE-TUNEL-PUBLICO.md); não é necessário publicar este gateway separadamente.
+
 Rotas públicas GET: /, /overlay, /placar, /draft, /chaveamento, /espera, /proxima-partida, /sala, /api/broadcast, /api/room e assets estáticos em /_next/static/.
 Somente /api/room admite POST, com link de convite e credencial aleatória do capitão verificados pelo domínio do painel. O painel privado define a aprovação por jogo, os resultados e a revogação dos convites. Nenhum acesso administrativo é encaminhado: /api/arena e /api/riot retornam 404 no gateway.
 Não encaminha cookies nem identidade do visitante. Segredos de conexão apenas em variáveis de servidor. Só o parâmetro etapa validado é encaminhado aos overlays. Fonte OBS: 1920x1080.
