@@ -1,0 +1,2 @@
+import{t as e}from"./request-context-B_jcBUvx.js";function t(e){return typeof e==`object`&&!!e&&!Array.isArray(e)}function n(){}function r(t,r){return(typeof r?.waitUntil==`function`?r:e())?.waitUntil?.(t.then(n,n)),t}var i=Symbol.for(`vinext.shareIsolatePromise`);globalThis[i]??=r;export{t as n,r as t};
+//# sourceMappingURL=isolate-shared-promise-C3wH22_T.js.map

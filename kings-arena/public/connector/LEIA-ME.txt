@@ -1,0 +1,23 @@
+KINGS LENDEAS - CONECTOR EM CODIGO-FONTE
+
+Neste computador: use os atalhos Iniciar Kings Live e Parar Kings Live preparados no projeto.
+O iniciador usa o Node.js assinado ja instalado e procura o arquivo Kings-conexao.json mais recente em Kings, Downloads ou na Area de Trabalho.
+Nao executa o .exe anterior e nao altera politicas, certificados ou protecoes do Windows.
+
+1. Abra Transmissao > Partida ao vivo no controlador.
+2. Confira a partida e o time no lado azul. Salve a selecao da partida.
+3. A analise usa os jogadores, campeoes e posicoes da partida observada, sem exigir cadastro e sem modo Treino.
+4. Os cadastros e resultados do campeonato nao sao alterados pelo conector.
+5. Clique em Gerar conexao deste jogo e depois em Baixar Kings-conexao.json. Guarde em Kings, Downloads ou na Area de Trabalho.
+6. Se o conector estiver aberto, pare e inicie de novo para ler o novo arquivo. O painel mostrara o recebimento dos dados.
+7. Copie o link privado de Partida ao vivo para uma fonte Navegador do OBS (1920 x 1080).
+
+Em outro computador com Node.js oficial permitido pela politica local, execute:
+node Kings-Conector.mjs --auto
+Para parar: node Kings-Conector.mjs --stop
+
+A conexao dura oito horas. Gere outra para o proximo jogo ou para trocar os lados. Gerar outra conexao revoga a anterior.
+Nao compartilhe Kings-conexao.json. Use Desvincular conector para revogar o acesso.
+Se uma politica bloquear este ambiente, solicite a liberacao ao responsavel pelo computador. Nao desative protecoes.
+
+O conector usa somente HTTPS com certificado validado, le a API local oficial do LoL e envia os dados ao seu site. Nao instala servicos, nao abre portas e nao acessa senhas, chat, memoria do jogo ou chave Riot.

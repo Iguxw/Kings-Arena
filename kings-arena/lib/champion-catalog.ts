@@ -1,0 +1,9 @@
+import {canonicalChampionId} from './champion-identity.ts';
+export {canonicalChampionId} from './champion-identity.ts';
+import {championSnapshotCatalog} from './champion-snapshot.ts';
+import type {Lane} from './champion-roles';
+export type ChampionEntry={id:string;name:string;enabled:boolean;roles?:Lane[]};
+export function normalizedChampionCatalog(custom:Record<string,ChampionEntry>={}){const rows:Record<string,ChampionEntry>={};for(const [key,c] of Object.entries(custom)){const id=canonicalChampionId(key),previous=rows[id],preferred=key===id||!previous?c:previous;rows[id]={...preferred,id,enabled:previous?.enabled!==false&&c.enabled!==false,...(previous?.roles||c.roles?{roles:[...new Set([...(previous?.roles||[]),...(c.roles||[])])]}:{})}}return rows}
+export function championDisplayName(custom:Record<string,{name:string}>|undefined,id:string,fallback?:string){if(id==='__BAN_PERDIDO__')return 'Ban perdido';const canonical=canonicalChampionId(id),entries=Object.entries(custom||{}),override=entries.find(([key])=>key===canonical)?.[1]||entries.find(([key])=>canonicalChampionId(key)===canonical)?.[1];return override?.name||fallback||championSnapshotCatalog.find(c=>c.id===canonical)?.name||id}
+export function mergeChampionCatalog(official:readonly {id:string;name:string}[],custom:Record<string,ChampionEntry>={}){const map=new Map<string,ChampionEntry>();for(const c of official){const id=canonicalChampionId(c.id);map.set(id,{id,name:c.name,enabled:true})}for(const c of Object.values(normalizedChampionCatalog(custom)))map.set(c.id,c);return [...map.values()]}
+export function publicChampionCatalog(custom:Record<string,ChampionEntry>={}){return Object.fromEntries(Object.values(normalizedChampionCatalog(custom)).map(({id,name,enabled,roles})=>[id,{id,name,enabled,...(roles?{roles:[...roles]}:{})}]))}

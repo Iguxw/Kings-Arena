@@ -1,0 +1,33 @@
+{
+  "appBrowserRuntime": "_next/static/chunks/CVdvsUOk.js",
+  "appBrowserEntry": "_next/static/chunks/CVdvsUOk.js",
+  "appRouteManifest": "_next/static/chunks/BdCKr3qt.js",
+  "appClientReferenceChunks": {
+    "references": {
+      "15c18cfaeeff": 0,
+      "f5fcf5527d2d": 1,
+      "2397c8a38f8b": 2
+    },
+    "modules": [
+      {
+        "file": "_next/static/chunks/BGizeGtl.js",
+        "imports": [],
+        "css": []
+      },
+      {
+        "file": "_next/static/chunks/B_czZ9-J.js",
+        "imports": [
+          "_next/static/chunks/C9VnN9o1.js"
+        ],
+        "css": []
+      },
+      {
+        "file": "_next/static/chunks/C3pit7by.js",
+        "imports": [
+          "_next/static/chunks/C9VnN9o1.js"
+        ],
+        "css": []
+      }
+    ]
+  }
+}

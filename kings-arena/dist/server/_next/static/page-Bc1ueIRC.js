@@ -1,0 +1,2 @@
+import{t as e}from"./arena-app-lk1C3mkq.js";import{t}from"./framework~index~layout~page~page~page~page-CGZGkjDm.js";var n=t();function r(){return(0,n.jsx)(e,{overlay:!0})}export{r as default};
+//# sourceMappingURL=page-Bc1ueIRC.js.map

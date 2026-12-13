@@ -1,0 +1,2 @@
+import{t as e}from"./server-BVCv5kDY.js";var t=e(()=>{throw Error(`Unexpectedly client reference export 'default' is called on server`)},`2397c8a38f8b`,`default`);export{t};
+//# sourceMappingURL=arena-app-lk1C3mkq.js.map

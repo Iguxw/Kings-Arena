@@ -1,0 +1,2 @@
+import{i as e}from"./navigation-errors-CwsGEPjB.js";import{t}from"./arena-app-lk1C3mkq.js";import{l as n}from"./draft-preview-BelOvoK6.js";import"./navigation.react-server-VKx9gq_K.js";import{t as r}from"./framework~index~layout~page~page~page~page-CGZGkjDm.js";var i=r();async function a({params:r,searchParams:a}){let{scene:o}=await r,{stage:s}=await a;return n.includes(o)||e(),(0,i.jsx)(t,{overlay:!0,fixedScene:o,fixedStage:s})}export{a as default};
+//# sourceMappingURL=page-6aJkmaXc.js.map

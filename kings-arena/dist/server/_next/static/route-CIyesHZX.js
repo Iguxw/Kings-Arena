@@ -1,0 +1,2 @@
+import{n as e}from"./patch-service-CFF_ks1j.js";import{env as t}from"cloudflare:workers";async function n(n){if(!n.headers.get(`oai-authenticated-user-id`))return Response.json({error:`Faça login.`},{status:401});if(n.headers.get(`origin`)!==new URL(n.url).origin)return Response.json({error:`Origem inválida.`},{status:403});try{return Response.json({catalog:await e(t.DB,!0)},{headers:{"Cache-Control":`no-store`}})}catch{return Response.json({error:`Não foi possível verificar as notas agora.`},{status:503})}}export{n as POST};
+//# sourceMappingURL=route-CIyesHZX.js.map

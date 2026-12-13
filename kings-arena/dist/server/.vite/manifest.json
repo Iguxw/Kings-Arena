@@ -1,0 +1,937 @@
+{
+  "_app-elements-B9ZW6W35.js": {
+    "file": "_next/static/app-elements-B9ZW6W35.js",
+    "name": "app-elements",
+    "imports": [
+      "_rolldown-runtime-XKyaHtl9.js",
+      "_isolate-shared-promise-C3wH22_T.js",
+      "_app-mounted-slots-header-DD72oLbM.js",
+      "_fetch-cache-DN_t19pL.js",
+      "_framework~index~layout~page~page~page~page~app-rsc-response-stage~app-route-handler-dispatc~nb7gtc7q-CcOTYhCj.js"
+    ]
+  },
+  "_app-mounted-slots-header-DD72oLbM.js": {
+    "file": "_next/static/app-mounted-slots-header-DD72oLbM.js",
+    "name": "app-mounted-slots-header",
+    "imports": [
+      "_fetch-cache-DN_t19pL.js",
+      "_headers-BLqes2sq.js",
+      "_request-context-B_jcBUvx.js"
+    ]
+  },
+  "_app-page-cache-finalizer-CI97gIve.js": {
+    "file": "_next/static/app-page-cache-finalizer-CI97gIve.js",
+    "name": "app-page-cache-finalizer",
+    "imports": [
+      "_request-context-B_jcBUvx.js",
+      "_headers-BLqes2sq.js",
+      "_cdn-cache-Hlg9eZBy.js",
+      "_middleware-response-headers-lBUJxFd2.js",
+      "_isr-cache-CoxNyucd.js",
+      "_cache-handler-BHsu_rDI.js",
+      "_cache-headers-BrfpHM47.js",
+      "_text-stream-Bc46h5vn.js",
+      "_app-mounted-slots-header-DD72oLbM.js",
+      "_fetch-cache-DN_t19pL.js",
+      "_app-page-execution-BnSM7CPO.js"
+    ],
+    "dynamicImports": [
+      "node_modules/vinext/dist/server/client-trace-metadata.js"
+    ]
+  },
+  "_app-page-execution-BnSM7CPO.js": {
+    "file": "_next/static/app-page-execution-BnSM7CPO.js",
+    "name": "app-page-execution",
+    "imports": [
+      "_rolldown-runtime-XKyaHtl9.js",
+      "_headers-BLqes2sq.js",
+      "_base-path-DhuerTYQ.js",
+      "_middleware-response-headers-lBUJxFd2.js",
+      "_cache-headers-BrfpHM47.js",
+      "_app-mounted-slots-header-DD72oLbM.js",
+      "_framework~index~layout~page~page~page~page~app-rsc-response-stage~app-route-handler-dispatc~nb7gtc7q-CcOTYhCj.js",
+      "_navigation-errors-CwsGEPjB.js",
+      "_cache-handler-BHsu_rDI.js"
+    ]
+  },
+  "_app-page-tracing-kwbzUE15.js": {
+    "file": "_next/static/app-page-tracing-kwbzUE15.js",
+    "name": "app-page-tracing",
+    "imports": [
+      "_app-mounted-slots-header-DD72oLbM.js",
+      "_fetch-cache-DN_t19pL.js",
+      "_app-page-execution-BnSM7CPO.js"
+    ]
+  },
+  "_app-prerender-static-params-BLrMBbxo.js": {
+    "file": "_next/static/app-prerender-static-params-BLrMBbxo.js",
+    "name": "app-prerender-static-params",
+    "imports": [
+      "_isolate-shared-promise-C3wH22_T.js",
+      "_root-params-DHO9wYHU.js"
+    ]
+  },
+  "_arena-app-lk1C3mkq.js": {
+    "file": "_next/static/arena-app-lk1C3mkq.js",
+    "name": "arena-app",
+    "imports": [
+      "_server-BVCv5kDY.js"
+    ]
+  },
+  "_asset-prefix-DG5zdfn4.js": {
+    "file": "_next/static/asset-prefix-DG5zdfn4.js",
+    "name": "asset-prefix"
+  },
+  "_base-path-DhuerTYQ.js": {
+    "file": "_next/static/base-path-DhuerTYQ.js",
+    "name": "base-path"
+  },
+  "_cache-handler-BHsu_rDI.js": {
+    "file": "_next/static/cache-handler-BHsu_rDI.js",
+    "name": "cache-handler",
+    "imports": [
+      "_rolldown-runtime-XKyaHtl9.js",
+      "_isolate-shared-promise-C3wH22_T.js"
+    ]
+  },
+  "_cache-headers-BrfpHM47.js": {
+    "file": "_next/static/cache-headers-BrfpHM47.js",
+    "name": "cache-headers",
+    "imports": [
+      "_headers-BLqes2sq.js"
+    ]
+  },
+  "_cacheability-limits-BTpP4ZoO.js": {
+    "file": "_next/static/cacheability-limits-BTpP4ZoO.js",
+    "name": "cacheability-limits"
+  },
+  "_catalog-BZCDWcuk.js": {
+    "file": "_next/static/catalog-BZCDWcuk.js",
+    "name": "catalog",
+    "imports": [
+      "_champion-roles-DtablFAp.js",
+      "_champion-identity-DpKX4FeY.js"
+    ]
+  },
+  "_cdn-cache-Hlg9eZBy.js": {
+    "file": "_next/static/cdn-cache-Hlg9eZBy.js",
+    "name": "cdn-cache",
+    "dynamicImports": [
+      "_cache-handler-BHsu_rDI.js"
+    ]
+  },
+  "_champion-identity-DpKX4FeY.js": {
+    "file": "_next/static/champion-identity-DpKX4FeY.js",
+    "name": "champion-identity"
+  },
+  "_champion-roles-DtablFAp.js": {
+    "file": "_next/static/champion-roles-DtablFAp.js",
+    "name": "champion-roles",
+    "imports": [
+      "_champion-identity-DpKX4FeY.js"
+    ]
+  },
+  "_client-build-files-_hGAE8QR.js": {
+    "file": "_next/static/client-build-files-_hGAE8QR.js",
+    "name": "client-build-files",
+    "imports": [
+      "_http-error-responses-B2gV-Vqb.js",
+      "_request-pipeline-CuGCrKT-.js",
+      "_cache-headers-BrfpHM47.js"
+    ]
+  },
+  "_composition-aggregates-89BJAiuw.js": {
+    "file": "_next/static/composition-aggregates-89BJAiuw.js",
+    "name": "composition-aggregates",
+    "imports": [
+      "_champion-identity-DpKX4FeY.js",
+      "_composition-traits-BJjDkFSI.js",
+      "_champion-roles-DtablFAp.js"
+    ]
+  },
+  "_composition-data-B79Y4h-q.js": {
+    "file": "_next/static/composition-data-B79Y4h-q.js",
+    "name": "composition-data",
+    "imports": [
+      "_riot-E7JaiFGC.js",
+      "_composition-traits-BJjDkFSI.js"
+    ]
+  },
+  "_composition-traits-BJjDkFSI.js": {
+    "file": "_next/static/composition-traits-BJjDkFSI.js",
+    "name": "composition-traits",
+    "imports": [
+      "_champion-identity-DpKX4FeY.js",
+      "_draft-preview-BelOvoK6.js",
+      "_champion-roles-DtablFAp.js",
+      "_player-mastery-BoNIrZsB.js"
+    ]
+  },
+  "_draft-automation-2OsAzWhq.js": {
+    "file": "_next/static/draft-automation-2OsAzWhq.js",
+    "name": "draft-automation",
+    "imports": [
+      "_draft-preview-BelOvoK6.js",
+      "_champion-identity-DpKX4FeY.js",
+      "_champion-roles-DtablFAp.js"
+    ]
+  },
+  "_draft-preview-BelOvoK6.js": {
+    "file": "_next/static/draft-preview-BelOvoK6.js",
+    "name": "draft-preview",
+    "imports": [
+      "_champion-identity-DpKX4FeY.js",
+      "_champion-roles-DtablFAp.js",
+      "_patch-import-CrWHqGg_.js"
+    ]
+  },
+  "_draft-preview-store-Beis2N5t.js": {
+    "file": "_next/static/draft-preview-store-Beis2N5t.js",
+    "name": "draft-preview-store",
+    "imports": [
+      "_champion-identity-DpKX4FeY.js",
+      "_draft-preview-BelOvoK6.js"
+    ]
+  },
+  "_fetch-cache-DN_t19pL.js": {
+    "file": "_next/static/fetch-cache-DN_t19pL.js",
+    "name": "fetch-cache",
+    "imports": [
+      "_rolldown-runtime-XKyaHtl9.js",
+      "_request-context-B_jcBUvx.js",
+      "_cache-handler-BHsu_rDI.js",
+      "_headers-BLqes2sq.js",
+      "_cdn-cache-Hlg9eZBy.js"
+    ]
+  },
+  "_framework~index-BtTsOeOD.js": {
+    "file": "_next/static/framework~index-BtTsOeOD.js",
+    "name": "framework~index",
+    "imports": [
+      "_rolldown-runtime-XKyaHtl9.js",
+      "_framework~index~page~page~page~page~app-route-handler-dispatch-CZn8Mvte.js"
+    ]
+  },
+  "_framework~index~layout~page~page~page~page-CGZGkjDm.js": {
+    "file": "_next/static/framework~index~layout~page~page~page~page-CGZGkjDm.js",
+    "name": "framework~index~layout~page~page~page~page",
+    "imports": [
+      "_rolldown-runtime-XKyaHtl9.js",
+      "_framework~index~layout~page~page~page~page~app-rsc-response-stage~app-route-handler-dispatc~nb7gtc7q-CcOTYhCj.js"
+    ]
+  },
+  "_framework~index~layout~page~page~page~page~app-rsc-response-stage~app-route-handler-dispatc~nb7gtc7q-CcOTYhCj.js": {
+    "file": "_next/static/framework~index~layout~page~page~page~page~app-rsc-response-stage~app-route-handler-dispatc~nb7gtc7q-CcOTYhCj.js",
+    "name": "framework~index~layout~page~page~page~page~app-rsc-response-stage~app-route-handler-dispatc~nb7gtc7q",
+    "imports": [
+      "_rolldown-runtime-XKyaHtl9.js"
+    ]
+  },
+  "_framework~index~page~page~page~page~app-route-handler-dispatch-CZn8Mvte.js": {
+    "file": "_next/static/framework~index~page~page~page~page~app-route-handler-dispatch-CZn8Mvte.js",
+    "name": "framework~index~page~page~page~page~app-route-handler-dispatch",
+    "imports": [
+      "_rolldown-runtime-XKyaHtl9.js",
+      "_framework~index~layout~page~page~page~page~app-rsc-response-stage~app-route-handler-dispatc~nb7gtc7q-CcOTYhCj.js"
+    ]
+  },
+  "_headers-BLqes2sq.js": {
+    "file": "_next/static/headers-BLqes2sq.js",
+    "name": "headers"
+  },
+  "_http-error-responses-B2gV-Vqb.js": {
+    "file": "_next/static/http-error-responses-B2gV-Vqb.js",
+    "name": "http-error-responses"
+  },
+  "_implicit-tags-DB-SMzNx.js": {
+    "file": "_next/static/implicit-tags-DB-SMzNx.js",
+    "name": "implicit-tags",
+    "imports": [
+      "_fetch-cache-DN_t19pL.js"
+    ]
+  },
+  "_isolate-shared-promise-C3wH22_T.js": {
+    "file": "_next/static/isolate-shared-promise-C3wH22_T.js",
+    "name": "isolate-shared-promise",
+    "imports": [
+      "_request-context-B_jcBUvx.js"
+    ]
+  },
+  "_isr-cache-CoxNyucd.js": {
+    "file": "_next/static/isr-cache-CoxNyucd.js",
+    "name": "isr-cache",
+    "imports": [
+      "_request-context-B_jcBUvx.js",
+      "_app-mounted-slots-header-DD72oLbM.js",
+      "_work-unit-async-storage-DsFBU1KG.js",
+      "_fetch-cache-DN_t19pL.js",
+      "_cdn-cache-Hlg9eZBy.js",
+      "_isolate-shared-promise-C3wH22_T.js"
+    ]
+  },
+  "_isr-decision-Ct8bT-bs.js": {
+    "file": "_next/static/isr-decision-Ct8bT-bs.js",
+    "name": "isr-decision",
+    "imports": [
+      "_middleware-response-headers-lBUJxFd2.js"
+    ]
+  },
+  "_live-store-BUB0XI0v.js": {
+    "file": "_next/static/live-store-BUB0XI0v.js",
+    "name": "live-store",
+    "imports": [
+      "_champion-identity-DpKX4FeY.js",
+      "_request-security-C5IrGpnA.js"
+    ]
+  },
+  "_middleware-response-headers-lBUJxFd2.js": {
+    "file": "_next/static/middleware-response-headers-lBUJxFd2.js",
+    "name": "middleware-response-headers",
+    "imports": [
+      "_headers-BLqes2sq.js",
+      "_request-context-B_jcBUvx.js",
+      "_cdn-cache-Hlg9eZBy.js"
+    ]
+  },
+  "_navigation-context-state-CguXwp-c.js": {
+    "file": "_next/static/navigation-context-state-CguXwp-c.js",
+    "name": "navigation-context-state",
+    "imports": [
+      "_rolldown-runtime-XKyaHtl9.js",
+      "_framework~index~layout~page~page~page~page~app-rsc-response-stage~app-route-handler-dispatc~nb7gtc7q-CcOTYhCj.js"
+    ]
+  },
+  "_navigation-errors-CwsGEPjB.js": {
+    "file": "_next/static/navigation-errors-CwsGEPjB.js",
+    "name": "navigation-errors"
+  },
+  "_navigation.react-server-VKx9gq_K.js": {
+    "file": "_next/static/navigation.react-server-VKx9gq_K.js",
+    "name": "navigation.react-server",
+    "imports": [
+      "_navigation-context-state-CguXwp-c.js"
+    ]
+  },
+  "_operations-BPD6Cvg_.js": {
+    "file": "_next/static/operations-BPD6Cvg_.js",
+    "name": "operations"
+  },
+  "_overlay-access-DyDAlUmQ.js": {
+    "file": "_next/static/overlay-access-DyDAlUmQ.js",
+    "name": "overlay-access",
+    "imports": [
+      "_riot-E7JaiFGC.js",
+      "_draft-preview-BelOvoK6.js"
+    ]
+  },
+  "_patch-import-CrWHqGg_.js": {
+    "file": "_next/static/patch-import-CrWHqGg_.js",
+    "name": "patch-import"
+  },
+  "_patch-service-CFF_ks1j.js": {
+    "file": "_next/static/patch-service-CFF_ks1j.js",
+    "name": "patch-service",
+    "imports": [
+      "_patch-import-CrWHqGg_.js"
+    ]
+  },
+  "_player-mastery-BoNIrZsB.js": {
+    "file": "_next/static/player-mastery-BoNIrZsB.js",
+    "name": "player-mastery",
+    "imports": [
+      "_riot-E7JaiFGC.js"
+    ]
+  },
+  "_prerender-work-unit-setup-DypHrfok.js": {
+    "file": "_next/static/prerender-work-unit-setup-DypHrfok.js",
+    "name": "prerender-work-unit-setup",
+    "imports": [
+      "_fetch-cache-DN_t19pL.js",
+      "_headers-BLqes2sq.js",
+      "_http-error-responses-B2gV-Vqb.js",
+      "_request-pipeline-CuGCrKT-.js",
+      "_base-path-DhuerTYQ.js",
+      "_asset-prefix-DG5zdfn4.js",
+      "_request-context-B_jcBUvx.js",
+      "_middleware-response-headers-lBUJxFd2.js",
+      "_app-mounted-slots-header-DD72oLbM.js",
+      "_isolate-shared-promise-C3wH22_T.js",
+      "_root-params-DHO9wYHU.js",
+      "_response-stage-policy-Dta2NQ_q.js",
+      "_work-unit-async-storage-DsFBU1KG.js"
+    ]
+  },
+  "_rate-limit-DaxCNn3E.js": {
+    "file": "_next/static/rate-limit-DaxCNn3E.js",
+    "name": "rate-limit"
+  },
+  "_request-context-B_jcBUvx.js": {
+    "file": "_next/static/request-context-B_jcBUvx.js",
+    "name": "request-context"
+  },
+  "_request-pipeline-CuGCrKT-.js": {
+    "file": "_next/static/request-pipeline-CuGCrKT-.js",
+    "name": "request-pipeline",
+    "imports": [
+      "_headers-BLqes2sq.js",
+      "_base-path-DhuerTYQ.js",
+      "_http-error-responses-B2gV-Vqb.js"
+    ]
+  },
+  "_request-security-C5IrGpnA.js": {
+    "file": "_next/static/request-security-C5IrGpnA.js",
+    "name": "request-security"
+  },
+  "_response-stage-policy-Dta2NQ_q.js": {
+    "file": "_next/static/response-stage-policy-Dta2NQ_q.js",
+    "name": "response-stage-policy",
+    "imports": [
+      "_headers-BLqes2sq.js",
+      "_request-context-B_jcBUvx.js",
+      "_middleware-response-headers-lBUJxFd2.js"
+    ]
+  },
+  "_revalidation-request-Phe6gsQ2.js": {
+    "file": "_next/static/revalidation-request-Phe6gsQ2.js",
+    "name": "revalidation-request"
+  },
+  "_riot-E7JaiFGC.js": {
+    "file": "_next/static/riot-E7JaiFGC.js",
+    "name": "riot"
+  },
+  "_riot-key-CC3dsz9W.js": {
+    "file": "_next/static/riot-key-CC3dsz9W.js",
+    "name": "riot-key",
+    "imports": [
+      "_riot-E7JaiFGC.js"
+    ]
+  },
+  "_rolldown-runtime-XKyaHtl9.js": {
+    "file": "_next/static/rolldown-runtime-XKyaHtl9.js",
+    "name": "rolldown-runtime"
+  },
+  "_root-params-DHO9wYHU.js": {
+    "file": "_next/static/root-params-DHO9wYHU.js",
+    "name": "root-params",
+    "imports": [
+      "_request-context-B_jcBUvx.js"
+    ]
+  },
+  "_rsc-completion-metadata-D4ZK1s2y.js": {
+    "file": "_next/static/rsc-completion-metadata-D4ZK1s2y.js",
+    "name": "rsc-completion-metadata",
+    "imports": [
+      "_fetch-cache-DN_t19pL.js",
+      "_headers-BLqes2sq.js",
+      "_request-context-B_jcBUvx.js",
+      "_app-mounted-slots-header-DD72oLbM.js",
+      "_app-elements-B9ZW6W35.js"
+    ]
+  },
+  "_server-BVCv5kDY.js": {
+    "file": "_next/static/server-BVCv5kDY.js",
+    "name": "server",
+    "imports": [
+      "_rolldown-runtime-XKyaHtl9.js",
+      "_framework~index~page~page~page~page~app-route-handler-dispatch-CZn8Mvte.js"
+    ]
+  },
+  "_text-stream-Bc46h5vn.js": {
+    "file": "_next/static/text-stream-Bc46h5vn.js",
+    "name": "text-stream",
+    "imports": [
+      "_fetch-cache-DN_t19pL.js",
+      "_headers-BLqes2sq.js",
+      "_request-context-B_jcBUvx.js",
+      "_middleware-response-headers-lBUJxFd2.js",
+      "_app-mounted-slots-header-DD72oLbM.js",
+      "_app-page-execution-BnSM7CPO.js",
+      "_app-elements-B9ZW6W35.js"
+    ]
+  },
+  "_work-unit-async-storage-DsFBU1KG.js": {
+    "file": "_next/static/work-unit-async-storage-DsFBU1KG.js",
+    "name": "work-unit-async-storage",
+    "imports": [
+      "_request-context-B_jcBUvx.js"
+    ]
+  },
+  "_worker-prerender-discovery-KsBVcnRe.js": {
+    "file": "_next/static/worker-prerender-discovery-KsBVcnRe.js",
+    "name": "worker-prerender-discovery",
+    "imports": [
+      "_headers-BLqes2sq.js"
+    ]
+  },
+  "app/api/arena/route.ts": {
+    "file": "_next/static/route-DoqvOuem.js",
+    "name": "route",
+    "src": "app/api/arena/route.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_draft-preview-store-Beis2N5t.js",
+      "_composition-aggregates-89BJAiuw.js",
+      "_composition-traits-BJjDkFSI.js",
+      "_composition-data-B79Y4h-q.js",
+      "_draft-preview-BelOvoK6.js",
+      "_draft-automation-2OsAzWhq.js",
+      "_request-security-C5IrGpnA.js",
+      "_rate-limit-DaxCNn3E.js",
+      "_operations-BPD6Cvg_.js",
+      "_overlay-access-DyDAlUmQ.js",
+      "_patch-service-CFF_ks1j.js",
+      "_catalog-BZCDWcuk.js"
+    ]
+  },
+  "app/api/broadcast/route.ts": {
+    "file": "_next/static/route-DKtEYdt7.js",
+    "name": "route",
+    "src": "app/api/broadcast/route.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_draft-preview-store-Beis2N5t.js",
+      "_live-store-BUB0XI0v.js",
+      "_composition-data-B79Y4h-q.js",
+      "_composition-aggregates-89BJAiuw.js",
+      "_composition-traits-BJjDkFSI.js",
+      "_riot-key-CC3dsz9W.js",
+      "_draft-preview-BelOvoK6.js",
+      "_draft-automation-2OsAzWhq.js",
+      "_champion-roles-DtablFAp.js",
+      "_overlay-access-DyDAlUmQ.js",
+      "_champion-identity-DpKX4FeY.js",
+      "_patch-service-CFF_ks1j.js"
+    ]
+  },
+  "app/api/champion-roles/route.ts": {
+    "file": "_next/static/route-DU-gsFqI.js",
+    "name": "route",
+    "src": "app/api/champion-roles/route.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_champion-identity-DpKX4FeY.js",
+      "_champion-roles-DtablFAp.js"
+    ]
+  },
+  "app/api/draft-preview/route.ts": {
+    "file": "_next/static/route-BhuIa1AG.js",
+    "name": "route",
+    "src": "app/api/draft-preview/route.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_draft-preview-store-Beis2N5t.js",
+      "_draft-preview-BelOvoK6.js",
+      "_catalog-BZCDWcuk.js",
+      "_rate-limit-DaxCNn3E.js",
+      "_request-security-C5IrGpnA.js"
+    ]
+  },
+  "app/api/live-ingest/route.ts": {
+    "file": "_next/static/route-CITmGKr-.js",
+    "name": "route",
+    "src": "app/api/live-ingest/route.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_live-store-BUB0XI0v.js",
+      "_request-security-C5IrGpnA.js",
+      "_rate-limit-DaxCNn3E.js"
+    ]
+  },
+  "app/api/live/route.ts": {
+    "file": "_next/static/route-B9RxU6lZ.js",
+    "name": "route",
+    "src": "app/api/live/route.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_draft-preview-BelOvoK6.js",
+      "_live-store-BUB0XI0v.js",
+      "_request-security-C5IrGpnA.js",
+      "_rate-limit-DaxCNn3E.js"
+    ]
+  },
+  "app/api/operations/route.ts": {
+    "file": "_next/static/route-C-uMqyDr.js",
+    "name": "route",
+    "src": "app/api/operations/route.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rate-limit-DaxCNn3E.js",
+      "_request-security-C5IrGpnA.js",
+      "_draft-preview-BelOvoK6.js",
+      "_operations-BPD6Cvg_.js"
+    ]
+  },
+  "app/api/overlay-access/route.ts": {
+    "file": "_next/static/route-6pKwFvym.js",
+    "name": "route",
+    "src": "app/api/overlay-access/route.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rate-limit-DaxCNn3E.js",
+      "_request-security-C5IrGpnA.js",
+      "_overlay-access-DyDAlUmQ.js",
+      "_operations-BPD6Cvg_.js",
+      "_draft-preview-BelOvoK6.js"
+    ]
+  },
+  "app/api/patches/route.ts": {
+    "file": "_next/static/route-CIyesHZX.js",
+    "name": "route",
+    "src": "app/api/patches/route.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_patch-service-CFF_ks1j.js"
+    ]
+  },
+  "app/api/riot/aggregates/route.ts": {
+    "file": "_next/static/route-BivM5Bx-.js",
+    "name": "route",
+    "src": "app/api/riot/aggregates/route.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_composition-aggregates-89BJAiuw.js",
+      "_composition-traits-BJjDkFSI.js",
+      "_draft-preview-BelOvoK6.js",
+      "_request-security-C5IrGpnA.js",
+      "_rate-limit-DaxCNn3E.js"
+    ]
+  },
+  "app/api/riot/composition/route.ts": {
+    "file": "_next/static/route-BlXq--Dw.js",
+    "name": "route",
+    "src": "app/api/riot/composition/route.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_composition-data-B79Y4h-q.js",
+      "_composition-traits-BJjDkFSI.js",
+      "_riot-key-CC3dsz9W.js",
+      "_request-security-C5IrGpnA.js",
+      "_rate-limit-DaxCNn3E.js"
+    ]
+  },
+  "app/api/riot/config/route.ts": {
+    "file": "_next/static/route-BSDxv5k0.js",
+    "name": "route",
+    "src": "app/api/riot/config/route.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_request-security-C5IrGpnA.js",
+      "_rate-limit-DaxCNn3E.js",
+      "_riot-E7JaiFGC.js",
+      "_riot-key-CC3dsz9W.js"
+    ]
+  },
+  "app/api/riot/route.ts": {
+    "file": "_next/static/route-Bh_QDJ3Q.js",
+    "name": "route",
+    "src": "app/api/riot/route.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_request-security-C5IrGpnA.js",
+      "_rate-limit-DaxCNn3E.js",
+      "_riot-key-CC3dsz9W.js",
+      "_riot-E7JaiFGC.js",
+      "_player-mastery-BoNIrZsB.js"
+    ]
+  },
+  "app/api/room/route.ts": {
+    "file": "_next/static/route-DFSe3voi.js",
+    "name": "route",
+    "src": "app/api/room/route.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_draft-preview-store-Beis2N5t.js",
+      "_draft-automation-2OsAzWhq.js",
+      "_request-security-C5IrGpnA.js",
+      "_operations-BPD6Cvg_.js",
+      "_rate-limit-DaxCNn3E.js",
+      "_draft-preview-BelOvoK6.js",
+      "_champion-identity-DpKX4FeY.js",
+      "_catalog-BZCDWcuk.js"
+    ]
+  },
+  "app/api/transmission-status/route.ts": {
+    "file": "_next/static/route-C83jXh3P.js",
+    "name": "route",
+    "src": "app/api/transmission-status/route.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_draft-preview-BelOvoK6.js",
+      "_draft-automation-2OsAzWhq.js",
+      "_composition-traits-BJjDkFSI.js",
+      "_composition-data-B79Y4h-q.js",
+      "_composition-aggregates-89BJAiuw.js",
+      "_live-store-BUB0XI0v.js"
+    ]
+  },
+  "app/overlay/[scene]/page.tsx": {
+    "file": "_next/static/page-6aJkmaXc.js",
+    "name": "page",
+    "src": "app/overlay/[scene]/page.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_navigation-errors-CwsGEPjB.js",
+      "_arena-app-lk1C3mkq.js",
+      "_draft-preview-BelOvoK6.js",
+      "_navigation.react-server-VKx9gq_K.js",
+      "_framework~index~layout~page~page~page~page-CGZGkjDm.js"
+    ]
+  },
+  "app/overlay/page.tsx": {
+    "file": "_next/static/page-Bc1ueIRC.js",
+    "name": "page",
+    "src": "app/overlay/page.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_arena-app-lk1C3mkq.js",
+      "_framework~index~layout~page~page~page~page-CGZGkjDm.js"
+    ]
+  },
+  "app/page.tsx": {
+    "file": "_next/static/page-B2PexDGC.js",
+    "name": "page",
+    "src": "app/page.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_arena-app-lk1C3mkq.js",
+      "_framework~index~layout~page~page~page~page-CGZGkjDm.js"
+    ]
+  },
+  "app/sala/page.tsx": {
+    "file": "_next/static/page-DT6Q19xy.js",
+    "name": "page",
+    "src": "app/sala/page.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_server-BVCv5kDY.js",
+      "_framework~index~layout~page~page~page~page-CGZGkjDm.js"
+    ]
+  },
+  "node_modules/vinext/dist/server/app-page-cache-render.js": {
+    "file": "_next/static/app-page-cache-render-Gi5tWnbL.js",
+    "name": "app-page-cache-render",
+    "src": "node_modules/vinext/dist/server/app-page-cache-render.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_fetch-cache-DN_t19pL.js",
+      "_text-stream-Bc46h5vn.js",
+      "_app-page-execution-BnSM7CPO.js",
+      "_app-page-tracing-kwbzUE15.js",
+      "_implicit-tags-DB-SMzNx.js"
+    ]
+  },
+  "node_modules/vinext/dist/server/app-page-cache.js": {
+    "file": "_next/static/app-page-cache-D7cNK3x_.js",
+    "name": "app-page-cache",
+    "src": "node_modules/vinext/dist/server/app-page-cache.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_headers-BLqes2sq.js",
+      "_middleware-response-headers-lBUJxFd2.js",
+      "_isr-decision-Ct8bT-bs.js",
+      "_isr-cache-CoxNyucd.js",
+      "_cache-handler-BHsu_rDI.js",
+      "_cache-headers-BrfpHM47.js",
+      "_app-mounted-slots-header-DD72oLbM.js",
+      "_app-page-execution-BnSM7CPO.js",
+      "_text-stream-Bc46h5vn.js",
+      "_app-page-cache-finalizer-CI97gIve.js"
+    ]
+  },
+  "node_modules/vinext/dist/server/app-prerender-endpoints.js": {
+    "file": "_next/static/app-prerender-endpoints-DMRZkPDa.js",
+    "name": "app-prerender-endpoints",
+    "src": "node_modules/vinext/dist/server/app-prerender-endpoints.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_headers-BLqes2sq.js",
+      "_http-error-responses-B2gV-Vqb.js",
+      "_root-params-DHO9wYHU.js",
+      "_app-prerender-static-params-BLrMBbxo.js"
+    ]
+  },
+  "node_modules/vinext/dist/server/app-route-handler-dispatch.js": {
+    "file": "_next/static/app-route-handler-dispatch-3lbuTHk1.js",
+    "name": "app-route-handler-dispatch",
+    "src": "node_modules/vinext/dist/server/app-route-handler-dispatch.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-XKyaHtl9.js",
+      "_request-context-B_jcBUvx.js",
+      "_headers-BLqes2sq.js",
+      "_root-params-DHO9wYHU.js",
+      "_isr-cache-CoxNyucd.js",
+      "_middleware-response-headers-lBUJxFd2.js",
+      "_revalidation-request-Phe6gsQ2.js",
+      "_fetch-cache-DN_t19pL.js",
+      "_rsc-completion-metadata-D4ZK1s2y.js",
+      "_request-pipeline-CuGCrKT-.js",
+      "_isr-decision-Ct8bT-bs.js",
+      "_cache-headers-BrfpHM47.js",
+      "_app-mounted-slots-header-DD72oLbM.js",
+      "_navigation-context-state-CguXwp-c.js",
+      "_framework~index~layout~page~page~page~page~app-rsc-response-stage~app-route-handler-dispatc~nb7gtc7q-CcOTYhCj.js",
+      "_app-elements-B9ZW6W35.js",
+      "_server-BVCv5kDY.js",
+      "_implicit-tags-DB-SMzNx.js",
+      "_base-path-DhuerTYQ.js",
+      "node_modules/vinext/dist/server/app-static-generation.js",
+      "_cacheability-limits-BTpP4ZoO.js"
+    ],
+    "dynamicImports": [
+      "node_modules/vinext/dist/server/cacheability-request.js"
+    ]
+  },
+  "node_modules/vinext/dist/server/app-rsc-response-stage.js": {
+    "file": "_next/static/app-rsc-response-stage-BmJzrTUd.js",
+    "name": "app-rsc-response-stage",
+    "src": "node_modules/vinext/dist/server/app-rsc-response-stage.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_request-context-B_jcBUvx.js",
+      "_headers-BLqes2sq.js",
+      "_request-pipeline-CuGCrKT-.js",
+      "_root-params-DHO9wYHU.js",
+      "_revalidation-request-Phe6gsQ2.js",
+      "_fetch-cache-DN_t19pL.js",
+      "_prerender-work-unit-setup-DypHrfok.js",
+      "_app-mounted-slots-header-DD72oLbM.js",
+      "_app-page-tracing-kwbzUE15.js",
+      "_implicit-tags-DB-SMzNx.js",
+      "_response-stage-policy-Dta2NQ_q.js"
+    ]
+  },
+  "node_modules/vinext/dist/server/app-static-generation.js": {
+    "file": "_next/static/app-static-generation-BX8cz43B.js",
+    "name": "app-static-generation",
+    "src": "node_modules/vinext/dist/server/app-static-generation.js",
+    "isDynamicEntry": true
+  },
+  "node_modules/vinext/dist/server/cacheability-request.js": {
+    "file": "_next/static/cacheability-request-BsMzTor_.js",
+    "name": "cacheability-request",
+    "src": "node_modules/vinext/dist/server/cacheability-request.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_headers-BLqes2sq.js",
+      "_cdn-cache-Hlg9eZBy.js",
+      "_middleware-response-headers-lBUJxFd2.js",
+      "_response-stage-policy-Dta2NQ_q.js",
+      "_worker-prerender-discovery-KsBVcnRe.js",
+      "_cacheability-limits-BTpP4ZoO.js"
+    ],
+    "dynamicImports": [
+      "node_modules/vinext/dist/server/client-trace-metadata.js"
+    ]
+  },
+  "node_modules/vinext/dist/server/client-trace-metadata.js": {
+    "file": "_next/static/client-trace-metadata-DUR2PiYt.js",
+    "name": "client-trace-metadata",
+    "src": "node_modules/vinext/dist/server/client-trace-metadata.js",
+    "isDynamicEntry": true
+  },
+  "node_modules/vinext/dist/server/config-headers.js": {
+    "file": "_next/static/config-headers-BjJeNFkQ.js",
+    "name": "config-headers",
+    "src": "node_modules/vinext/dist/server/config-headers.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_headers-BLqes2sq.js",
+      "_request-pipeline-CuGCrKT-.js",
+      "_middleware-response-headers-lBUJxFd2.js"
+    ]
+  },
+  "node_modules/vinext/dist/server/worker-image-optimization.js": {
+    "file": "_next/static/worker-image-optimization-Cp9viHtb.js",
+    "name": "worker-image-optimization",
+    "src": "node_modules/vinext/dist/server/worker-image-optimization.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_headers-BLqes2sq.js",
+      "_request-pipeline-CuGCrKT-.js",
+      "_asset-prefix-DG5zdfn4.js",
+      "_client-build-files-_hGAE8QR.js"
+    ]
+  },
+  "virtual:cloudflare/worker-entry": {
+    "file": "index.js",
+    "name": "index",
+    "src": "virtual:cloudflare/worker-entry",
+    "isEntry": true,
+    "imports": [
+      "_rolldown-runtime-XKyaHtl9.js",
+      "_request-security-C5IrGpnA.js",
+      "_fetch-cache-DN_t19pL.js",
+      "_headers-BLqes2sq.js",
+      "_http-error-responses-B2gV-Vqb.js",
+      "_request-pipeline-CuGCrKT-.js",
+      "_asset-prefix-DG5zdfn4.js",
+      "_request-context-B_jcBUvx.js",
+      "_cdn-cache-Hlg9eZBy.js",
+      "_middleware-response-headers-lBUJxFd2.js",
+      "_client-build-files-_hGAE8QR.js",
+      "_rsc-completion-metadata-D4ZK1s2y.js",
+      "_prerender-work-unit-setup-DypHrfok.js",
+      "_worker-prerender-discovery-KsBVcnRe.js",
+      "_server-BVCv5kDY.js",
+      "_framework~index~page~page~page~page~app-route-handler-dispatch-CZn8Mvte.js",
+      "_framework~index-BtTsOeOD.js",
+      "_app-page-execution-BnSM7CPO.js",
+      "_framework~index~layout~page~page~page~page~app-rsc-response-stage~app-route-handler-dispatc~nb7gtc7q-CcOTYhCj.js",
+      "_navigation.react-server-VKx9gq_K.js",
+      "_cache-handler-BHsu_rDI.js",
+      "_isolate-shared-promise-C3wH22_T.js",
+      "_framework~index~layout~page~page~page~page-CGZGkjDm.js",
+      "_base-path-DhuerTYQ.js",
+      "_app-mounted-slots-header-DD72oLbM.js",
+      "_root-params-DHO9wYHU.js",
+      "_revalidation-request-Phe6gsQ2.js",
+      "_response-stage-policy-Dta2NQ_q.js",
+      "_app-page-tracing-kwbzUE15.js",
+      "_implicit-tags-DB-SMzNx.js",
+      "_app-elements-B9ZW6W35.js",
+      "_text-stream-Bc46h5vn.js",
+      "_isr-cache-CoxNyucd.js",
+      "_cache-headers-BrfpHM47.js",
+      "_navigation-errors-CwsGEPjB.js",
+      "_app-page-cache-finalizer-CI97gIve.js",
+      "_navigation-context-state-CguXwp-c.js",
+      "_app-prerender-static-params-BLrMBbxo.js"
+    ],
+    "dynamicImports": [
+      "node_modules/vinext/dist/server/app-prerender-endpoints.js",
+      "node_modules/vinext/dist/server/config-headers.js",
+      "_fetch-cache-DN_t19pL.js",
+      "node_modules/vinext/dist/server/app-rsc-response-stage.js",
+      "node_modules/vinext/dist/server/app-static-generation.js",
+      "node_modules/vinext/dist/server/app-page-cache.js",
+      "node_modules/vinext/dist/server/app-page-cache-render.js",
+      "node_modules/vinext/dist/server/app-route-handler-dispatch.js",
+      "app/page.tsx",
+      "virtual:cloudflare/worker-entry",
+      "app/api/arena/route.ts",
+      "app/api/broadcast/route.ts",
+      "app/api/champion-roles/route.ts",
+      "app/api/draft-preview/route.ts",
+      "app/api/live/route.ts",
+      "app/api/live-ingest/route.ts",
+      "app/api/operations/route.ts",
+      "app/api/overlay-access/route.ts",
+      "app/api/patches/route.ts",
+      "app/api/riot/route.ts",
+      "app/api/riot/aggregates/route.ts",
+      "app/api/riot/composition/route.ts",
+      "app/api/riot/config/route.ts",
+      "app/api/room/route.ts",
+      "app/api/transmission-status/route.ts",
+      "app/overlay/page.tsx",
+      "app/sala/page.tsx",
+      "app/overlay/[scene]/page.tsx",
+      "node_modules/vinext/dist/server/cacheability-request.js",
+      "node_modules/vinext/dist/server/worker-image-optimization.js"
+    ],
+    "css": [
+      "_next/static/css/FTKgSzBE.css"
+    ]
+  }
+}
