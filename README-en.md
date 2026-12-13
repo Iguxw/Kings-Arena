@@ -31,7 +31,7 @@ npm test
 npm run demo
 ```
 
-Full application installation requires dependencies and local database setup. Production credentials, real databases and generated builds are not distributed. The [validation plan](docs/validacao.md) distinguishes automated checks from pending end-to-end evaluation.
+Full Windows application installation requires dependencies, a build, local database migrations and network configuration. Follow the [step-by-step Windows, LAN and private VPN guide (Portuguese)](docs/instalacao.md). The organizer uses localhost:5173; authorized participants use the configured host address. Do not expose the development server to the public internet. Production credentials, real databases and generated builds are not distributed. The [validation plan](docs/validacao.md) distinguishes automated checks from pending end-to-end evaluation.
 
 ## Validation status
 

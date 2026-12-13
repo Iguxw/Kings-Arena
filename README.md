@@ -71,7 +71,7 @@ npm test
 npm run demo
 ```
 
-Para instalar a aplicação web, siga o [guia de instalação](docs/instalacao.md). O código dos módulos está disponível; credenciais, bancos de produção, configurações privadas de hospedagem e artefatos compilados não acompanham a versão atual.
+Para instalar a aplicação web completa no Windows, siga o **[passo a passo de instalação, LAN e VPN](docs/instalacao.md)**, incluindo Node.js, Git, dependências, build, banco local, configuração do endereço de saída, inicialização e OBS Studio. Nas próximas utilizações, basta iniciar o servidor conforme o guia. O código dos módulos está disponível; credenciais, bancos de produção, configurações privadas de hospedagem e artefatos compilados não acompanham a versão atual.
 
 ## Interface e demonstrações
 
